@@ -146,7 +146,7 @@ function afficherRes(o){
   $("r-titre").textContent="Bonjour "+o.de;
   var dt=o.d?new Date(o.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}):"";
   $("r-ev").textContent=o.e+(dt?", échange le "+dt:"");
-  if(o.t&&o.t!=="noel"){document.querySelector("#vue-res .hero h1").style.maxWidth="none"}
+  if(o.t&&o.t!=="noel"){document.getElementById("r-titre").style.maxWidth="none"}
   $("r-pour").textContent=o.a;$("r-budget").textContent="Budget : "+o.b+" € environ";if(o.t==="ange"){$("r-intro").textContent="Ton tirage est prêt. Appuie sur le paquet pour découvrir de qui tu es l'ange gardien.";$("r-qui").textContent="Tu es l'ange gardien de";$("r-budget").textContent="Fais-lui de petites attentions en secret, sans te faire démasquer 😇"+(o.b?" (budget : "+o.b+"\u00a0€ environ)":"")}$("r-b").textContent=o.b;var nb=parseInt(o.b,10);$("r-guide").href=$("r-guide2").href=(nb>=5&&nb<=100&&nb%5===0)?"/idee-cadeau-"+nb+"-euros/":"/idee-cadeau-20-euros/";$("r-b2").textContent=o.b;
   var g=$("grille");g.innerHTML="";
   (IDEES[o.b]||IDEES["20"]).forEach(function(x){

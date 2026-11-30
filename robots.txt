@@ -1,60 +1,117 @@
 User-agent: *
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 Disallow: /404.html
 Disallow: /media/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Applebot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: DuckDuckBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: YandexBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: Qwantbot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: MistralAI-User
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 User-agent: CCBot
 Allow: /
+Disallow: /src/
+Disallow: /backend/
+Disallow: /tools/
 
 Sitemap: https://qui-offre-a-qui.fr/sitemap.xml

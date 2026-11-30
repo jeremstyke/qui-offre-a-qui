@@ -56,7 +56,7 @@ PAGES_MOTS = [
 {
 "slug": "message-secret-santa",
 "title": "Message pour annoncer un Secret Santa : 6 textes à copier",
-"desc": "Comment annoncer un Secret Santa à la famille, aux collègues ou aux amis ? 6 messages prêts à copier pour WhatsApp, e-mail ou Teams, avec budget, date et règles.",
+"desc": "Comment annoncer un Secret Santa à la famille, aux collègues ou aux amis ? 6 messages prêts à copier pour WhatsApp, e-mail ou Teams, avec budget et règles.",
 "date": "2026-11-28",
 "body": """
 <p>Vous organisez un <strong>Secret Santa</strong> et vous ne savez pas comment l'annoncer ? Voici 6 messages prêts à copier, pour la famille, les collègues ou les amis. Remplacez simplement ce qui est entre crochets, puis envoyez-le dans votre groupe WhatsApp, par e-mail ou sur Teams.</p>

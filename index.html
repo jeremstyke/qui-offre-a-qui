@@ -20,7 +20,7 @@ body{margin:0;background:var(--papier);color:var(--encre);font:17px/1.55 "Atkins
 a{color:var(--pin2)}
 .wrap{max-width:720px;margin:0 auto;padding:0 20px}
 header.hero{background:var(--pin);color:#fff;padding:44px 0 56px;position:relative;overflow:hidden}
-.hero h1{font:800 clamp(34px,7vw,58px)/1.02 "Bricolage Grotesque",sans-serif;margin:0 0 14px;letter-spacing:-.02em;max-width:12ch}
+.hero h1,.hero #r-titre{font:800 clamp(34px,7vw,58px)/1.02 "Bricolage Grotesque",sans-serif;margin:0 0 14px;letter-spacing:-.02em;max-width:12ch}
 .hero p{margin:0;max-width:46ch;color:#d6e6e0}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
 .chips span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px 12px;font-size:14px}
@@ -174,7 +174,7 @@ input.attention{outline:3px solid var(--baie)}
 .rp-grille .del.sur{font-size:11px;color:var(--baie);font-weight:700}
 .rp-feuille .rp-ajout{margin-top:14px}
 body.rp-mode-tab .hero p,body.rp-mode-tab .hero .chips{display:none}
-body.rp-mode-tab .hero h1{margin-bottom:0}
+body.rp-mode-tab .hero h1,body.rp-mode-tab .hero #r-titre{margin-bottom:0}
 @media(max-width:480px){.rp-titre{font-size:22px}.rp-grille{font-size:14px}.rp-grille input{padding:10px 5px;font-size:14px}.rp-grille td.qui input{padding-right:40px}.rp-meta input{max-width:130px}}
 
 /* Tableau du repas intégré sous le résultat du tirage */
@@ -346,7 +346,7 @@ footer .amz{color:#b9cdc5}
 
 <div id="vue-res" class="cache">
 <header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
-<h1 id="r-titre">Bonjour</h1>
+<h2 id="r-titre">Bonjour</h2>
 <p id="r-ev"></p>
 </div></header>
 <main class="wrap">
@@ -535,7 +535,7 @@ function afficherRes(o){
   $("r-titre").textContent="Bonjour "+o.de;
   var dt=o.d?new Date(o.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}):"";
   $("r-ev").textContent=o.e+(dt?", échange le "+dt:"");
-  if(o.t&&o.t!=="noel"){document.querySelector("#vue-res .hero h1").style.maxWidth="none"}
+  if(o.t&&o.t!=="noel"){document.getElementById("r-titre").style.maxWidth="none"}
   $("r-pour").textContent=o.a;$("r-budget").textContent="Budget : "+o.b+" € environ";if(o.t==="ange"){$("r-intro").textContent="Ton tirage est prêt. Appuie sur le paquet pour découvrir de qui tu es l'ange gardien.";$("r-qui").textContent="Tu es l'ange gardien de";$("r-budget").textContent="Fais-lui de petites attentions en secret, sans te faire démasquer 😇"+(o.b?" (budget : "+o.b+"\u00a0€ environ)":"")}$("r-b").textContent=o.b;var nb=parseInt(o.b,10);$("r-guide").href=$("r-guide2").href=(nb>=5&&nb<=100&&nb%5===0)?"/idee-cadeau-"+nb+"-euros/":"/idee-cadeau-20-euros/";$("r-b2").textContent=o.b;
   var g=$("grille");g.innerHTML="";
   (IDEES[o.b]||IDEES["20"]).forEach(function(x){
