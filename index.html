@@ -351,9 +351,9 @@ footer .amz{color:#b9cdc5}
 </div></header>
 <main class="wrap">
 <section class="carte reveal">
-<p id="r-intro">Ton tirage est prêt. Appuie sur le paquet pour découvrir à qui tu offres un cadeau.</p>
+<p id="r-intro">Votre tirage est prêt. Appuyez sur le paquet pour découvrir à qui vous offrez un cadeau.</p>
 <div class="paquet" id="paquet" role="button" tabindex="0" aria-label="Ouvrir le paquet"></div>
-<div id="nom" class="cache"><p id="r-qui">Tu offres un cadeau à</p><div class="pour" id="r-pour"></div><p id="r-budget"></p></div>
+<div id="nom" class="cache"><p id="r-qui">Vous offrez un cadeau à</p><div class="pour" id="r-pour"></div><p id="r-budget"></p></div>
 </section>
 <section class="carte cache" id="r-idees">
 <h2>Des idées à moins de <span id="r-b"></span> €</h2>
@@ -536,7 +536,7 @@ function afficherRes(o){
   var dt=o.d?new Date(o.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}):"";
   $("r-ev").textContent=o.e+(dt?", échange le "+dt:"");
   if(o.t&&o.t!=="noel"){document.getElementById("r-titre").style.maxWidth="none"}
-  $("r-pour").textContent=o.a;$("r-budget").textContent="Budget : "+o.b+" € environ";if(o.t==="ange"){$("r-intro").textContent="Ton tirage est prêt. Appuie sur le paquet pour découvrir de qui tu es l'ange gardien.";$("r-qui").textContent="Tu es l'ange gardien de";$("r-budget").textContent="Fais-lui de petites attentions en secret, sans te faire démasquer 😇"+(o.b?" (budget : "+o.b+"\u00a0€ environ)":"")}$("r-b").textContent=o.b;var nb=parseInt(o.b,10);$("r-guide").href=$("r-guide2").href=(nb>=5&&nb<=100&&nb%5===0)?"/idee-cadeau-"+nb+"-euros/":"/idee-cadeau-20-euros/";$("r-b2").textContent=o.b;
+  $("r-pour").textContent=o.a;$("r-budget").textContent="Budget : "+o.b+" € environ";if(o.t==="ange"){$("r-intro").textContent="Votre tirage est prêt. Appuyez sur le paquet pour découvrir de qui vous êtes l'ange gardien.";$("r-qui").textContent="Vous êtes l'ange gardien de";$("r-budget").textContent="Faites-lui de petites attentions en secret, sans vous faire démasquer 😇"+(o.b?" (budget : "+o.b+"\u00a0€ environ)":"")}$("r-b").textContent=o.b;var nb=parseInt(o.b,10);$("r-guide").href=$("r-guide2").href=(nb>=5&&nb<=100&&nb%5===0)?"/idee-cadeau-"+nb+"-euros/":"/idee-cadeau-20-euros/";$("r-b2").textContent=o.b;
   var g=$("grille");g.innerHTML="";
   (IDEES[o.b]||IDEES["20"]).forEach(function(x){
     var a=document.createElement("div");a.className="idee";
