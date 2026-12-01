@@ -1,4 +1,5 @@
 # Guides sur des requêtes peu concurrentielles (recherche Ubersuggest du 28 nov 2026). Même format que pages.py.
+from pages import idee
 
 PAGES_MOTS = [
 {
@@ -91,5 +92,57 @@ PAGES_MOTS = [
 <p>Oui, toujours. C'est ce qui évite les écarts gênants entre un cadeau à 5 € et un autre à 50 €. Besoin d'idées ? Voyez nos <a href="/guides/">idées cadeaux par budget</a>.</p>
 <h3>Comment annoncer le Secret Santa sans mettre la pression ?</h3>
 <p>Précisez que la participation est libre et laissez un moyen discret de refuser, par exemple en répondant en privé plutôt que dans le groupe.</p>
+"""},
+{
+"slug": "appli-secret-santa",
+"title": "Appli Secret Santa : laquelle choisir ? Le comparatif honnête",
+"desc": "Appli Secret Santa ou site sans téléchargement ? Comparatif honnête : compte obligatoire ou non, exclusions, listes d'envies, achats intégrés.",
+"date": "2026-12-01",
+"body": """
+<p>Pour un Secret Santa, vous n'avez pas besoin d'installer une appli. Un site de tirage au sort fait le même travail depuis le navigateur, et surtout, vos participants n'ont rien à télécharger. Une appli devient intéressante seulement si votre groupe veut tout gérer au même endroit pendant des semaines : listes d'envies, discussion, rappels.</p>
+<p>Voici comment trancher, et ce qu'il faut vérifier avant de choisir.</p>
+<h2>Appli ou site : ce qui change vraiment</h2>
+<p>La différence ne se joue pas sur le tirage lui-même : partout, l'outil mélange les noms et attribue à chacun une personne à qui offrir un cadeau. Elle se joue sur ce que vous demandez aux autres.</p>
+<ul>
+<li><strong>Avec une appli</strong>, l'organisateur l'installe, et selon l'appli, chaque participant doit aussi l'installer ou créer un compte pour voir son résultat. Dans une famille avec des grands-parents ou dans une équipe de 25 collègues, c'est là que ça coince.</li>
+<li><strong>Avec un site</strong>, l'organisateur entre les prénoms et les e-mails, et chacun reçoit son résultat par e-mail ou par lien. Rien à installer, ça marche sur n'importe quel téléphone ou ordinateur.</li>
+</ul>
+<h2>Les applis les plus connues</h2>
+<p><strong>Elfster</strong> est l'une des plus anciennes et des plus complètes : tirage, exclusions, listes d'envies partagées, idées de cadeaux. C'est presque un petit réseau social du cadeau. Le revers : les participants doivent avoir un compte, et l'appli est pensée d'abord en anglais.</p>
+<p><strong>DrawNames</strong> existe en appli et en site. Elle propose les exclusions, les listes de souhaits et un tirage sans création de compte, ce qui la rend plus simple à faire adopter par un groupe.</p>
+<p>Vous trouverez aussi sur les stores beaucoup de petites applis de tirage. Lisez bien la fiche avant d'installer : certaines sont gratuites au départ mais font payer des options (envoi par SMS, déblocage de fonctions), et d'autres affichent beaucoup de publicité.</p>
+<h2>Les 5 questions à vous poser avant de choisir</h2>
+<ol>
+<li><strong>Les participants doivent-ils installer quelque chose ou créer un compte ?</strong> C'est le critère numéro un. Chaque étape en plus fait perdre quelqu'un en route.</li>
+<li><strong>L'organisateur peut-il voir les résultats ?</strong> S'il participe aussi, il vaut mieux un outil où il ne voit rien, sinon la surprise est gâchée pour lui.</li>
+<li><strong>Peut-on ajouter des exclusions ?</strong> Indispensable dès qu'il y a des couples ou des frères et sœurs qui ne veulent pas se tirer entre eux.</li>
+<li><strong>Que se passe-t-il si quelqu'un perd son résultat ?</strong> Il faut pouvoir renvoyer le message sans refaire tout le tirage.</li>
+<li><strong>Est-ce vraiment gratuit ?</strong> Vérifiez les achats intégrés et les fonctions réservées à une version payante.</li>
+</ol>
+<h2>Le choix le plus simple : un tirage en ligne, sans téléchargement</h2>
+<p>Pour la grande majorité des groupes, un site suffit largement. Sur <a href="/#outil">Qui offre à qui</a>, l'organisateur entre les prénoms et les e-mails, choisit le budget et la date, ajoute des exclusions s'il le faut, puis lance le tirage. Chacun reçoit un e-mail et découvre à qui il offre un cadeau en appuyant sur un petit paquet.</p>
+<ul>
+<li>Aucun compte, ni pour l'organisateur ni pour les participants.</li>
+<li>Personne ne connaît les résultats, pas même l'organisateur : il peut participer comme les autres.</li>
+<li>Si un e-mail n'arrive pas, l'organisateur peut le renvoyer ou corriger l'adresse, et chacun peut aussi passer par la page <a href="/retrouver/">Retrouver mon tirage</a>.</li>
+<li>C'est gratuit, sans option payante.</li>
+</ul>
+<p>Si votre groupe vit surtout sur WhatsApp, lisez aussi notre guide pour faire un <a href="/tirage-au-sort-secret-santa-whatsapp/">tirage au sort Secret Santa sur WhatsApp</a>. Et pour aider ceux qui ne savent pas quoi offrir, proposez à chacun d'écrire une petite <a href="/liste-envies-secret-santa/">liste d'envies</a> : c'est la fonction des applis qui manque le plus, et elle se fait très bien dans un simple message.</p>
+<h2>Quand une appli vaut quand même le coup</h2>
+<p>Une appli comme Elfster a du sens si votre groupe refait un échange de cadeaux plusieurs fois par an et que chacun tient à jour sa liste d'envies au même endroit. Elle peut aussi plaire à un groupe d'amis qui adore discuter anonymement avec son Père Noël secret avant le jour J. Dans ce cas, prenez le temps de vérifier que tout le monde accepte de créer un compte.</p>
+<p>Pour un repas de famille, un Secret Santa au bureau ou une soirée entre amis, c'est souvent beaucoup d'efforts pour un tirage qui prend deux minutes en ligne.</p>
+<h2>Des idées de cadeaux pour aller avec</h2>
+<p>Une fois le tirage fait, il reste le plus dur : trouver le cadeau. Quelques valeurs sûres qui plaisent dans la plupart des groupes :</p>
+<div class="idees">
+""" + idee("Jeu d'ambiance", "Pour lancer la soirée dès l'ouverture des cadeaux", "jeu de societe ambiance") + idee("Mug original", "Le classique qui sert tous les jours", "mug original cadeau") + idee("Coffret de thés ou de cafés", "Gourmand, léger et facile à offrir", "coffret degustation the") + idee("Chaussettes de Noël", "Petit budget, effet garanti", "chaussettes noel originales") + idee("Bougie parfumée", "Une valeur sûre pour un cadeau entre collègues", "bougie parfumee cadeau") + """
+</div>
+<p>Pour d'autres idées selon le montant fixé, voyez nos sélections <a href="/idee-cadeau-10-euros/">à 10 €</a> et <a href="/idee-cadeau-20-euros/">à 20 €</a>, ou nos <a href="/theme-secret-santa/">idées de thèmes</a> pour rendre l'échange plus drôle.</p>
+<h2>Questions fréquentes</h2>
+<h3>Existe-t-il une appli Secret Santa gratuite et sans compte ?</h3>
+<p>Oui, certaines applis permettent de faire le tirage sans compte. Mais le plus simple reste un site comme Qui offre à qui : gratuit, sans compte et sans rien à installer pour personne.</p>
+<h3>Faut-il que tous les participants installent l'appli ?</h3>
+<p>Ça dépend de l'appli. Avec un tirage en ligne qui envoie les résultats par e-mail, personne n'a rien à installer : chacun ouvre son message, c'est tout.</p>
+<h3>L'organisateur peut-il participer au Secret Santa ?</h3>
+<p>Oui, à condition que l'outil lui cache les résultats. Sur Qui offre à qui, l'organisateur ne voit aucun résultat : il découvre le sien par e-mail, comme tout le monde.</p>
 """},
 ]
