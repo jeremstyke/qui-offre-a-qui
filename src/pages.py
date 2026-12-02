@@ -511,4 +511,51 @@ PAGES = [
 <h3>Peut-on jouer à distance ?</h3>
 <p>Oui : messages, cartes postales, playlist partagée ou petit colis. Le tirage se fait en ligne et chacun reçoit le nom de son protégé par e-mail.</p>
 """},
+{
+"slug": "tirage-au-sort-secret-santa-sans-email",
+"title": "Tirage au sort Secret Santa sans e-mail : les solutions",
+"desc": "Faire un tirage au sort Secret Santa sans e-mail : papiers, enveloppes, SMS ou WhatsApp. Les méthodes qui marchent, leurs pièges et comment garder le secret.",
+"date": "2026-12-02",
+"body": """
+<p>Vous voulez faire un <strong>tirage au sort Secret Santa sans e-mail</strong>, parce qu'une partie de la famille n'en a pas, ne le consulte jamais, ou parce que vous préférez tout régler sur place ? C'est possible. Voici les méthodes qui fonctionnent vraiment, leurs limites, et ce qu'il faut savoir pour que personne ne découvre le secret trop tôt.</p>
+<h2>Pourquoi la plupart des sites demandent un e-mail</h2>
+<p>Ce n'est pas pour vous envoyer de la publicité. L'e-mail sert à une chose simple : <strong>livrer à chaque personne son propre résultat</strong>, sans que l'organisateur ni les autres participants le voient. Sur <a href="/">Qui offre à qui</a>, chacun reçoit son résultat dans sa boîte et l'ouvre d'un clic, sans compte. L'organisateur peut renvoyer un e-mail perdu, mais il ne voit jamais qui offre à qui.</p>
+<p>Sans e-mail, il faut trouver un autre moyen de remettre les résultats en secret. C'est là que les méthodes se distinguent.</p>
+<h2>Méthode 1 : les papiers dans un chapeau</h2>
+<p>La méthode classique, parfaite quand tout le monde est réuni au même endroit.</p>
+<ol>
+<li>Écrivez chaque prénom sur un papier identique, plié de la même façon.</li>
+<li>Chacun tire un papier à tour de rôle et le lit discrètement.</li>
+<li>Si quelqu'un tire son propre nom, tout le monde remet son papier et on recommence.</li>
+</ol>
+<p><strong>Les limites</strong> : il faut recommencer souvent dans un grand groupe, les absents ne peuvent pas tirer, et il est impossible d'empêcher deux conjoints de se tirer l'un l'autre sans tout recommencer. Le dernier à tirer peut aussi deviner son résultat par élimination.</p>
+<h2>Méthode 2 : les enveloppes préparées par une personne neutre</h2>
+<p>Une personne qui ne participe pas (un voisin, un grand-parent, un collègue d'un autre service) fait le tirage seule, puis glisse chaque résultat dans une enveloppe fermée au nom du participant. Les enveloppes sont distribuées en main propre ou laissées dans un endroit convenu.</p>
+<p><strong>Les limites</strong> : il faut trouver quelqu'un qui accepte de ne pas jouer, et cette personne connaît tous les résultats. Pour une famille ou une petite équipe, c'est souvent acceptable.</p>
+<h2>Méthode 3 : les résultats par SMS ou par message privé</h2>
+<p>L'organisateur fait le tirage, puis envoie à chacun un SMS ou un message privé WhatsApp avec le nom de la personne à gâter.</p>
+<p><strong>Les limites</strong> : l'organisateur connaît tout le tirage, donc il ne peut pas vraiment jouer, et une erreur d'envoi dans le mauvais fil révèle tout. Le message reste aussi visible sur les téléphones partagés ou posés sur la table. Si votre groupe vit déjà sur WhatsApp, voyez notre guide <a href="/tirage-au-sort-secret-santa-whatsapp/">Secret Santa sur WhatsApp</a> pour combiner le groupe et un tirage vraiment secret.</p>
+<h2>Méthode 4 : un seul e-mail pour ceux qui n'en ont pas</h2>
+<p>Souvent, ce sont seulement un ou deux participants qui n'ont pas d'e-mail, par exemple des enfants ou des grands-parents. La solution la plus simple est alors de faire le tirage en ligne pour tout le monde, et d'inscrire pour eux l'adresse d'un proche de confiance qui leur transmettra le résultat sur un papier, sans le lire. Pour un enfant, un parent qui ne participe pas au même tirage est idéal.</p>
+<p>Attention : si ce proche participe lui aussi au tirage, il découvrira un résultat qui n'est pas le sien. Choisissez quelqu'un qui n'a rien à deviner.</p>
+<h2>Comparer les méthodes d'un coup d'œil</h2>
+<ul>
+<li><strong>Papiers dans un chapeau</strong> : gratuit et convivial, mais seulement si tout le monde est présent, et sans exclusions possibles.</li>
+<li><strong>Enveloppes par une personne neutre</strong> : fiable, mais une personne connaît tout.</li>
+<li><strong>SMS ou message privé</strong> : rapide, mais l'organisateur ne peut pas jouer et une erreur révèle tout.</li>
+<li><strong>Tirage en ligne avec e-mail</strong> : personne ne voit les résultats, les exclusions sont respectées, et les absents peuvent participer.</li>
+</ul>
+<h2>Ce qu'il faut pour un tirage à l'ancienne réussi</h2>
+<div class="idees">
+""" + idee("Petites enveloppes", "Une par participant, pour des résultats bien cachés", "petites enveloppes kraft") + idee("Étiquettes « De la part du Père Noël »", "Pour garder le mystère jusqu'à l'ouverture", "etiquettes cadeau pere noel") + idee("Bonnet de Père Noël", "Le chapeau idéal pour tirer les papiers", "bonnet pere noel") + idee("Papier cadeau", "Pour que tous les paquets se ressemblent", "papier cadeau noel") + """
+</div>
+<p>Pour fixer les règles avant le tirage, budget, date et exclusions, lisez aussi nos <a href="/regles-pere-noel-secret/">règles du Père Noël secret</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Peut-on faire un Secret Santa sans e-mail en ligne ?</h3>
+<p>Il faut un moyen de remettre chaque résultat en secret. En ligne, c'est l'e-mail qui le permet. Pour les participants qui n'en ont pas, inscrivez l'adresse d'un proche de confiance qui ne participe pas et qui leur transmettra leur résultat.</p>
+<h3>Comment éviter de tirer son propre nom avec des papiers ?</h3>
+<p>On ne peut pas l'éviter, seulement recommencer quand ça arrive. Un tirage en ligne le gère automatiquement, ainsi que les exclusions entre conjoints.</p>
+<h3>L'organisateur peut-il participer sans connaître les résultats ?</h3>
+<p>Avec les papiers tirés ensemble, oui. Avec les SMS, non. Avec un tirage en ligne par e-mail, oui : chacun reçoit son propre résultat et l'organisateur ne voit rien.</p>
+"""},
 ]
