@@ -558,4 +558,45 @@ PAGES = [
 <h3>L'organisateur peut-il participer sans connaître les résultats ?</h3>
 <p>Avec les papiers tirés ensemble, oui. Avec les SMS, non. Avec un tirage en ligne par e-mail, oui : chacun reçoit son propre résultat et l'organisateur ne voit rien.</p>
 """},
+{
+"slug": "tirage-au-sort-cadeau-entre-amis",
+"title": "Tirage au sort cadeau entre amis : organiser l'échange",
+"desc": "Organiser un tirage au sort de cadeaux entre amis : budget, date, exclusions de couples, thème et soirée d'échange. La méthode simple, gratuite et sans compte.",
+"date": "2026-12-03",
+"body": """
+<p>Entre amis, offrir un cadeau à chacun coûte vite cher et finit souvent en petites babioles achetées en vitesse. Le <strong>tirage au sort de cadeaux entre amis</strong> règle le problème : chacun offre un seul cadeau, choisi avec soin, à la personne que le hasard lui a attribuée. Voici comment l'organiser pour que tout le monde joue le jeu, des invitations jusqu'à la soirée d'échange.</p>
+<h2>Étape 1 : réunir le groupe et fixer la date</h2>
+<p>Commencez par lister qui participe. Entre amis, le plus simple est de proposer l'idée dans votre groupe de discussion et de laisser deux ou trois jours pour répondre. Fixez en même temps la date de l'échange : la soirée où tout le monde se retrouve, ou une date limite d'envoi si certains vivent loin. Prévoyez au moins deux semaines entre le tirage et l'échange, pour que chacun ait le temps de chercher.</p>
+<h2>Étape 2 : choisir un budget qui convient à tous</h2>
+<p>C'est la règle la plus importante, et celle qui crée le plus de gêne si elle est floue. Annoncez un montant précis plutôt qu'une fourchette : avec « entre 10 et 30 € », quelqu'un arrive avec un gros cadeau et un autre se sent mal. Entre amis, 15 à 20 € est le montant le plus courant. Si certains ont un budget serré, proposez 10 € : personne ne vous en voudra, et un cadeau bien trouvé vaut mieux qu'un cadeau cher.</p>
+<p>Pour trouver des idées au bon prix, consultez nos <a href="/idee-cadeau-20-euros/">idées de cadeaux à 20 €</a> classées par profil.</p>
+<h2>Étape 3 : prévoir les exclusions</h2>
+<p>Dans une bande d'amis, il y a souvent des couples. S'ils se tirent l'un l'autre, ils auraient offert un cadeau de toute façon, et le jeu perd son intérêt. Notez donc les exclusions avant le tirage : les couples, et parfois deux colocataires ou deux personnes qui se sont déjà offert un cadeau l'an dernier. Avec des papiers dans un bol, c'est impossible à garantir. Un tirage en ligne les respecte automatiquement.</p>
+<h2>Étape 4 : faire le tirage en secret</h2>
+<p>Le plaisir du jeu, c'est la surprise. L'idéal est donc que personne, pas même l'organisateur, ne connaisse les résultats. Sur <a href="/">Qui offre à qui</a>, vous entrez les prénoms et les e-mails de vos amis, vous ajoutez les exclusions, et chacun reçoit son résultat par e-mail. L'organisateur participe comme les autres, sans rien savoir. Le tirage prend 2 minutes, il est gratuit et ne demande aucun compte.</p>
+<p>Vos amis ne sont pas tous joignables par e-mail ? Notre guide <a href="/secret-santa-a-distance/">Secret Santa à distance</a> explique comment faire quand le groupe est dispersé.</p>
+<h2>Étape 5 : donner un thème (facultatif)</h2>
+<p>Un thème rend la recherche plus amusante et évite les cadeaux passe-partout. Quelques exemples qui marchent bien entre amis :</p>
+<ul>
+<li><strong>Fait maison</strong> : une confiture, un carnet décoré, une playlist gravée.</li>
+<li><strong>Souvenir commun</strong> : un objet qui rappelle un voyage ou une soirée de la bande.</li>
+<li><strong>Une couleur</strong> : tout le cadeau, emballage compris, doit être rouge ou vert.</li>
+<li><strong>Le cadeau qui fait rire</strong> : drôle, mais jamais blessant.</li>
+</ul>
+<p>Vous trouverez 20 idées dans notre liste de <a href="/theme-secret-santa/">thèmes pour un Secret Santa</a>.</p>
+<h2>Étape 6 : organiser la soirée d'échange</h2>
+<p>Le moment de l'ouverture est le meilleur de la soirée. Posez tous les paquets au même endroit, sans nom d'expéditeur, et ouvrez-les un par un pour que tout le monde profite des réactions. Chacun peut essayer de deviner qui lui a offert son cadeau avant la révélation.</p>
+<p>Pour pimenter l'échange, essayez le vol de cadeaux ou le jeu des dés, expliqués dans nos <a href="/jeux-echange-cadeaux-noel/">jeux d'échange de cadeaux</a>. Et pour le repas, un tableau <a href="/qui-apporte-quoi/">qui apporte quoi</a> évite de se retrouver avec trois desserts et pas de pain.</p>
+<h2>Des idées qui plaisent entre amis</h2>
+<div class="idees">
+""" + idee("Jeu de société d'ambiance", "Pour rejouer ensemble aux prochaines soirées", "jeu de societe ambiance") + idee("Coffret de bières ou de thés", "À partager ou à garder pour soi", "coffret degustation") + idee("Bougie parfumée", "Le petit cadeau douillet qui plaît à presque tous", "bougie parfumee") + idee("Mug personnalisé", "Avec une photo ou une blague de la bande", "mug personnalise photo") + idee("Carnet de recettes à remplir", "Pour l'ami qui cuisine pour tout le monde", "carnet de recettes a remplir") + """
+</div>
+<h2>Questions fréquentes</h2>
+<h3>Combien d'amis faut-il pour un tirage au sort ?</h3>
+<p>Dès 3 personnes, le jeu fonctionne. Il devient vraiment amusant à partir de 5 ou 6, quand on ne peut plus deviner facilement qui a tiré qui.</p>
+<h3>Que faire si un ami ne vient pas à la soirée ?</h3>
+<p>Il remet son cadeau à quelqu'un de confiance avant la soirée, ou l'envoie directement à la personne tirée. Prévenir tôt évite qu'une personne reparte les mains vides.</p>
+<h3>Faut-il dire qui a offert quoi ?</h3>
+<p>C'est au choix du groupe. Beaucoup préfèrent un petit jeu de devinettes à la fin, puis la révélation. Si vous voulez garder le secret, glissez un <a href="/message-secret-santa/">message signé du Père Noël</a> dans le paquet.</p>
+"""},
 ]

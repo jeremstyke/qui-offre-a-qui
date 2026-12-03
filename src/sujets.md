@@ -4,7 +4,7 @@
 - [x] message-secret-santa/ | message secret santa | 6 textes à copier (publié le 28 nov)
 - [x] appli-secret-santa/ | appli secret santa | comparatif honnête applis et sites, sans téléchargement (peu concurrentiel, prioritaire)
 - [x] tirage-au-sort-secret-santa-sans-email/ | tirage au sort secret santa sans email | alternatives honnêtes (papiers, SMS, WhatsApp) et pourquoi l'e-mail garde le secret (prioritaire)
-- [ ] tirage-au-sort-cadeau-entre-amis/ | tirage au sort cadeau entre amis | organiser entre amis, budget, soirée (prioritaire)
+- [x] tirage-au-sort-cadeau-entre-amis/ | tirage au sort cadeau entre amis | organiser entre amis, budget, soirée (prioritaire)
 - [ ] secret-santa-c-est-quoi/ | c'est quoi un secret santa | définition, origine, différence avec le Père Noël secret, lien vers les règles (prioritaire)
 - [x] idee-cadeau-secret-santa-homme/ | idée cadeau secret santa homme | idées par budget, sans cliché
 - [x] idee-cadeau-secret-santa-femme/ | idée cadeau secret santa femme | idées par budget, sans cliché
