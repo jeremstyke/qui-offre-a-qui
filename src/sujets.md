@@ -6,6 +6,13 @@
 - [x] tirage-au-sort-secret-santa-sans-email/ | tirage au sort secret santa sans email | alternatives honnêtes (papiers, SMS, WhatsApp) et pourquoi l'e-mail garde le secret (prioritaire)
 - [x] tirage-au-sort-cadeau-entre-amis/ | tirage au sort cadeau entre amis | organiser entre amis, budget, soirée (prioritaire)
 - [ ] secret-santa-c-est-quoi/ | c'est quoi un secret santa | définition, origine, différence avec le Père Noël secret, lien vers les règles (prioritaire)
+- [ ] idee-cadeau-femme-30-ans/ | idée cadeau femme 30 ans | 30 à 39 ans, par budget et par profil (sport, maison, bien-être, sorties), anniversaire et Noël (demande de Jeremy du 3 déc)
+- [ ] idee-cadeau-homme-30-ans/ | idée cadeau homme 30 ans | 30 à 39 ans, par budget et par profil, sans cliché (demande de Jeremy du 3 déc)
+- [ ] idee-cadeau-ado-15-17-ans/ | idée cadeau ado 17 ans | 15 à 17 ans, fille et garçon, par budget ; lien vers cadeau-secret-santa-ado/ sans répéter les mêmes idées (demande de Jeremy du 3 déc)
+- [ ] idee-cadeau-femme-40-ans/ | idée cadeau femme 40 ans | 40 à 49 ans, par budget et par profil (demande de Jeremy du 3 déc)
+- [ ] idee-cadeau-homme-40-ans/ | idée cadeau homme 40 ans | 40 à 49 ans, par budget et par profil (demande de Jeremy du 3 déc)
+- [ ] idee-cadeau-ado-12-14-ans/ | idée cadeau ado 13 ans | 12 à 14 ans, fille et garçon, par budget (demande de Jeremy du 3 déc)
+- [ ] cadeau-ami-qui-divorce/ | cadeau divorce | cadeau pour un ami ou une amie qui divorce et fête de divorce, ton délicat et bienveillant, attentions utiles pour repartir (demande de Jeremy du 3 déc)
 - [x] idee-cadeau-secret-santa-homme/ | idée cadeau secret santa homme | idées par budget, sans cliché
 - [x] idee-cadeau-secret-santa-femme/ | idée cadeau secret santa femme | idées par budget, sans cliché
 - [x] cadeau-secret-santa-ado/ | cadeau secret santa ado | 12 à 17 ans, par budget
