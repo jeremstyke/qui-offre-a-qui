@@ -440,7 +440,7 @@ function post(o){return fetch(API,{method:"POST",headers:{"Content-Type":"applic
 function afficherSuivi(T,parts,neuf){
   courant=T;$("res").classList.remove("cache");
   var ok=parts.filter(function(p){return p.statut==="envoye"}).length,nl=parts.filter(function(p){return p.statut==="lien"}).length,nm=parts.length-nl;
-  $("res-titre").textContent=neuf?"C'est tiré et envoyé !":"Suivi de votre tirage";
+  $("res-titre").textContent=neuf?(nl?"C'est tiré !":"C'est tiré et envoyé !"):"Suivi de votre tirage";
   $("res-info").textContent=(T.ev?"« "+T.ev+" » : ":"")+(nm?(ok>1?ok+" participants ont reçu leur résultat":ok+" participant a reçu son résultat")+" par e-mail. ":"")+(nl?"Envoyez à "+(nl>1?"chacun des "+nl+" autres":"la dernière personne")+" son lien privé ci-dessous, par WhatsApp ou SMS, sans l'ouvrir vous-même : il dévoile son résultat. ":"Personne ne connaît le tirage, pas même vous.")+(ok<nm?" Certains envois ont échoué : vérifiez l'adresse et renvoyez.":"");
   var rr=$("res-repas");if(T.liste){rr.innerHTML='Liste commune du repas : <a href="/qui-apporte-quoi/#l='+escH(T.liste)+'">voir qui apporte quoi</a>. Les participants la retrouvent sous leur résultat.';rr.classList.remove("cache")}else rr.classList.add("cache");
   var ul=$("suivi");ul.innerHTML="";
