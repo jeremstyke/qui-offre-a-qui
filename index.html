@@ -286,8 +286,8 @@ footer .amz{color:#b9cdc5}
 </section>
 
 <section class="carte">
-<h2>2. Les participants et leur e-mail</h2>
-<p class="sous">Au moins 3 personnes, avec leur e-mail : c'est là que chacun recevra son résultat, en secret.</p>
+<h2>2. Les participants</h2>
+<p class="sous">Au moins 3 personnes. Avec un e-mail, chacun reçoit son résultat en secret. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS.</p>
 <div id="liste"></div>
 <button class="btn s petit" id="ajout">Ajouter une personne</button>
 </section>
@@ -308,7 +308,7 @@ footer .amz{color:#b9cdc5}
 <label class="coche nlcoche"><input type="checkbox" id="m-rappel"> <span><b>Oui, prévenez-moi l'an prochain</b> pour refaire le tirage en 2 minutes, et envoyez-moi vos meilleures idées cadeaux avant les fêtes. Pas plus de 2 e-mails par mois, désinscription en un clic.</span></label>
 </section>
 
-<button class="btn p" id="tirer">Lancer le tirage et envoyer les e-mails</button>
+<button class="btn p" id="tirer">Lancer le tirage</button>
 <p class="err" id="err" role="alert"></p>
 
 <section class="carte res cache" id="res">
@@ -389,7 +389,7 @@ footer .amz{color:#b9cdc5}
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
-var noms=["Marie","Thomas","Julie","Lucas"],mails=["","","",""];
+var noms=["","",""],mails=["","",""];
 var API="https://txvrlvcxfnylnrpdrxtt.supabase.co/functions/v1/qoaq";
 var MSG="Pour votre Père Noël secret ou votre échange de cadeaux : le tirage au sort se fait en 2 minutes, gratuit et sans compte, et chacun reçoit son résultat par e-mail. https://qui-offre-a-qui.fr/";
 function brancherPartage(){
@@ -404,7 +404,7 @@ function rendreListe(){
   var l=$("liste");l.innerHTML="";
   noms.forEach(function(n,i){
     var d=document.createElement("div");d.className="pers";
-    d.innerHTML='<input class="nom" aria-label="Prénom '+(i+1)+'" placeholder="Prénom" value="'+escH(n)+'"><input class="mail" type="email" inputmode="email" autocomplete="off" aria-label="E-mail de la personne '+(i+1)+'" placeholder="E-mail de '+escH(n||"la personne")+'" value="'+escH(mails[i])+'"><button class="x" aria-label="Retirer">×</button>';
+    d.innerHTML='<input class="nom" aria-label="Prénom '+(i+1)+'" placeholder="Prénom" value="'+escH(n)+'"><input class="mail" type="email" inputmode="email" autocomplete="off" aria-label="E-mail de la personne '+(i+1)+'" placeholder="E-mail (facultatif)" value="'+escH(mails[i])+'"><button class="x" aria-label="Retirer">×</button>';
     var ins=d.querySelectorAll("input");
     ins[0].oninput=function(e){noms[i]=e.target.value;rendreExc()};
     ins[1].oninput=function(e){mails[i]=e.target.value.trim()};
@@ -439,13 +439,20 @@ var courant=null;
 function post(o){return fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(o)}).then(function(r){return r.json().then(function(j){j._s=r.status;return j})})}
 function afficherSuivi(T,parts,neuf){
   courant=T;$("res").classList.remove("cache");
-  var ok=parts.filter(function(p){return p.statut==="envoye"}).length;
+  var ok=parts.filter(function(p){return p.statut==="envoye"}).length,nl=parts.filter(function(p){return p.statut==="lien"}).length,nm=parts.length-nl;
   $("res-titre").textContent=neuf?"C'est tiré et envoyé !":"Suivi de votre tirage";
-  $("res-info").textContent=(T.ev?"« "+T.ev+" » : ":"")+(ok>1?ok+" participants ont reçu leur résultat":ok+" participant a reçu son résultat")+" par e-mail. Personne ne connaît le tirage, pas même vous."+(ok<parts.length?" Certains envois ont échoué : vérifiez l'adresse et renvoyez.":"");
+  $("res-info").textContent=(T.ev?"« "+T.ev+" » : ":"")+(nm?(ok>1?ok+" participants ont reçu leur résultat":ok+" participant a reçu son résultat")+" par e-mail. ":"")+(nl?"Envoyez à "+(nl>1?"chacun des "+nl+" autres":"la dernière personne")+" son lien privé ci-dessous, par WhatsApp ou SMS, sans l'ouvrir vous-même : il dévoile son résultat. ":"Personne ne connaît le tirage, pas même vous.")+(ok<nm?" Certains envois ont échoué : vérifiez l'adresse et renvoyez.":"");
   var rr=$("res-repas");if(T.liste){rr.innerHTML='Liste commune du repas : <a href="/qui-apporte-quoi/#l='+escH(T.liste)+'">voir qui apporte quoi</a>. Les participants la retrouvent sous leur résultat.';rr.classList.remove("cache")}else rr.classList.add("cache");
   var ul=$("suivi");ul.innerHTML="";
   parts.forEach(function(p){
     var li=document.createElement("li");
+    if(p.statut==="lien"){
+      var txt=p.nom+", voici ton lien pour le tirage"+(T.ev?" « "+T.ev+" »":"")+" : tu es le seul à voir à qui tu offres un cadeau. "+p.url;
+      li.innerHTML='<div class="l1"><b>'+escH(p.nom)+'</b><span class="ok">Lien privé</span></div><div class="l2"><span class="em">Ne l\'ouvrez pas : envoyez-le à '+escH(p.nom)+'</span><span class="act"><a class="btn s petit" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt)+'">WhatsApp</a><a class="btn s petit" href="sms:?&body='+encodeURIComponent(txt)+'">SMS</a><button class="btn s petit cp">Copier</button></span></div><p class="msg" role="status"></p>';
+      li.querySelector(".cp").onclick=function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){b.textContent="Copié"});};
+      li.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("partage","lien-"+(a.href.indexOf("wa.me")>0?"wa":"sms"))}catch(e){}})});
+      ul.appendChild(li);return;
+    }
     var st=p.statut==="envoye"?'<span class="ok">Envoyé</span>':'<span class="ko">Échec de l\'envoi</span>';
     li.innerHTML='<div class="l1"><b>'+escH(p.nom)+'</b>'+st+'</div><div class="l2"><span class="em">'+escH(p.email)+'</span><span class="act"><button class="btn s petit r1">Renvoyer</button><button class="btn s petit r2">Corriger l\'e-mail</button></span></div><div class="l3 cache"><input type="email" inputmode="email" aria-label="Nouvelle adresse de '+escH(p.nom)+'" value="'+escH(p.email)+'"><button class="btn s petit r3">Envoyer</button></div><p class="msg" role="status"></p>';
     var msg=li.querySelector(".msg");
@@ -496,7 +503,7 @@ $("tirer").onclick=function(){
   var liste=noms.map(function(n){return n.trim()});
   if(liste.length<3||liste.some(function(n){return !n})){err.textContent="Il faut au moins 3 prénoms, sans ligne vide.";return}
   if(liste.length>40){err.textContent="40 personnes maximum par tirage. Pour un groupe plus grand, faites 2 tirages séparés.";return}
-  for(var q=0;q<liste.length;q++){if(!EMAIL.test(mails[q]||"")){err.textContent=mails[q]?"L'e-mail de "+liste[q]+" n'est pas valide.":"Il manque l'e-mail de "+liste[q]+" : c'est là que son résultat sera envoyé.";var m=document.querySelectorAll("#liste input.mail")[q];m&&m.focus();return}}
+  for(var q=0;q<liste.length;q++){if(mails[q]&&!EMAIL.test(mails[q])){err.textContent="L'e-mail de "+liste[q]+" n'est pas valide (ou laissez la case vide pour recevoir un lien à partager).";var m=document.querySelectorAll("#liste input.mail")[q];m&&m.focus();return}}
   var exv=excValides();
   if(exv.length&&!possible(liste.length,exv)){err.textContent=liste.length===3?"À 3 personnes, une exclusion rend le tirage impossible (les 2 personnes exclues devraient offrir à la même). Retirez l'exclusion ou ajoutez une 4e personne.":"Ces exclusions rendent le tirage impossible : retirez-en une ou ajoutez une personne.";return}
   var o=$("m-orga").value.trim();

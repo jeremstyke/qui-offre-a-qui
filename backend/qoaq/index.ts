@@ -150,8 +150,8 @@ function tirer(n: number, ex: Set<string>) {
 }
 
 async function etat(id: number) {
-  const { data } = await sb.from("qoaq_participants").select("idx,nom,email,envois,statut,last_sent").eq("tirage_id", id).order("idx");
-  return (data || []).map((p) => ({ i: p.idx, nom: p.nom, email: p.email, envois: p.envois, statut: p.statut, le: p.last_sent }));
+  const { data } = await sb.from("qoaq_participants").select("idx,nom,email,envois,statut,last_sent,url").eq("tirage_id", id).order("idx");
+  return (data || []).map((p) => ({ i: p.idx, nom: p.nom, email: p.email, envois: p.envois, statut: p.statut, le: p.last_sent, url: p.statut === "lien" ? p.url : undefined }));
 }
 
 // Listes de repas partagées « qui apporte quoi » : toute personne qui a le lien peut modifier
@@ -343,6 +343,7 @@ Deno.serve(async (req) => {
       let email = p.email;
       const nouv = court(b.email, 254).toLowerCase();
       if (nouv) { if (!EMAIL.test(nouv)) return J({ ok: false, raison: "email" }, 400); email = nouv; }
+      if (!email) return J({ ok: false, raison: "email" }, 400);
       const [ok] = await envoyerLot([mailParticipant({ ...(t as any), liste: t.liste_id, occ: (t as any).occasion } as T, { nom: p.nom, email, url: p.url, jeton: await jeton(id, i) })]);
       await sb.from("qoaq_participants").update({ email, envois: p.envois + 1, statut: ok ? "envoye" : "echec", last_sent: new Date().toISOString() }).eq("id", p.id);
       await sb.from("qoaq_tirages").update({ renvois: t.renvois + 1 }).eq("id", id);
@@ -358,7 +359,7 @@ Deno.serve(async (req) => {
   const parts = Array.isArray(b.parts) ? b.parts.slice(0, MAX_PARTS + 1) : [];
   if (parts.length < 3 || parts.length > MAX_PARTS) return J({ ok: false, raison: "participants" }, 400);
   const P = parts.map((p: any) => ({ nom: court(p?.nom, 40), email: court(p?.email, 254).toLowerCase() }));
-  const bad = P.findIndex((p) => !p.nom || !EMAIL.test(p.email));
+  const bad = P.findIndex((p) => !p.nom || (p.email !== "" && !EMAIL.test(p.email)));
   if (bad > -1) return J({ ok: false, raison: "email", i: bad }, 400);
   const orga = court(b.orga, 254).toLowerCase();
   if (orga && !EMAIL.test(orga)) return J({ ok: false, raison: "orga" }, 400);
@@ -386,29 +387,34 @@ Deno.serve(async (req) => {
   const t: T = { ev, budget, date_ech, liste: listeId, occ };
   const jetons = await Promise.all(P.map((_, i) => jeton(row.id, i)));
   const lignes = P.map((p, i) => ({ tirage_id: row.id, idx: i, nom: p.nom, email: p.email, url: `${SITE}/#r=${code({ e: ev, t: occ, b: budget, d, de: p.nom, a: P[res[i]].nom, l: listeId || undefined })}&p=${jetons[i]}` }));
-  const mails: unknown[] = lignes.map((l, i) => mailParticipant(t, { ...l, jeton: jetons[i] }));
+  // Participants sans e-mail : pas de mail, l'organisateur reçoit leur lien privé à transmettre (WhatsApp, SMS)
+  const avecMail = lignes.map((l, i) => i).filter((i) => lignes[i].email);
+  const mails: unknown[] = avecMail.map((i) => mailParticipant(t, { ...lignes[i], jeton: jetons[i] }));
+  const sansMail = lignes.filter((l) => !l.email);
   const gestion = `${SITE}/#g=${row.id}.${row.gestion}`;
   if (orga) {
     const stop = `${FN}?stop=${row.unsub}`;
     const insOrga = rappel ? "" : `<div style="border:1px solid #e2e8e5;border-radius:12px;padding:14px 16px;margin:16px 0 8px"><p style="margin:0 0 6px;font-size:15px;font-weight:bold">On vous prévient l'an prochain ?</p><p style="margin:0 0 10px;font-size:14px;line-height:1.5;color:#5b6b66">Un rappel pour refaire le tirage en 2 minutes et nos meilleures idées cadeaux avant les fêtes. Désinscription en un clic.</p><a href="${FN}?ins=${await jetonE(orga, "orga")}" style="display:inline-block;background:#1f6b4f;color:#fff;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:10px;font-size:14px">Oui, je m'inscris</a></div>`;
-    const liste = P.map((p) => `<li style="margin:0 0 6px"><b>${esc(p.nom)}</b> <span style="color:#5b6b66">${esc(p.email)}</span></li>`).join("");
+    const liste = P.map((p) => `<li style="margin:0 0 6px"><b>${esc(p.nom)}</b> <span style="color:#5b6b66">${p.email ? esc(p.email) : "sans e-mail : lien privé ci-dessous"}</span></li>`).join("");
+    const liensOrga = sansMail.length ? `<div style="background:#fdf6e3;border-radius:12px;padding:14px 16px;margin:12px 0"><p style="margin:0 0 6px;font-size:15px;font-weight:bold">Liens privés à transmettre</p><p style="margin:0 0 10px;font-size:14px;line-height:1.5">Ces personnes n'ont pas d'e-mail. Envoyez à chacune SON lien (WhatsApp, SMS) sans l'ouvrir vous-même : il dévoile son résultat.</p><ul style="padding-left:18px;margin:0;font-size:14px;line-height:1.6">${sansMail.map((l) => `<li><b>${esc(l.nom)}</b> : <a href="${esc(l.url)}" style="color:#1f6b4f">lien de ${esc(l.nom)}</a></li>`).join("")}</ul></div>` : "";
     mails.push({
       from: FROM, reply_to: REPLY, to: [orga],
       subject: `Tirage « ${ev} » fait : ${P.length} participants prévenus`,
       html: cadre(`Votre tirage « ${esc(ev)} » est fait`,
-        `${infos(t)}<p style="margin:0 0 12px;font-size:15px;line-height:1.5">Chaque participant a reçu son résultat par e-mail. Personne d'autre ne le connaît, pas même vous : vous pouvez donc participer sans tricher.</p><ul style="padding-left:18px;margin:0 0 8px;font-size:15px">${liste}</ul><p style="margin:12px 0 0;font-size:15px;line-height:1.5">Quelqu'un n'a rien reçu ou s'est trompé d'adresse ? Renvoyez-lui son e-mail depuis la page de suivi, sans voir son résultat.</p>${bouton(gestion, "Suivre mon tirage")}${listeId ? `<p style="margin:0;font-size:15px;line-height:1.5">Une liste commune « qui apporte quoi » a été créée pour le repas : <a href="${esc(lienListe(listeId))}" style="color:#1f6b4f;font-weight:bold">voir la liste</a>. Les participants la retrouvent sous leur résultat.</p>` : ""}`,
+        `${infos(t)}<p style="margin:0 0 12px;font-size:15px;line-height:1.5">Chaque participant a reçu son résultat par e-mail. Personne d'autre ne le connaît, pas même vous : vous pouvez donc participer sans tricher.</p><ul style="padding-left:18px;margin:0 0 8px;font-size:15px">${liste}</ul>${liensOrga}<p style="margin:12px 0 0;font-size:15px;line-height:1.5">Quelqu'un n'a rien reçu ou s'est trompé d'adresse ? Renvoyez-lui son e-mail depuis la page de suivi, sans voir son résultat.</p>${bouton(gestion, "Suivre mon tirage")}${listeId ? `<p style="margin:0;font-size:15px;line-height:1.5">Une liste commune « qui apporte quoi » a été créée pour le repas : <a href="${esc(lienListe(listeId))}" style="color:#1f6b4f;font-weight:bold">voir la liste</a>. Les participants la retrouvent sous leur résultat.</p>` : ""}`,
         rappel ? `Vous êtes inscrit à notre newsletter (rappel du tirage de l'an prochain et idées cadeaux). <a href="${esc(stop)}" style="color:#5b6b66">Se désinscrire</a>.` : `Votre adresse sert à cette confirmation et à retrouver vos tirages. Vous ne recevrez rien d'autre sans votre accord.`),
-      text: `Votre tirage « ${ev} » est fait. Chaque participant a reçu son résultat par e-mail, personne d'autre ne le connaît.\n\n` + P.map((p) => `${p.nom} : ${p.email}`).join("\n") + `\n\nSuivre le tirage et renvoyer un e-mail : ${gestion}\n\nQui offre à qui, ${SITE}/` + (rappel ? `\nSe désinscrire de la newsletter : ${stop}` : ""),
+      text: `Votre tirage « ${ev} » est fait. Chaque participant a reçu son résultat par e-mail, personne d'autre ne le connaît.\n\n` + P.map((p) => `${p.nom} : ${p.email || "sans e-mail"}`).join("\n") + (sansMail.length ? "\n\nLiens privés à transmettre (sans les ouvrir) :\n" + sansMail.map((l) => `${l.nom} : ${l.url}`).join("\n") : "") + `\n\nSuivre le tirage et renvoyer un e-mail : ${gestion}\n\nQui offre à qui, ${SITE}/` + (rappel ? `\nSe désinscrire de la newsletter : ${stop}` : ""),
       headers: rappel ? { "List-Unsubscribe": `<${stop}>` } : undefined,
     });
   }
   if (rappel) await sb.from("qoaq_abonnes").upsert({ email: orga, source: "organisateur", occasion: occ, actif: true, desabo_at: null }, { onConflict: "email" });
   const oks = await envoyerLot(mails);
   const now = new Date().toISOString();
-  await sb.from("qoaq_participants").insert(lignes.map((l, i) => ({ ...l, envois: 1, statut: oks[i] ? "envoye" : "echec", last_sent: now })));
-  const nOk = oks.slice(0, lignes.length).filter(Boolean).length;
+  const okDe = (i: number) => oks[avecMail.indexOf(i)];
+  await sb.from("qoaq_participants").insert(lignes.map((l, i) => ({ ...l, envois: l.email ? 1 : 0, statut: !l.email ? "lien" : okDe(i) ? "envoye" : "echec", last_sent: l.email ? now : null })));
+  const nOk = oks.slice(0, avecMail.length).filter(Boolean).length;
   await sb.from("qoaq_tirages").update({ envoyes: oks.filter(Boolean).length, echecs: oks.filter((x) => !x).length }).eq("id", row.id);
   const { count: nJour } = await sb.from("qoaq_tirages").select("id", { count: "exact", head: true }).gte("created_at", new Date(new Date().toDateString()).toISOString());
-  await alerteMoi(`🎁 Nouveau tirage : ${ev} (${P.length} pers.)`, [`Événement : ${ev}`, `Occasion : ${occ || "?"}`, `Participants : ${P.length}`, `Budget : ${budget ? budget + " €" : "non précisé"}`, `Mails envoyés : ${nOk}/${lignes.length}`, `Organisateur avec e-mail : ${orga ? (orga === MOI ? "toi (test)" : "oui") : "non"}`, `Tirages aujourd'hui : ${nJour ?? "?"}`]);
-  return J({ ok: nOk === lignes.length, envoyes: nOk, id: row.id, g: row.gestion, liste: listeId, participants: await etat(row.id) });
+  await alerteMoi(`🎁 Nouveau tirage : ${ev} (${P.length} pers.)`, [`Événement : ${ev}`, `Occasion : ${occ || "?"}`, `Participants : ${P.length}`, `Budget : ${budget ? budget + " €" : "non précisé"}`, `Mails envoyés : ${nOk}/${avecMail.length}`, `Sans e-mail (lien) : ${sansMail.length}`, `Organisateur avec e-mail : ${orga ? (orga === MOI ? "toi (test)" : "oui") : "non"}`, `Tirages aujourd'hui : ${nJour ?? "?"}`]);
+  return J({ ok: nOk === avecMail.length, envoyes: nOk, id: row.id, g: row.gestion, liste: listeId, participants: await etat(row.id) });
 });
