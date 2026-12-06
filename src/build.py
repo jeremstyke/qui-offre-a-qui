@@ -190,7 +190,6 @@ SEO_HOME = """<section class="carte"><h2>Comment faire un tirage au sort de cade
 <div class="vid" data-yt="aLBfOgS4u3o"><button type="button" aria-label="Lire la vidéo : tirage au sort Père Noël secret en ligne, le tuto en 1 minute"><img src="/assets/video-tuto.jpg" alt="Tuto vidéo : faire un tirage au sort Père Noël secret en ligne avec Qui offre à qui" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></button></div>
 <p class="vid-note">La vidéo YouTube ne se charge que si vous cliquez. <a href="https://www.youtube.com/watch?v=aLBfOgS4u3o" rel="noopener">La voir sur YouTube</a>.</p>
 </section>
-<div class="encslot" data-encarto-place style="margin:0 0 18px"></div>
 <section class="carte"><h2>Pourquoi utiliser Qui offre à qui ?</h2>
 <ul class="pq">
 <li><strong>Vraiment secret</strong> : même l'organisateur ne connaît pas le tirage, il peut donc participer.</li>
