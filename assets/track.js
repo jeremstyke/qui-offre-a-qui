@@ -99,3 +99,5 @@ document.addEventListener('click', function(e){
   };
 })();
 
+// Encarto : une annonce dans le texte des guides seulement, jamais sur l'accueil ni sur les outils (décision de Jeremy du 7 déc 2026)
+(function(){try{var p=location.pathname;if(p==='/'||/^\/(retrouver|qui-apporte-quoi|newsletter|mentions-legales|codes-promo|guides)\/?$/.test(p.replace(/\/$/,'').replace(/^$/,'/'))||document.getElementById('outil'))return;var s=document.createElement('script');s.src='https://encartoads.com/e.js';s.async=true;document.head.appendChild(s);}catch(e){}})();
