@@ -1,16 +1,9 @@
-ok accueil Free Christmas present image (cc0) 1024x680
-ok pere-noel-secret-famille Christmas Card Depicting Families Christmas (cc0) 1024x660
-ECHEC secret-santa-a-distance aucune photo utilisable pour « laptop christmas »
-ok regles-pere-noel-secret Free puppy wearing Santa hat (cc0) 1024x683
-ECHEC cadeau-secret-santa-collegue aucune photo utilisable pour « christmas gifts desk »
-ok tirage-au-sort-cadeau-entre-amis Santa riding scooter clipart, Christmas (cc0) 1024x682
-ECHEC idee-cadeau-secret-santa-homme aucune photo utilisable pour « brown gift box »
-ok cadeau-secret-santa-ado Beats Dre headphones, location unknown (cc0) 1024x683
-ok idee-cadeau-humour-secret-santa Free person holding Christmas star (cc0) 1024x819
-ECHEC jeux-echange-cadeaux-noel aucune photo utilisable pour « people exchanging gifts »
-ok message-secret-santa Christmas Card Depicting Botanical Ornamentation (cc0) 1024x716
-ok appli-secret-santa Hand posing smartphone showing Airbnb (cc0) 1024x590
-ECHEC idee-cadeau-5-euros aucune photo utilisable pour « small christmas gift »
-ok idee-cadeau-70-euros None (cc0) 1024x614
-ok idee-cadeau-75-euros Free Christmas gifts image (cc0) 1024x683
-ok idee-cadeau-80-euros Gift box Christmas (cc0) 1024x683
+ok pere-noel-secret-famille copie de idee-cadeau-60-euros
+ok secret-santa-a-distance copie de tirage-au-sort-secret-santa-sans-email
+ok cadeau-secret-santa-collegue copie de idee-cadeau-85-euros
+ok tirage-au-sort-cadeau-entre-amis copie de idee-cadeau-40-euros
+ok idee-cadeau-secret-santa-homme copie de idee-cadeau-30-euros
+ok cadeau-secret-santa-ado copie de idee-cadeau-45-euros
+ok jeux-echange-cadeaux-noel copie de guides
+ok appli-secret-santa copie de tirage-au-sort-secret-santa-whatsapp
+ok idee-cadeau-5-euros copie de idee-cadeau-20-euros
