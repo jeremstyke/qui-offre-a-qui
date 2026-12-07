@@ -40,23 +40,72 @@ p{{font:400 28px/1.35 A;color:#d6e4de;margin-top:22px;max-width:760px}}
 <div class="c"><div class="k">{html.escape(kicker)}</div><h1>{html.escape(titre).replace(' €', '&nbsp;€').replace(' ?', '&nbsp;?').replace(' :', '&nbsp;:')}</h1><p>{html.escape(sous).replace(' :', '&nbsp;:').replace(' ?', '&nbsp;?').replace('e-mail', 'e&#8209;mail')}</p><div class="pills"><span>Gratuit</span><span>Sans compte</span><span>2 minutes</span></div>
 <div class="pied"><img src="{ICON}">Qui offre à qui<span>qui-offre-a-qui.fr</span></div></div>{big}</body></html>"""
 
+
+PHOTOS = os.path.join(ROOT, 'assets', 'photos')
+def photo_de(slug):
+    f = os.path.join(PHOTOS, slug + '.jpg')
+    return f if os.path.exists(f) else None
+
+def page_photo(kicker, titre, sous, photo, gros=None):
+    b64 = base64.b64encode(open(photo, 'rb').read()).decode()
+    big = f'<div class="gros">{html.escape(gros)}</div>' if gros else ''
+    t = html.escape(titre).replace(' €', '&nbsp;€').replace(' ?', '&nbsp;?').replace(' :', '&nbsp;:')
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{FONTS}
+*{{margin:0;box-sizing:border-box}}
+body{{width:1200px;height:630px;font-family:A;position:relative;overflow:hidden;background:#123d34}}
+.ph{{position:absolute;inset:0;background:url(data:image/jpeg;base64,{b64}) center/cover no-repeat}}
+.voile{{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,48,41,.94) 0%,rgba(14,48,41,.86) 42%,rgba(14,48,41,.25) 72%,rgba(14,48,41,0) 100%)}}
+.c{{position:absolute;left:64px;top:58px;width:640px;bottom:54px;display:flex;flex-direction:column;color:#fff}}
+.k{{font:700 25px A;color:#e9b949;margin-bottom:16px}}
+h1{{font:800 {62 if len(titre) < 44 else 54}px/1.05 B;letter-spacing:-.01em;text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.25)}}
+p{{font:400 27px/1.35 A;color:#e3eee9;margin-top:20px}}
+.pied{{margin-top:auto;display:flex;align-items:center;gap:14px;font:700 27px A}}
+.pied img{{width:52px;height:52px}}
+.pied span{{color:#b9d3c9;font-weight:400;margin-left:4px}}
+.gros{{position:absolute;right:46px;bottom:40px;font:800 120px/1 B;color:#fff;background:#b8344a;border-radius:26px;padding:18px 30px;box-shadow:0 10px 40px rgba(0,0,0,.3)}}
+.bande{{position:absolute;left:0;top:0;bottom:0;width:12px;background:#b8344a}}.bande:after{{content:"";position:absolute;left:0;right:0;top:0;height:100%;background:linear-gradient(#e9b949,#e9b949) 0 50%/100% 60px no-repeat}}
+</style></head><body><div class="ph"></div><div class="voile"></div><div class="bande"></div>
+<div class="c"><div class="k">{html.escape(kicker)}</div><h1>{t}</h1><p>{html.escape(sous).replace(' :', '&nbsp;:').replace(' ?', '&nbsp;?').replace('e-mail', 'e&#8209;mail')}</p>
+<div class="pied"><img src="{ICON}">Qui offre à qui<span>qui-offre-a-qui.fr</span></div></div>{big}</body></html>"""
+
+def image_article(slug):
+    """Photo recadrée 1200x675 en WebP pour le haut du guide : /img/<slug>.webp"""
+    f = photo_de(slug)
+    if not f: return
+    im = Image.open(f).convert('RGB'); W, H = 1200, 675
+    r = max(W / im.width, H / im.height); im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
+    x = (im.width - W) // 2; y = (im.height - H) // 2
+    os.makedirs(os.path.join(ROOT, 'img'), exist_ok=True)
+    im.crop((x, y, x + W, y + H)).save(os.path.join(ROOT, 'img', slug + '.webp'), 'WEBP', quality=78, method=6)
+
 def main():
     os.makedirs(os.path.join(ROOT, 'og'), exist_ok=True)
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1200, 'height': 630})
         def shot(htmls, out):
             pg.set_content(htmls); pg.wait_for_timeout(150); pg.screenshot(path=out)
+        def carte(slug, kicker, titre, sous, out_png, gros=None):
+            # Avec photo : image de partage en JPEG (og/<slug>.jpg ou og.jpg) ; sinon l'ancienne carte PNG.
+            ph = photo_de(slug)
+            if ph:
+                out = out_png[:-4] + '.jpg'
+                pg.set_content(page_photo(kicker, titre, sous, ph, gros)); pg.wait_for_timeout(250)
+                pg.screenshot(path=out, type='jpeg', quality=86)
+                if os.path.exists(out_png): os.remove(out_png)
+                image_article(slug)
+            else:
+                shot(page(kicker, titre, sous, gros), out_png)
         # Accueil
-        shot(page("Père Noël secret, Secret Santa", "Le tirage au sort de cadeaux, en 2 minutes", "Chacun reçoit son résultat par e-mail. Même l'organisateur ne sait pas qui offre à qui."), os.path.join(ROOT, 'og.png'))
-        shot(page("Idées et conseils", "Tous nos guides cadeaux", "Des idées par budget, de 5 à 100 €, et des conseils pour organiser votre Père Noël secret."), os.path.join(ROOT, 'og', 'guides.png'))
-        shot(page("Repas de Noël, Nouvel An, anniversaire", "Qui apporte quoi ? La liste du repas", "Partagez un lien, chacun coche ce qu'il apporte. Fini les trois bûches et zéro pain."), os.path.join(ROOT, 'og', 'qui-apporte-quoi.png'))
+        carte('accueil', "Père Noël secret, Secret Santa", "Le tirage au sort de cadeaux, en 2 minutes", "Chacun reçoit son résultat par e-mail. Même l'organisateur ne sait pas qui offre à qui.", os.path.join(ROOT, 'og.png'))
+        carte('guides', "Idées et conseils", "Tous nos guides cadeaux", "Des idées par budget, de 5 à 100 €, et des conseils pour organiser votre Père Noël secret.", os.path.join(ROOT, 'og', 'guides.png'))
+        carte('qui-apporte-quoi', "Repas de Noël, Nouvel An, anniversaire", "Qui apporte quoi ? La liste du repas", "Partagez un lien, chacun coche ce qu'il apporte. Fini les trois bûches et zéro pain.", os.path.join(ROOT, 'og', 'qui-apporte-quoi.png'))
         for q in PAGES:
             t = q['title']; titre, _, reste = t.partition(' : ')
             if 'euros' in q['slug']:
                 b_ = q['slug'].split('-')[-2]
-                shot(page("Idées cadeaux par budget", f"Idée cadeau à {b_} €", reste[:1].upper() + reste[1:] + "."), os.path.join(ROOT, 'og', q['slug'] + '.png'))
+                carte(q['slug'], "Idées cadeaux par budget", f"Idée cadeau à {b_} €", reste[:1].upper() + reste[1:] + ".", os.path.join(ROOT, 'og', q['slug'] + '.png'))
             else:
-                shot(page("Guide Qui offre à qui", titre, ((reste[:1].upper() + reste[1:] + ".") if reste else "Le tirage au sort de cadeaux en ligne.")), os.path.join(ROOT, 'og', q['slug'] + '.png'))
+                carte(q['slug'], "Guide Qui offre à qui", titre, ((reste[:1].upper() + reste[1:] + ".") if reste else "Le tirage au sort de cadeaux en ligne."), os.path.join(ROOT, 'og', q['slug'] + '.png'))
         # Favicons
         for n in (16, 32, 48, 180, 192, 512):
             pg.set_viewport_size({'width': n, 'height': n})

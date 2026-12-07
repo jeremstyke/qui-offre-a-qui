@@ -11,6 +11,8 @@ TAG = 'quioffreaqui-21'
 INDEXNOW = 'da4540821acf4048569bad7fbedc3ee1'
 CSS = open(os.path.join(HERE, 'tool.css')).read()
 EXTRA_CSS = """
+.une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
+
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
 .faq details{border-top:1px solid #e2e8e5}.faq details:last-child{border-bottom:1px solid #e2e8e5}.faq summary{cursor:pointer;font-weight:700;padding:14px 28px 14px 0;list-style:none;position:relative;line-height:1.35}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";position:absolute;right:4px;top:12px;font-size:22px;color:#1f6b4f}.faq details[open] summary:after{content:"\2212"}.faq details p{margin:0 0 14px}.pq li{margin-bottom:6px}
 
@@ -103,6 +105,22 @@ def amz(s):
 
 def esc(s): return html.escape(s, quote=True)
 
+def photo_alt(slug, titre):
+    """Texte alternatif de la photo d'un guide : description de la photo + sujet du guide."""
+    try:
+        m = json.load(open(os.path.join(OUT, 'assets', 'photos', slug + '.json'), encoding='utf-8'))
+        if m.get('id') == 'copie':
+            m = json.load(open(os.path.join(OUT, 'assets', 'photos', m['q'][1:].strip() + '.json'), encoding='utf-8'))
+        t = re.sub(r'^Free |\s*image$|\(.*?\)|<[^>]+>', '', m.get('titre') or '').strip()
+    except Exception:
+        t = ''
+    sujet = titre.split(' : ')[0]
+    return f"{sujet} : photo d'illustration"
+
+def figure(slug, titre):
+    if not os.path.exists(os.path.join(OUT, 'img', slug + '.webp')): return ''
+    return f'<figure class="une"><img src="/img/{slug}.webp" alt="{esc(photo_alt(slug, titre))}" width="1200" height="675" fetchpriority="high" decoding="async"></figure>'
+
 
 # Codes promo affichés sur l'accueil et les guides. Chaque code disparaît tout seul après sa date de fin (fin = AAAA-MM-JJ, inclus).
 PROMOS = [
@@ -119,7 +137,7 @@ def promos_html():
 
 def head(title, desc, path, schema=None, robots='index,follow'):
     _slug = path.strip('/')
-    img = f'/og/{_slug}.png' if _slug and os.path.exists(os.path.join(OUT, 'og', _slug + '.png')) else '/og.png'
+    img = next((f'/og/{_slug}.{e}' for e in ('jpg', 'png') if _slug and os.path.exists(os.path.join(OUT, 'og', _slug + '.' + e))), '/og.jpg' if os.path.exists(os.path.join(OUT, 'og.jpg')) else '/og.png')
     sch = ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in (schema or []))
     return f'''<!DOCTYPE html>
 <html lang="fr">
@@ -238,7 +256,7 @@ for p in PAGES:
     path = f'/{p["slug"]}/'
     body = amz(p["body"])
     qs = re.findall(r'<h3>(.*?)</h3>\s*<p>(.*?)</p>', body.split('Questions fréquentes')[-1], re.S)
-    sch = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "datePublished": p["date"], "dateModified": p.get("updated", p["date"]), "inLanguage": "fr", "mainEntityOfPage": BASE + path, "author": {"@type": "Organization", "name": SITE, "url": BASE + "/"}, "publisher": {"@type": "Organization", "name": SITE, "url": BASE + "/"}},
+    sch = [{"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "datePublished": p["date"], "dateModified": p.get("updated", p["date"]), "inLanguage": "fr", "mainEntityOfPage": BASE + path, **({"image": [BASE + f'/img/{p["slug"]}.webp'] + [BASE + f'/og/{p["slug"]}.{e}' for e in ('jpg',) if os.path.exists(os.path.join(OUT, 'og', p["slug"] + '.' + e))]} if os.path.exists(os.path.join(OUT, 'img', p["slug"] + '.webp')) else {}), "author": {"@type": "Organization", "name": SITE, "url": BASE + "/"}, "publisher": {"@type": "Organization", "name": SITE, "url": BASE + "/"}},
            crumb([{"@type": "ListItem", "position": 2, "name": p["title"], "item": BASE + path}])]
     if qs:
         sch.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": re.sub('<[^>]+>', '', q), "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', a)}} for q, a in qs]})
@@ -252,7 +270,7 @@ for p in PAGES:
     _i = PAGES.index(p)
     rel = (_g[_i % len(_g):] + _g[:_i % len(_g)])[:3] + (_b[_i % len(_b):] + _b[:_i % len(_b)])[:2]
     related = '<h2>À lire aussi</h2>' + cartes(rel)
-    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{body}{promos_html()}{cta}{nlencart('guide')}{related}</article></main>' + foot()
+    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{promos_html()}{cta}{nlencart('guide')}{related}</article></main>' + foot()
     w(f'{p["slug"]}/index.html', html_)
 
 # Page hub des guides
@@ -322,7 +340,11 @@ w('404.html', head("Page introuvable", "Cette page n'existe pas.", "/404.html", 
 
 # Sitemap, robots, CNAME, IndexNow
 urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
-w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>\n' for u, d, pr in urls) + '</urlset>\n')
+def _imgs(u):
+    sl = u.strip('/')
+    t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
+    return ''.join(f'<image:image><image:loc>{BASE}{x}</image:loc></image:image>' for x in t)
+w('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + ''.join(f'<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod><priority>{pr}</priority>{_imgs(u)}</url>\n' for u, d, pr in urls) + '</urlset>\n')
 BOTS = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot", "Applebot-Extended", "DuckDuckBot", "YandexBot", "Qwantbot", "MistralAI-User", "CCBot"]
 w('ads.txt', 'google.com, pub-8638687738606649, DIRECT, f08c47fec0942fa0\n')
 w('robots.txt', 'User-agent: *\nAllow: /\nDisallow: /404.html\nDisallow: /media/\n\n' + ''.join(f'User-agent: {b}\nAllow: /\n\n' for b in BOTS) + f'Sitemap: {BASE}/sitemap.xml\n')
