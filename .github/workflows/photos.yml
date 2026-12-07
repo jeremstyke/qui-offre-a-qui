@@ -1,0 +1,19 @@
+name: Photos
+on:
+  push:
+    paths: ['tools/photos.txt', 'tools/photos.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 tools/photos.py
+      - run: |
+          git config user.name "photos-bot"
+          git config user.email "photos-bot@users.noreply.github.com"
+          git add assets/photos
+          git diff --cached --quiet || (git commit -m "Photos Unsplash" && git pull --rebase && git push)
