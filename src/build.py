@@ -156,7 +156,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 {FONTS}
 <style>{CSS}{EXTRA_CSS}</style>
 {sch}
-<script src="/assets/track.js" defer></script>
+<script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
 '''

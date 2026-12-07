@@ -99,3 +99,53 @@ document.addEventListener('click', function(e){
   };
 })();
 
+
+// 7 déc 2026 (Jeremy) : encart de partage en étiquette en bas des guides (aperçu de l'image de partage + boutons)
+(function(){try{
+  var P = location.pathname;
+  if (P === '/' || /^\/(retrouver|qui-apporte-quoi|newsletter|mentions-legales|codes-promo)\//.test(P)) return;
+  var zone = document.querySelector('main article'); if (!zone || document.getElementById('qq-partage')) return;
+  var url = location.origin + P, titre = (document.querySelector('h1') || {}).textContent || document.title;
+  var U = encodeURIComponent(url + '?src=partage'), T = encodeURIComponent(titre.trim());
+        var ic = {
+          wa: '<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.8-2.7-1.1-4.4-3.9-4.5-4.1-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4 0 .1 0 .7-.4 1.4Z"/>',
+          fb: '<path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2.1A20 20 0 0 0 14.6 2C12.2 2 10.6 3.4 10.6 6v2H8v3.2h2.6V22H14V11.2h2.6L17 8h-3Z"/>',
+          ms: '<path d="M12 2C6.4 2 2 6.1 2 11.5c0 2.9 1.4 5.4 3.6 7.1V22l3.3-1.8c1 .3 2 .4 3.1.4 5.6 0 10-4.1 10-9.5S17.6 2 12 2Zm1 12.8-2.6-2.7-5 2.7 5.5-5.8 2.6 2.7 5-2.7-5.5 5.8Z"/>',
+          sms: '<path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2Zm3 7a1.3 1.3 0 1 0 0 .01Zm5 0a1.3 1.3 0 1 0 0 .01Zm5 0a1.3 1.3 0 1 0 0 .01Z"/>',
+          mail: '<path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.5L4 7.3V17h16V7.3l-8 5.2Zm0-2.3L19 6H5l7 4.2Z"/>',
+          lien: '<path d="M10.6 13.4a1 1 0 0 1 0-1.4l3.5-3.5a3 3 0 1 1 4.2 4.2l-2 2a1 1 0 1 1-1.4-1.4l2-2a1 1 0 1 0-1.4-1.4l-3.5 3.5a1 1 0 0 1-1.4 0Zm2.8-2.8a1 1 0 0 1 0 1.4l-3.5 3.5a3 3 0 1 1-4.2-4.2l2-2a1 1 0 1 1 1.4 1.4l-2 2a1 1 0 1 0 1.4 1.4l3.5-3.5a1 1 0 0 1 1.4 0Z"/>'
+        };
+        var mob = /Android|iPhone|iPad/i.test(navigator.userAgent);
+        var B = [
+          ["wa", "WhatsApp", "#25D366", "https://wa.me/?text=" + T + "%20" + U],
+          ["fb", "Facebook", "#1877F2", "https://www.facebook.com/sharer/sharer.php?u=" + U],
+          mob ? ["ms", "Messenger", "#0084FF", "fb-messenger://share/?link=" + U] : null,
+          mob ? ["sms", "SMS", "#5B6475", "sms:?&body=" + T + "%20" + U] : null,
+          ["mail", "E-mail", "#5B6475", "mailto:?subject=" + T + "&body=" + T + "%0A%0A" + U],
+          ["lien", "Copier le lien", "#123d34", "#"]
+        ].filter(Boolean);
+        // 7 déc 2026 (Jeremy) : encart de partage en forme d'étiquette (aperçu de l'image de partage + boutons).
+        var og = (document.querySelector('meta[property="og:image"]') || {}).content || "";
+        var dom = location.hostname.replace(/^www\./, "");
+        var d = document.createElement("div"); d.id = "qq-partage";
+        d.style.cssText = "margin:30px 0 10px;border:1px solid #dfe3ea;border-radius:18px;background:#fff;box-shadow:0 6px 24px rgba(16,32,74,.08);overflow:hidden;display:flex;flex-wrap:wrap";
+        var h = (og ? '<div style="flex:1 1 240px;max-width:100%;aspect-ratio:1200/630;background:#eef2f6 url(\'' + og.replace(/'/g, "%27") + '\') center/cover no-repeat" role="img" aria-label="Aperçu du partage"></div>' : '') +
+          '<div style="flex:999 1 300px;padding:16px 18px;min-width:0"><p style="margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:.02em;color:#b8344a">Partagez ce guide avec votre groupe</p>' +
+          '<p style="margin:0 0 2px;font-weight:800;font-size:17px;line-height:1.3;color:#172033">' + titre.trim().replace(/</g, "&lt;") + '</p>' +
+          '<p style="margin:0 0 12px;font-size:13px;color:#6b7385">' + dom + '</p><div style="display:flex;flex-wrap:wrap;gap:8px">';
+        if (navigator.share && mob) h += '<button type="button" data-n="natif" style="display:inline-flex;align-items:center;gap:6px;padding:10px 15px;border-radius:999px;border:0;background:#b8344a;color:#fff;font:inherit;font-weight:700;cursor:pointer">Partager</button>';
+        B.forEach(function (b) {
+          h += '<a data-n="' + b[0] + '" href="' + b[3] + '"' + (/^https/.test(b[3]) ? ' target="_blank" rel="noopener"' : '') + ' aria-label="Partager par ' + b[1] + '" style="display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:#f5f7fa;border:1px solid #dfe3ea;color:#172033;text-decoration:none;font-weight:600;font-size:14px"><svg width="18" height="18" viewBox="0 0 24 24" fill="' + b[2] + '" aria-hidden="true">' + ic[b[0]] + '</svg>' + b[1] + '</a>';
+        });
+        d.innerHTML = h + '</div></div>';
+
+  var h2 = [].slice.call(zone.querySelectorAll('h2')).filter(function(x){return /lire aussi/i.test(x.textContent)})[0];
+  if (h2) h2.parentNode.insertBefore(d, h2); else zone.appendChild(d);
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-n]'); if (!a) return;
+    var n = a.getAttribute('data-n');
+    if (n === 'natif') { e.preventDefault(); navigator.share({ title: titre.trim(), url: url + '?src=partage' }).catch(function () {}); }
+    if (n === 'lien') { e.preventDefault(); var ok = function () { var t = a.lastChild; t.textContent = 'Lien copié ✓'; setTimeout(function () { t.textContent = 'Copier le lien'; }, 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, function () { prompt('Copiez le lien :', url); }); else prompt('Copiez le lien :', url); }
+  });
+}catch(e){}})();
