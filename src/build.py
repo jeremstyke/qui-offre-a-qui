@@ -49,6 +49,8 @@ article .meta{color:var(--gris);font-size:14px}
 .voir a:hover{border-color:var(--pin2)}
 .voir b{display:block;font-size:16px;line-height:1.3}
 .voir span{display:block;font-size:14px;color:var(--gris);margin-top:2px}
+.voir img{display:block;width:calc(100% + 28px);height:auto;aspect-ratio:21/9;object-fit:cover;margin:-12px -14px 10px;border-radius:12px 12px 0 0;background:#e7efe9}
+.voir a{overflow:hidden}
 .pcode{background:#fff;border:2px dashed #e9b949;border-radius:16px;padding:18px 20px;margin:20px 0}.pcode h2{margin:0 0 6px}.pc-l{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}.pc-l code{background:#123d34;color:#fff;padding:8px 14px;border-radius:8px;font-weight:700;font-size:1.15em;letter-spacing:.04em}.pc-v{color:#6b7a74;font-size:.9em}
 .promos{background:#fff7e6;border:2px dashed #e9b949;border-radius:16px;padding:18px 20px;margin:28px 0}.promos h2{margin-top:0}.promos ul{padding-left:18px}.promos li{margin:8px 0}.promos code{background:#123d34;color:#fff;padding:2px 8px;border-radius:6px;font-weight:700}.promos .pm{font-size:.85em;color:#6b7a74;margin:8px 0 0}
 footer{background:var(--pin);color:#dfe9e4;text-align:left;margin-top:40px;padding:32px 0 36px}
@@ -98,7 +100,9 @@ def sous(t):
     x = t.split(" : ", 1)[1] if " : " in t else ""
     return x[:1].upper() + x[1:]
 def cartes(liste):
-    return '<div class="voir">' + ''.join(f'<a href="/{q["slug"]}/"><b>{esc(court_titre(q))}</b><span>{esc(sous(q["title"]))}</span></a>' for q in liste) + '</div>'
+    def _img(q):
+        return f'<img src="/img/{q["slug"]}.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">' if os.path.exists(os.path.join(OUT, 'img', q["slug"] + '.webp')) else ''
+    return '<div class="voir">' + ''.join(f'<a href="/{q["slug"]}/">{_img(q)}<b>{esc(court_titre(q))}</b><span>{esc(sous(q["title"]))}</span></a>' for q in liste) + '</div>'
 
 def amz(s):
     return re.sub(r'\{AMZ:([^}]+)\}', lambda m: 'https://www.amazon.fr/s?k=' + quote_plus(m.group(1).strip()) + '&tag=' + TAG, s)
