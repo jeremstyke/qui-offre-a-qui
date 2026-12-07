@@ -90,7 +90,8 @@ footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
 
 .nav-d{display:flex;align-items:center;gap:14px}
 .nav-l{font-weight:700;font-size:15px}
-@media(max-width:480px){.nav-l{display:none}}
+@media(max-width:480px){.nav-l{display:none}.nav-ia{display:inline}}
+.nav-ia .sm{display:none}@media(max-width:480px){.nav-ia .lg{display:none}.nav-ia .sm{display:inline;font-size:14px;white-space:nowrap}}
 .rp-cat h3{margin:14px 0 8px;font-size:17px}
 .rp-cat .ajout{margin-bottom:4px}
 .rp-tete{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
@@ -216,6 +217,17 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 .rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
 }
 
+/* 7 déc 2026 : encart assistant IA dans les guides et à l'accueil */
+.ia-pub{display:flex;align-items:center;gap:14px;margin:22px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#123d34,#1f5a4c);color:#fff!important;text-decoration:none!important;box-shadow:0 6px 20px rgba(18,61,52,.18)}
+.ia-pub .ia-ic{font-size:28px;flex:none}
+.ia-pub b{display:block;font-size:17px;color:#fff}
+.ia-pub small{display:block;font-size:14px;line-height:1.4;color:#d6e4de;margin-top:2px}
+.ia-pub .ia-go{margin-left:auto;flex:none;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 14px;font-size:14px}
+.ia-pub:hover .ia-go{background:#f3d27a}
+@media(max-width:480px){.ia-pub{flex-wrap:wrap}.ia-pub>span:nth-child(2){flex:1 1 200px;min-width:0}.ia-pub .ia-go{margin-left:42px}}
+@media(max-width:480px){nav.top a{white-space:nowrap}nav.top a:first-child{font-size:17px}nav.top a.cta{font-size:14px;padding:7px 10px}.nav-d{gap:10px}}
+.hero .ia-hero{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -286,7 +298,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/trouver-un-cadeau/">Idée cadeau IA</a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>Appli Secret Santa : laquelle choisir ? Le comparatif honnête</h1><p class="meta">Publié le 1 décembre 2026</p><figure class="une"><img src="/img/appli-secret-santa.webp" alt="Appli Secret Santa : photo d&#x27;illustration" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>Appli Secret Santa : laquelle choisir ? Le comparatif honnête</h1><p class="meta">Publié le 1 décembre 2026</p><figure class="une"><img src="/img/appli-secret-santa.webp" alt="Appli Secret Santa : photo d&#x27;illustration" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
 <p>Pour un Secret Santa, vous n'avez pas besoin d'installer une appli. Un site de tirage au sort fait le même travail depuis le navigateur, et surtout, vos participants n'ont rien à télécharger. Une appli devient intéressante seulement si votre groupe veut tout gérer au même endroit pendant des semaines : listes d'envies, discussion, rappels.</p><p class="encart" style="padding:14px 18px;margin:18px 0">🎁 <b>Pas encore fait le tirage ?</b> Sur <a href="/" style="color:#fff">Qui offre à qui</a>, il se fait en 2 minutes, sans compte et gratuitement.</p>
 <p>Voici comment trancher, et ce qu'il faut vérifier avant de choisir.</p>
 <h2>Appli ou site : ce qui change vraiment</h2>
@@ -325,7 +337,7 @@ footer .amz{color:#b9cdc5}
 <div class="idee"><b>Jeu d'ambiance</b><span>Pour lancer la soirée dès l'ouverture des cadeaux</span><a class="btn s petit" href="https://www.amazon.fr/s?k=jeu+de+societe+ambiance&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Mug original</b><span>Le classique qui sert tous les jours</span><a class="btn s petit" href="https://www.amazon.fr/s?k=mug+original+cadeau&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Coffret de thés ou de cafés</b><span>Gourmand, léger et facile à offrir</span><a class="btn s petit" href="https://www.amazon.fr/s?k=coffret+degustation+the&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Chaussettes de Noël</b><span>Petit budget, effet garanti</span><a class="btn s petit" href="https://www.amazon.fr/s?k=chaussettes+noel+originales&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Bougie parfumée</b><span>Une valeur sûre pour un cadeau entre collègues</span><a class="btn s petit" href="https://www.amazon.fr/s?k=bougie+parfumee+cadeau&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div>
 </div>
 <p>Pour d'autres idées selon le montant fixé, voyez nos sélections <a href="/idee-cadeau-10-euros/">à 10 €</a> et <a href="/idee-cadeau-20-euros/">à 20 €</a>, ou nos <a href="/theme-secret-santa/">idées de thèmes</a> pour rendre l'échange plus drôle.</p>
-<h2>Questions fréquentes</h2>
+<a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Des idées sur mesure en 30 secondes</b><small>Décrivez la personne : l'assistant cadeaux IA vous propose 6 idées dans votre budget. Gratuit.</small></span><span class="ia-go">Essayer</span></a><h2>Questions fréquentes</h2>
 <h3>Existe-t-il une appli Secret Santa gratuite et sans compte ?</h3>
 <p>Oui, certaines applis permettent de faire le tirage sans compte. Mais le plus simple reste un site comme Qui offre à qui : gratuit, sans compte et sans rien à installer pour personne.</p>
 <h3>Faut-il que tous les participants installent l'appli ?</h3>

@@ -165,7 +165,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <body>
 '''
 
-NAV = '<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/trouver-un-cadeau/">Idée cadeau IA</a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
+NAV = '<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
 
 def nlform(src, clair=False):
     return f'<form class="nlf" data-src="{src}" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m\'inscris</button></form><p class="nlm" role="status"></p>'
@@ -269,6 +269,14 @@ for p in PAGES:
     cta = '<div class="encart"><b>Faites votre tirage au sort en 2 minutes</b><p>Sans compte et 100 % gratuit : entrez les prénoms et les e-mails, chacun reçoit son résultat en secret.</p><a class="btn" href="' + p.get("outil", "/#outil") + '">' + p.get("outil_txt", "Faire mon tirage gratuit") + '</a></div>'
     promo = '<p class="encart" style="padding:14px 18px;margin:18px 0">🎁 <b>Pas encore fait le tirage ?</b> Sur <a href="/" style="color:#fff">Qui offre à qui</a>, il se fait en 2 minutes, sans compte et gratuitement.</p>'
     body = re.sub(r'(</p>)', r'\1' + promo, body, count=1)
+    # 7 déc 2026 (Jeremy) : mettre en avant l'assistant IA, juste avant la première liste d'idées
+    _bq = ('?b=' + p["slug"].split('-')[-2]) if 'euros' in p["slug"] else ''
+    _ia = '<a class="ia-pub" href="/trouver-un-cadeau/' + _bq + '"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Des idées sur mesure en 30 secondes</b><small>Décrivez la personne : l\'assistant cadeaux IA vous propose 6 idées dans votre budget. Gratuit.</small></span><span class="ia-go">Essayer</span></a>'
+    _k = body.find('<div class="idees">')
+    if _k > 0:
+        _h = body.find('<h2', _k)
+        _k = _h if _h > 0 else _k
+        body = body[:_k] + _ia + body[_k:]
     oth = [q for q in PAGES if q['slug'] != p['slug']]
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
@@ -279,6 +287,8 @@ for p in PAGES:
 
 # Page hub des guides
 hub = head("Tous les guides : idées cadeaux et Père Noël secret", "Tous nos guides : idées cadeaux par budget de 5 à 100 €, selon la personne, et conseils pour organiser un Père Noël secret ou un échange de cadeaux.", "/guides/", [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides Qui offre à qui", "url": BASE + "/guides/"}]) + NAV + '<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › Guides</p><h1>Tous les guides</h1><p>Des idées de cadeaux pour chaque budget et chaque personne, et des conseils pour organiser votre échange. Le tirage au sort, lui, se fait en 2 minutes sur <a href="/">la page d\'accueil</a>, sans compte et gratuitement.</p>' + promos_html() + ''.join(f'<h2>{t}</h2>' + cartes([p for p in PAGES if groupe(p) == g]) for g, t in GROUPES) + '</article></main>' + foot()
+_i1 = hub.find('</p>', hub.find('<h1>Tous les guides</h1>')) + 4
+hub = hub[:_i1] + '<a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Vous cherchez pour quelqu\'un en particulier ?</b><small>L\'assistant cadeaux IA vous propose 6 idées sur mesure, dans votre budget, en 30 secondes.</small></span><span class="ia-go">Essayer</span></a>' + hub[_i1:]
 w('guides/index.html', hub)
 
 # Liste partagée « qui apporte quoi »

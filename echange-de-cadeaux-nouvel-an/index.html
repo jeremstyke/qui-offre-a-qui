@@ -90,7 +90,8 @@ footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
 
 .nav-d{display:flex;align-items:center;gap:14px}
 .nav-l{font-weight:700;font-size:15px}
-@media(max-width:480px){.nav-l{display:none}}
+@media(max-width:480px){.nav-l{display:none}.nav-ia{display:inline}}
+.nav-ia .sm{display:none}@media(max-width:480px){.nav-ia .lg{display:none}.nav-ia .sm{display:inline;font-size:14px;white-space:nowrap}}
 .rp-cat h3{margin:14px 0 8px;font-size:17px}
 .rp-cat .ajout{margin-bottom:4px}
 .rp-tete{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
@@ -216,6 +217,17 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 .rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
 }
 
+/* 7 déc 2026 : encart assistant IA dans les guides et à l'accueil */
+.ia-pub{display:flex;align-items:center;gap:14px;margin:22px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#123d34,#1f5a4c);color:#fff!important;text-decoration:none!important;box-shadow:0 6px 20px rgba(18,61,52,.18)}
+.ia-pub .ia-ic{font-size:28px;flex:none}
+.ia-pub b{display:block;font-size:17px;color:#fff}
+.ia-pub small{display:block;font-size:14px;line-height:1.4;color:#d6e4de;margin-top:2px}
+.ia-pub .ia-go{margin-left:auto;flex:none;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 14px;font-size:14px}
+.ia-pub:hover .ia-go{background:#f3d27a}
+@media(max-width:480px){.ia-pub{flex-wrap:wrap}.ia-pub>span:nth-child(2){flex:1 1 200px;min-width:0}.ia-pub .ia-go{margin-left:42px}}
+@media(max-width:480px){nav.top a{white-space:nowrap}nav.top a:first-child{font-size:17px}nav.top a.cta{font-size:14px;padding:7px 10px}.nav-d{gap:10px}}
+.hero .ia-hero{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -286,7 +298,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/trouver-un-cadeau/">Idée cadeau IA</a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>Échange de cadeaux du Nouvel An : tirage au sort et jeux</h1><p class="meta">Publié le 7 décembre 2026</p><figure class="une"><img src="/img/echange-de-cadeaux-nouvel-an.webp" alt="Échange de cadeaux du Nouvel An : photo d&#x27;illustration" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>Échange de cadeaux du Nouvel An : tirage au sort et jeux</h1><p class="meta">Publié le 7 décembre 2026</p><figure class="une"><img src="/img/echange-de-cadeaux-nouvel-an.webp" alt="Échange de cadeaux du Nouvel An : photo d&#x27;illustration" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
 <p>Noël est passé, les cadeaux de famille sont ouverts, mais la soirée du 31 décembre approche. Un <strong>échange de cadeaux pour le Nouvel An</strong> est une bonne façon d'animer le réveillon entre amis, sans faire exploser le budget. Chacun offre un seul petit cadeau, tiré au sort ou gagné au jeu, et l'ouverture devient un moment de la soirée. Voici comment l'organiser, et trois jeux pour le rendre mémorable.</p><p class="encart" style="padding:14px 18px;margin:18px 0">🎁 <b>Pas encore fait le tirage ?</b> Sur <a href="/" style="color:#fff">Qui offre à qui</a>, il se fait en 2 minutes, sans compte et gratuitement.</p>
 <h2>Pourquoi un échange de cadeaux au réveillon ?</h2>
 <p>Le soir du 31, on attend minuit pendant de longues heures. Un échange de cadeaux donne un rendez-vous à la soirée, crée des rires et laisse à chacun un petit souvenir de la nouvelle année. Comme il arrive juste après Noël, on garde des budgets modestes : l'idée est de s'amuser, pas de refaire une deuxième tournée de gros cadeaux.</p>
@@ -321,7 +333,7 @@ footer .amz{color:#b9cdc5}
 <div class="idee"><b>Agenda ou planner 2027</b><span>Pour commencer l'année bien organisé</span><a class="btn s petit" href="https://www.amazon.fr/s?k=agenda+2027&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Jeu de cartes d'ambiance</b><span>À ouvrir et à jouer tout de suite</span><a class="btn s petit" href="https://www.amazon.fr/s?k=jeu+de+cartes+soiree&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Flûtes à champagne originales</b><span>Pour trinquer à minuit</span><a class="btn s petit" href="https://www.amazon.fr/s?k=flutes+champagne+originales&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Carnet de résolutions</b><span>Le cadeau qui colle au thème</span><a class="btn s petit" href="https://www.amazon.fr/s?k=carnet+objectifs+annee&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Boîte de chocolats fins</b><span>Gourmand et toujours bien reçu</span><a class="btn s petit" href="https://www.amazon.fr/s?k=coffret+chocolats&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div>
 </div>
 <p>À court d'idées pour une personne en particulier ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous en propose 6 dans votre budget, en 30 secondes.</p>
-<h2>Questions fréquentes</h2>
+<a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Des idées sur mesure en 30 secondes</b><small>Décrivez la personne : l'assistant cadeaux IA vous propose 6 idées dans votre budget. Gratuit.</small></span><span class="ia-go">Essayer</span></a><h2>Questions fréquentes</h2>
 <h3>Peut-on refaire le même groupe qu'à Noël ?</h3>
 <p>Oui. Si vous avez fait le tirage de Noël sur Qui offre à qui, l'e-mail de l'organisateur contient un lien pour refaire le tirage avec les mêmes personnes : changez simplement le type et le nom de l'événement : le tirage évite que chacun retombe sur la même personne.</p>
 <h3>Quand faire l'échange pendant la soirée ?</h3>

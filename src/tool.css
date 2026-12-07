@@ -75,7 +75,8 @@ footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
 
 .nav-d{display:flex;align-items:center;gap:14px}
 .nav-l{font-weight:700;font-size:15px}
-@media(max-width:480px){.nav-l{display:none}}
+@media(max-width:480px){.nav-l{display:none}.nav-ia{display:inline}}
+.nav-ia .sm{display:none}@media(max-width:480px){.nav-ia .lg{display:none}.nav-ia .sm{display:inline;font-size:14px;white-space:nowrap}}
 .rp-cat h3{margin:14px 0 8px;font-size:17px}
 .rp-cat .ajout{margin-bottom:4px}
 .rp-tete{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
@@ -200,3 +201,14 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 .rp-grille tr.fantome{grid-template-areas:"quoi quoi quoi"}
 .rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
 }
+
+/* 7 déc 2026 : encart assistant IA dans les guides et à l'accueil */
+.ia-pub{display:flex;align-items:center;gap:14px;margin:22px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#123d34,#1f5a4c);color:#fff!important;text-decoration:none!important;box-shadow:0 6px 20px rgba(18,61,52,.18)}
+.ia-pub .ia-ic{font-size:28px;flex:none}
+.ia-pub b{display:block;font-size:17px;color:#fff}
+.ia-pub small{display:block;font-size:14px;line-height:1.4;color:#d6e4de;margin-top:2px}
+.ia-pub .ia-go{margin-left:auto;flex:none;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 14px;font-size:14px}
+.ia-pub:hover .ia-go{background:#f3d27a}
+@media(max-width:480px){.ia-pub{flex-wrap:wrap}.ia-pub>span:nth-child(2){flex:1 1 200px;min-width:0}.ia-pub .ia-go{margin-left:42px}}
+@media(max-width:480px){nav.top a{white-space:nowrap}nav.top a:first-child{font-size:17px}nav.top a.cta{font-size:14px;padding:7px 10px}.nav-d{gap:10px}}
+.hero .ia-hero{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px}

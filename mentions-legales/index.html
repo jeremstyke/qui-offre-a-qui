@@ -90,7 +90,8 @@ footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
 
 .nav-d{display:flex;align-items:center;gap:14px}
 .nav-l{font-weight:700;font-size:15px}
-@media(max-width:480px){.nav-l{display:none}}
+@media(max-width:480px){.nav-l{display:none}.nav-ia{display:inline}}
+.nav-ia .sm{display:none}@media(max-width:480px){.nav-ia .lg{display:none}.nav-ia .sm{display:inline;font-size:14px;white-space:nowrap}}
 .rp-cat h3{margin:14px 0 8px;font-size:17px}
 .rp-cat .ajout{margin-bottom:4px}
 .rp-tete{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
@@ -216,6 +217,17 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 .rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
 }
 
+/* 7 déc 2026 : encart assistant IA dans les guides et à l'accueil */
+.ia-pub{display:flex;align-items:center;gap:14px;margin:22px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#123d34,#1f5a4c);color:#fff!important;text-decoration:none!important;box-shadow:0 6px 20px rgba(18,61,52,.18)}
+.ia-pub .ia-ic{font-size:28px;flex:none}
+.ia-pub b{display:block;font-size:17px;color:#fff}
+.ia-pub small{display:block;font-size:14px;line-height:1.4;color:#d6e4de;margin-top:2px}
+.ia-pub .ia-go{margin-left:auto;flex:none;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 14px;font-size:14px}
+.ia-pub:hover .ia-go{background:#f3d27a}
+@media(max-width:480px){.ia-pub{flex-wrap:wrap}.ia-pub>span:nth-child(2){flex:1 1 200px;min-width:0}.ia-pub .ia-go{margin-left:42px}}
+@media(max-width:480px){nav.top a{white-space:nowrap}nav.top a:first-child{font-size:17px}nav.top a.cta{font-size:14px;padding:7px 10px}.nav-d{gap:10px}}
+.hero .ia-hero{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -286,7 +298,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/trouver-un-cadeau/">Idée cadeau IA</a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><h1>Mentions légales et confidentialité</h1>
+<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><h1>Mentions légales et confidentialité</h1>
 <h2>Éditeur</h2><p>Jérémy Dacier-Jury, 9 passage des Tisserands, 38790 Charantonnay. Contact : <a href="mailto:contact@cvlibre.com">contact@cvlibre.com</a>.</p>
 <h2>Hébergement</h2><p>GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
 <h2>Données personnelles</h2><p>Le tirage au sort est fait sur nos serveurs (Supabase, hébergé dans l'Union européenne) pour que personne, pas même l'organisateur, ne connaisse les résultats. Les prénoms et les adresses e-mail des participants servent uniquement à leur envoyer leur résultat (prestataire d'envoi : Resend) et à permettre à l'organisateur de renvoyer un e-mail. Ils sont supprimés automatiquement 8 mois après le tirage. Vos derniers tirages sont gardés sur votre appareil (stockage local du navigateur) ; vous pouvez les effacer à tout moment.</p><p><strong>Newsletter.</strong> Vous pouvez vous inscrire à notre newsletter (idées cadeaux, rappel du tirage de l'année suivante, 2 e-mails par mois au plus) en cliquant sur un bouton d'inscription, en cochant la case prévue lors du tirage ou en saisissant votre adresse dans un formulaire du site (vous confirmez alors par un clic dans un e-mail). Nous gardons votre prénom et votre adresse jusqu'à votre désinscription, possible en un clic dans chaque e-mail. Base légale : votre consentement. Sans cette inscription, nous n'écrivons jamais aux participants pour autre chose que leur tirage.</p><p><strong>E-mail de l'organisateur (facultatif).</strong> Il sert à envoyer la confirmation et le lien de suivi, et à retrouver vos tirages sur demande. Il est supprimé 8 mois après le tirage, sauf si vous vous inscrivez à la newsletter. Pour exercer vos droits (accès, suppression), écrivez à contact@cvlibre.com.</p><p>Nous mesurons l'audience de façon anonyme (pages vues, clics vers Amazon), sans donnée permettant de vous identifier.</p><p><strong>Publicité Microsoft.</strong> Nous utilisons la balise Microsoft Advertising (UET) pour mesurer l'efficacité de nos annonces sur Bing, par exemple savoir si un tirage a été créé après un clic sur une annonce. Ses cookies ne sont déposés que si vous acceptez les cookies publicitaires dans le message de consentement ; sinon, elle fonctionne sans cookie. En savoir plus sur <a href="https://privacy.microsoft.com/fr-fr/privacystatement" rel="noopener">la déclaration de confidentialité de Microsoft</a>.</p><p><strong>Vidéos.</strong> Les vidéos YouTube du site ne se chargent que si vous cliquez dessus, en mode « confidentialité renforcée » (youtube-nocookie.com). Une fois lancée, la vidéo est soumise aux règles de confidentialité de Google.</p><p><strong>Publicité.</strong> Le site affiche des annonces Google AdSense. Google et ses partenaires peuvent utiliser des cookies pour diffuser des annonces, personnalisées ou non selon votre choix dans le message de consentement. Vous pouvez modifier ce choix à tout moment et en savoir plus sur <a href="https://policies.google.com/technologies/ads?hl=fr" rel="noopener">la page de Google consacrée à la publicité</a>.</p>

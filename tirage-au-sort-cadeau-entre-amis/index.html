@@ -90,7 +90,8 @@ footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
 
 .nav-d{display:flex;align-items:center;gap:14px}
 .nav-l{font-weight:700;font-size:15px}
-@media(max-width:480px){.nav-l{display:none}}
+@media(max-width:480px){.nav-l{display:none}.nav-ia{display:inline}}
+.nav-ia .sm{display:none}@media(max-width:480px){.nav-ia .lg{display:none}.nav-ia .sm{display:inline;font-size:14px;white-space:nowrap}}
 .rp-cat h3{margin:14px 0 8px;font-size:17px}
 .rp-cat .ajout{margin-bottom:4px}
 .rp-tete{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
@@ -216,6 +217,17 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 .rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
 }
 
+/* 7 déc 2026 : encart assistant IA dans les guides et à l'accueil */
+.ia-pub{display:flex;align-items:center;gap:14px;margin:22px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#123d34,#1f5a4c);color:#fff!important;text-decoration:none!important;box-shadow:0 6px 20px rgba(18,61,52,.18)}
+.ia-pub .ia-ic{font-size:28px;flex:none}
+.ia-pub b{display:block;font-size:17px;color:#fff}
+.ia-pub small{display:block;font-size:14px;line-height:1.4;color:#d6e4de;margin-top:2px}
+.ia-pub .ia-go{margin-left:auto;flex:none;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 14px;font-size:14px}
+.ia-pub:hover .ia-go{background:#f3d27a}
+@media(max-width:480px){.ia-pub{flex-wrap:wrap}.ia-pub>span:nth-child(2){flex:1 1 200px;min-width:0}.ia-pub .ia-go{margin-left:42px}}
+@media(max-width:480px){nav.top a{white-space:nowrap}nav.top a:first-child{font-size:17px}nav.top a.cta{font-size:14px;padding:7px 10px}.nav-d{gap:10px}}
+.hero .ia-hero{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -286,7 +298,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/trouver-un-cadeau/">Idée cadeau IA</a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>Tirage au sort cadeau entre amis : organiser l&#x27;échange</h1><p class="meta">Publié le 3 décembre 2026</p><figure class="une"><img src="/img/tirage-au-sort-cadeau-entre-amis.webp" alt="Tirage au sort cadeau entre amis : photo d&#x27;illustration" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
+<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>Tirage au sort cadeau entre amis : organiser l&#x27;échange</h1><p class="meta">Publié le 3 décembre 2026</p><figure class="une"><img src="/img/tirage-au-sort-cadeau-entre-amis.webp" alt="Tirage au sort cadeau entre amis : photo d&#x27;illustration" width="1200" height="675" fetchpriority="high" decoding="async"></figure>
 <p>Entre amis, offrir un cadeau à chacun coûte vite cher et finit souvent en petites babioles achetées en vitesse. Le <strong>tirage au sort de cadeaux entre amis</strong> règle le problème : chacun offre un seul cadeau, choisi avec soin, à la personne que le hasard lui a attribuée. Voici comment l'organiser pour que tout le monde joue le jeu, des invitations jusqu'à la soirée d'échange.</p><p class="encart" style="padding:14px 18px;margin:18px 0">🎁 <b>Pas encore fait le tirage ?</b> Sur <a href="/" style="color:#fff">Qui offre à qui</a>, il se fait en 2 minutes, sans compte et gratuitement.</p>
 <h2>Étape 1 : réunir le groupe et fixer la date</h2>
 <p>Commencez par lister qui participe. Entre amis, le plus simple est de proposer l'idée dans votre groupe de discussion et de laisser deux ou trois jours pour répondre. Fixez en même temps la date de l'échange : la soirée où tout le monde se retrouve, ou une date limite d'envoi si certains vivent loin. Prévoyez au moins deux semaines entre le tirage et l'échange, pour que chacun ait le temps de chercher.</p>
@@ -314,7 +326,7 @@ footer .amz{color:#b9cdc5}
 <div class="idees">
 <div class="idee"><b>Jeu de société d'ambiance</b><span>Pour rejouer ensemble aux prochaines soirées</span><a class="btn s petit" href="https://www.amazon.fr/s?k=jeu+de+societe+ambiance&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Coffret de bières ou de thés</b><span>À partager ou à garder pour soi</span><a class="btn s petit" href="https://www.amazon.fr/s?k=coffret+degustation&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Bougie parfumée</b><span>Le petit cadeau douillet qui plaît à presque tous</span><a class="btn s petit" href="https://www.amazon.fr/s?k=bougie+parfumee&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Mug personnalisé</b><span>Avec une photo ou une blague de la bande</span><a class="btn s petit" href="https://www.amazon.fr/s?k=mug+personnalise+photo&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div><div class="idee"><b>Carnet de recettes à remplir</b><span>Pour l'ami qui cuisine pour tout le monde</span><a class="btn s petit" href="https://www.amazon.fr/s?k=carnet+de+recettes+a+remplir&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div>
 </div>
-<h2>Questions fréquentes</h2>
+<a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Des idées sur mesure en 30 secondes</b><small>Décrivez la personne : l'assistant cadeaux IA vous propose 6 idées dans votre budget. Gratuit.</small></span><span class="ia-go">Essayer</span></a><h2>Questions fréquentes</h2>
 <h3>Combien d'amis faut-il pour un tirage au sort ?</h3>
 <p>Dès 3 personnes, le jeu fonctionne. Il devient vraiment amusant à partir de 5 ou 6, quand on ne peut plus deviner facilement qui a tiré qui.</p>
 <h3>Que faire si un ami ne vient pas à la soirée ?</h3>
