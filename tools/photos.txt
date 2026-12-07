@@ -1,4 +1,4 @@
-# Photos des pages (Openverse, licences CC0 ou domaine public : aucune attribution obligatoire).
+# Photos des pages (Openverse, source rawpixel, licences CC0 ou domaine public : aucune attribution obligatoire).
 # Format : slug | recherche en anglais | rang (facultatif, 0 = premier résultat libre)
 # Une ligne ici + push = GitHub Actions télécharge la photo dans assets/photos/<slug>.jpg (le bac à sable n'a pas accès au web).
 # Pour changer une photo : changer le rang ou la recherche, puis push.

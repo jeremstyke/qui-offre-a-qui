@@ -22,10 +22,10 @@ for slug, q, rang in lignes:
     meta_f = os.path.join(OUT, slug + '.json'); dest = os.path.join(OUT, slug + '.jpg')
     if os.path.exists(meta_f) and os.path.exists(dest):
         m = json.load(open(meta_f))
-        if m.get('q') == q and m.get('rang') == rang: continue
+        if m.get('q') == q and m.get('rang') == rang and m.get('src') == 'rawpixel': continue
         utilises.discard(m.get('id'))
     try:
-        u = 'https://api.openverse.org/v1/images/?' + urllib.parse.urlencode({'q': q, 'license': 'cc0,pdm', 'aspect_ratio': 'wide', 'size': 'large', 'mature': 'false', 'page_size': 20})
+        u = 'https://api.openverse.org/v1/images/?' + urllib.parse.urlencode({'q': q, 'license': 'cc0,pdm', 'source': 'rawpixel', 'aspect_ratio': 'wide', 'mature': 'false', 'page_size': 20})
         res = json.loads(get(u))['results']
         libres = [r for r in res if r['id'] not in utilises]
         ok = False
@@ -35,7 +35,7 @@ for slug, q, rang in lignes:
                 if im.width < 1000: continue
                 if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
                 im.save(dest, 'JPEG', quality=82, optimize=True, progressive=True)
-                json.dump({'id': r['id'], 'q': q, 'rang': rang, 'titre': r.get('title'), 'auteur': r.get('creator'), 'licence': r.get('license'), 'source': r.get('foreign_landing_url'), 'w': im.width, 'h': im.height}, open(meta_f, 'w'), ensure_ascii=False)
+                json.dump({'id': r['id'], 'q': q, 'rang': rang, 'titre': r.get('title'), 'auteur': r.get('creator'), 'licence': r.get('license'), 'source': r.get('foreign_landing_url'), 'w': im.width, 'h': im.height, 'src': 'rawpixel'}, open(meta_f, 'w'), ensure_ascii=False)
                 utilises.add(r['id']); ok = True
                 rapport.append(f'ok {slug} {r.get("title")} ({r.get("license")}) {im.width}x{im.height}')
                 break
