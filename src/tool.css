@@ -179,7 +179,9 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 /* 7 déc 2026 : tableau lisible sur téléphone (une ligne = Quoi en entier, puis Qui et Note dessous) */
 @media(max-width:600px){
 .rp-barre{padding:6px 0;gap:6px;flex-wrap:nowrap}
-.rp-barre #rp-share{flex:1 1 auto;font-size:15px;padding:10px 12px}
+.rp-barre #rp-share{flex:1 1 auto;font-size:15px;padding:10px 10px;white-space:nowrap}
+.rp-barre .act .btn{font-size:13px!important;padding:9px 9px!important}
+.rp-grille td{border-radius:0!important}
 .rp-barre .act .btn{padding:9px 11px;font-size:14px;white-space:nowrap}
 .rp-scroll{overflow:visible;margin:0;padding:0}
 .rp-grille,.rp-grille tbody{display:block;min-width:0}
