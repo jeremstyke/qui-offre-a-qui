@@ -1,43 +1,45 @@
-# Photos des pages (Unsplash, licence libre). Format : slug id_unsplash
-# Une nouvelle ligne ici + push = la photo est téléchargée par GitHub Actions dans assets/photos/<slug>.jpg
-accueil Op-JsgdPNfE
-guides gd4lUwh5Pwo
-qui-apporte-quoi M3UgvRddNMM
-pere-noel-secret-famille 1wFr5XpuZAY
-secret-santa-a-distance cTanNCqGYc4
-regles-pere-noel-secret dpe-Kt42UsU
-cadeau-secret-santa-collegue I2f_r0jj73U
-jeu-ange-gardien ty5DrB3kHFY
-tirage-au-sort-secret-santa-sans-email JhD1rSCUmFE
-tirage-au-sort-cadeau-entre-amis ociDdchER6c
-idee-cadeau-secret-santa-homme bNPIoil02tU
-idee-cadeau-secret-santa-femme m75w9Kv7vaE
-cadeau-secret-santa-ado rYnQwRsNpE0
-idee-cadeau-humour-secret-santa KRplo2P03PQ
-cadeau-secret-santa-dernier-moment Ai7XDkELooE
-tirage-au-sort-secret-santa-whatsapp VGlfBCUOH5U
-jeux-echange-cadeaux-noel bFqzRkdVsxE
-liste-envies-secret-santa -0GeZKsGlqo
-theme-secret-santa PxM8aeJbzvk
-message-secret-santa f94JPVrDbnY
-appli-secret-santa PyO1DiAFPPQ
-idee-cadeau-5-euros mTkXSSScrzw
-idee-cadeau-10-euros xDyeP4qLHh8
-idee-cadeau-15-euros Pe_2h7aMb3g
-idee-cadeau-20-euros v7jlNFuKF14
-idee-cadeau-25-euros cIYvyZ5Z_2g
-idee-cadeau-30-euros PxM8aeJbzvk
-idee-cadeau-35-euros bFqzRkdVsxE
-idee-cadeau-40-euros Op-JsgdPNfE
-idee-cadeau-45-euros f94JPVrDbnY
-idee-cadeau-50-euros gd4lUwh5Pwo
-idee-cadeau-55-euros KRplo2P03PQ
-idee-cadeau-60-euros m75w9Kv7vaE
-idee-cadeau-65-euros bNPIoil02tU
-idee-cadeau-70-euros 1wFr5XpuZAY
-idee-cadeau-75-euros mTkXSSScrzw
-idee-cadeau-80-euros v7jlNFuKF14
-idee-cadeau-85-euros I2f_r0jj73U
-idee-cadeau-90-euros xDyeP4qLHh8
-idee-cadeau-95-euros Op-JsgdPNfE
-idee-cadeau-100-euros gd4lUwh5Pwo
+# Photos des pages (Openverse, licences CC0 ou domaine public : aucune attribution obligatoire).
+# Format : slug | recherche en anglais | rang (facultatif, 0 = premier résultat libre)
+# Une ligne ici + push = GitHub Actions télécharge la photo dans assets/photos/<slug>.jpg (le bac à sable n'a pas accès au web).
+# Pour changer une photo : changer le rang ou la recherche, puis push.
+accueil | christmas gifts under tree | 0
+guides | wrapped christmas presents | 0
+qui-apporte-quoi | christmas dinner table | 0
+pere-noel-secret-famille | family christmas presents | 0
+secret-santa-a-distance | video call christmas | 0
+regles-pere-noel-secret | secret santa | 0
+cadeau-secret-santa-collegue | office christmas party | 0
+jeu-ange-gardien | christmas candle | 0
+tirage-au-sort-secret-santa-sans-email | smartphone christmas | 0
+tirage-au-sort-cadeau-entre-amis | friends christmas party | 0
+idee-cadeau-secret-santa-homme | gift box man | 0
+idee-cadeau-secret-santa-femme | gift box ribbon pink | 0
+cadeau-secret-santa-ado | teenager christmas | 0
+idee-cadeau-humour-secret-santa | funny christmas sweater | 0
+cadeau-secret-santa-dernier-moment | christmas shopping | 0
+tirage-au-sort-secret-santa-whatsapp | phone message | 0
+jeux-echange-cadeaux-noel | gift exchange | 0
+liste-envies-secret-santa | christmas wish list | 0
+theme-secret-santa | christmas decorations | 0
+message-secret-santa | christmas card writing | 0
+appli-secret-santa | smartphone app | 0
+idee-cadeau-5-euros | small gift | 0
+idee-cadeau-10-euros | christmas mug | 0
+idee-cadeau-15-euros | hot chocolate | 0
+idee-cadeau-20-euros | christmas present | 0
+idee-cadeau-25-euros | scented candle | 0
+idee-cadeau-30-euros | gift wrapping | 0
+idee-cadeau-35-euros | christmas gift box | 0
+idee-cadeau-40-euros | presents christmas | 0
+idee-cadeau-45-euros | gift bag | 0
+idee-cadeau-50-euros | christmas gifts | 1
+idee-cadeau-55-euros | wrapped gifts | 0
+idee-cadeau-60-euros | christmas tree presents | 0
+idee-cadeau-65-euros | gift ribbon | 0
+idee-cadeau-70-euros | holiday gifts | 0
+idee-cadeau-75-euros | present box | 0
+idee-cadeau-80-euros | christmas morning gifts | 0
+idee-cadeau-85-euros | gift boxes | 0
+idee-cadeau-90-euros | christmas presents table | 0
+idee-cadeau-95-euros | gifts | 0
+idee-cadeau-100-euros | luxury gift | 0

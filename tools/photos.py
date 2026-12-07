@@ -1,29 +1,50 @@
-# Télécharge les photos de tools/photos.txt (Unsplash) dans assets/photos/<slug>.jpg, 1600 px de large.
-# Lancé par GitHub Actions (.github/workflows/photos.yml) : le bac à sable de Claude n'a pas accès à Unsplash.
-import os, io, re, urllib.request
+# Télécharge les photos de tools/photos.txt depuis Openverse (CC0 / domaine public), 1600 px de large max,
+# dans assets/photos/<slug>.jpg (+ <slug>.json : source, auteur, licence). Lancé par GitHub Actions.
+import os, io, json, urllib.request, urllib.parse
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'assets', 'photos'); os.makedirs(OUT, exist_ok=True)
+H = {'User-Agent': 'qui-offre-a-qui.fr photos (contact juryjeremy@gmail.com)'}
+def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=60).read()
+lignes = []
+for l in open(os.path.join(ROOT, 'tools', 'photos.txt'), encoding='utf-8'):
+    l = l.strip()
+    if not l or l.startswith('#'): continue
+    p = [x.strip() for x in l.split('|')]
+    lignes.append((p[0], p[1], int(p[2]) if len(p) > 2 and p[2] else 0))
+utilises = set()
+for f in os.listdir(OUT):
+    if f.endswith('.json'):
+        try: utilises.add(json.load(open(os.path.join(OUT, f)))['id'])
+        except Exception: pass
 rapport = []
-for ligne in open(os.path.join(ROOT, 'tools', 'photos.txt'), encoding='utf-8'):
-    ligne = ligne.strip()
-    if not ligne or ligne.startswith('#'): continue
-    slug, pid = ligne.split()[:2]
-    dest = os.path.join(OUT, slug + '.jpg')
-    marque = os.path.join(OUT, slug + '.id')
-    if os.path.exists(dest) and os.path.exists(marque) and open(marque).read().strip() == pid: continue
+for slug, q, rang in lignes:
+    meta_f = os.path.join(OUT, slug + '.json'); dest = os.path.join(OUT, slug + '.jpg')
+    if os.path.exists(meta_f) and os.path.exists(dest):
+        m = json.load(open(meta_f))
+        if m.get('q') == q and m.get('rang') == rang: continue
+        utilises.discard(m.get('id'))
     try:
-        H = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', 'Accept-Language': 'fr'}
-        page = urllib.request.urlopen(urllib.request.Request(f'https://unsplash.com/photos/{pid}', headers=H), timeout=60).read().decode('utf-8', 'ignore')
-        m = re.search(r'https://images\.unsplash\.com/photo-[A-Za-z0-9_-]+', page)
-        if not m: raise Exception('pas de photo libre (Unsplash+ ?)')
-        data = urllib.request.urlopen(urllib.request.Request(m.group(0) + '?w=1600&q=82&fm=jpg', headers=H), timeout=60).read()
-        im = Image.open(io.BytesIO(data)).convert('RGB')
-        if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
-        im.save(dest, 'JPEG', quality=82, optimize=True, progressive=True)
-        open(marque, 'w').write(pid)
-        rapport.append(f'ok {slug} {pid} {im.width}x{im.height}')
+        u = 'https://api.openverse.org/v1/images/?' + urllib.parse.urlencode({'q': q, 'license': 'cc0,pdm', 'aspect_ratio': 'wide', 'size': 'large', 'mature': 'false', 'page_size': 20})
+        res = json.loads(get(u))['results']
+        libres = [r for r in res if r['id'] not in utilises]
+        ok = False
+        for r in libres[rang:]:
+            try:
+                im = Image.open(io.BytesIO(get(r['url']))).convert('RGB')
+                if im.width < 1000: continue
+                if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+                im.save(dest, 'JPEG', quality=82, optimize=True, progressive=True)
+                json.dump({'id': r['id'], 'q': q, 'rang': rang, 'titre': r.get('title'), 'auteur': r.get('creator'), 'licence': r.get('license'), 'source': r.get('foreign_landing_url'), 'w': im.width, 'h': im.height}, open(meta_f, 'w'), ensure_ascii=False)
+                utilises.add(r['id']); ok = True
+                rapport.append(f'ok {slug} {r.get("title")} ({r.get("license")}) {im.width}x{im.height}')
+                break
+            except Exception as e:
+                continue
+        if not ok: rapport.append(f'ECHEC {slug} aucune photo utilisable pour « {q} »')
     except Exception as e:
-        rapport.append(f'ECHEC {slug} {pid} {e}')
+        rapport.append(f'ECHEC {slug} {e}')
+for f in os.listdir(OUT):
+    if f.endswith('.id'): os.remove(os.path.join(OUT, f))
 open(os.path.join(OUT, 'rapport.txt'), 'w').write('\n'.join(rapport) + '\n')
 print('\n'.join(rapport))

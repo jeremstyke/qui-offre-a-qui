@@ -1,7 +1,7 @@
 name: Photos
 on:
   push:
-    paths: ['tools/photos.txt', 'tools/photos.py', 'tools/sonde.py']
+    paths: ['tools/photos.txt', 'tools/photos.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install pillow
-      - run: python3 tools/photos.py; python3 tools/sonde.py
+      - run: python3 tools/photos.py
       - run: |
           git config user.name "photos-bot"
           git config user.email "photos-bot@users.noreply.github.com"
