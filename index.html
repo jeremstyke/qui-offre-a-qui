@@ -450,7 +450,7 @@ function anProchain(T){
   var z=$("an-prochain");if(!z){z=document.createElement("div");z.id="an-prochain";z.style.cssText="margin:18px 0 0;padding:16px 18px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";$("suivi").parentNode.insertBefore(z,$("suivi").nextSibling)}
   if(!T.g){z.classList.add("cache");return}z.classList.remove("cache");
   var u="https://qui-offre-a-qui.fr/#refaire="+T.id+"."+T.g;
-  z.innerHTML='<b>L\'an prochain, refaites ce tirage en 1 clic</b><p style="margin:6px 0 12px">Mêmes personnes, et personne ne retombe sur la même personne que cette année. Gardez le lien ou ajoutez un rappel à votre agenda pour mi-novembre.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn petit" id="ap-ics" download="rappel-tirage.ics" href="#">Rappel dans mon agenda</a><button class="btn s petit" id="ap-copie" type="button">Copier le lien</button></div>';
+  z.innerHTML='<b>L\'an prochain, refaites ce tirage en 1 clic</b><p style="margin:6px 0 12px">Mêmes personnes, et personne ne retombe sur la même personne que cette année. Gardez le lien ou ajoutez un rappel à votre agenda pour mi-novembre.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn p petit" style="width:auto" id="ap-ics" download="rappel-tirage.ics" href="#">Rappel dans mon agenda</a><button class="btn s petit" id="ap-copie" type="button">Copier le lien</button></div>';
   $("ap-ics").onclick=function(){this.href=ics(T);try{window.qoaqHit&&window.qoaqHit("partage","rappel-ics")}catch(e){}};
   $("ap-copie").onclick=function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){b.textContent="Lien copié ✓"});else prompt("Copiez le lien :",u)};
 }
@@ -541,7 +541,8 @@ $("tirer").onclick=function(){
 
 var NOMS={noel:"Père Noël secret",nouvelan:"Échange de cadeaux du Nouvel An",stnicolas:"Saint-Nicolas",anniv:"Échange de cadeaux d'anniversaire",collegues:"Échange de cadeaux entre collègues",amis:"Échange de cadeaux entre amis",classe:"Échange de cadeaux de fin d'année",ange:"Jeu de l'ange gardien",autre:"Échange de cadeaux"};
 var DEF={noel:["Noël en famille 2026","2026-12-24"],nouvelan:["Nouvel An entre amis","2026-12-31"],stnicolas:["Saint-Nicolas en famille","2026-12-06"],anniv:["Anniversaire de Léa",""],collegues:["Cadeaux de l'équipe",""],amis:["Soirée cadeaux entre amis",""],classe:["Fin d'année du club",""],ange:["EVJF de Léa",""],autre:["Échange de cadeaux",""]};
-$("type").onchange=function(){var x=DEF[this.value];$("ev").value=x[0];$("date").value=x[1]};
+function ajuste(x){if(!x[1])return x;var now=new Date(),y=now.getFullYear(),md=x[1].slice(5);if(new Date(y+"-"+md+"T23:59:59")<now)y++;return [x[0].replace(/20\d\d/,String(y)),y+"-"+md]}
+$("type").onchange=function(){var x=ajuste(DEF[this.value]);$("ev").value=x[0];$("date").value=x[1]};
 try{var tq=(location.search.match(/[?&]t=([a-z]{3,12})/)||[])[1];if(tq&&DEF[tq]){$("type").value=tq;$("type").onchange()}}catch(e){}
 var IDEES={
  "5":[["Bonbons originaux","Toujours un succès","bonbons originaux"],["Chaussettes fantaisie","Drôles et utiles","chaussettes fantaisie"],["Baume à lèvres","Indispensable en hiver","baume levres"],["Mini plante grasse","Un peu de vert","mini plante grasse"]],
@@ -594,7 +595,7 @@ var rf=location.hash.match(/refaire=(\d+)\.([a-f0-9]{24})/);
 if(rf){post({action:"refaire",id:+rf[1],g:rf[2]}).then(function(j){
   if(!j.ok||!j.noms||j.noms.length<3)return;
   try{if(j.t&&DEF[j.t]){$("type").value=j.t;$("type").onchange()}}catch(e){}
-  var an=new Date().getFullYear();$("ev").value=(j.ev||"").replace(/20\d\d/g,String(an))||$("ev").value;
+  var an=new Date().getFullYear();$("ev").value=(j.ev||"").replace(/20\d\d/g,String(an))||$("ev").value;var dv=$("date").value;if(dv)$("date").value=dv.replace(/^20\d\d/,String(an));
   if(j.b)$("budget").value=j.b;if(j.orga)$("m-orga").value=j.orga;
   noms=j.noms.slice(0,40);mails=noms.map(function(_,i){return (j.emails&&j.emails[i])||""});
   PREV=rf[1]+"."+rf[2];rendreListe();rendreExc();
