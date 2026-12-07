@@ -6,6 +6,7 @@
 - [x] tirage-au-sort-secret-santa-sans-email/ | tirage au sort secret santa sans email | alternatives honnêtes (papiers, SMS, WhatsApp) et pourquoi l'e-mail garde le secret (prioritaire)
 - [x] tirage-au-sort-cadeau-entre-amis/ | tirage au sort cadeau entre amis | organiser entre amis, budget, soirée (prioritaire)
 - [x] secret-santa-c-est-quoi/ | c'est quoi un secret santa | définition, origine, différence avec le Père Noël secret, lien vers les règles (prioritaire)
+- [ ] echange-de-cadeaux-nouvel-an/ | échange de cadeaux nouvel an | jeux d'échange, idées (prioritaire, demande de Jeremy du 7 déc : tirage au sort cadeaux Nouvel An)
 - [ ] idee-cadeau-femme-30-ans/ | idée cadeau femme 30 ans | 30 à 39 ans, par budget et par profil (sport, maison, bien-être, sorties), anniversaire et Noël (demande de Jeremy du 3 déc)
 - [ ] idee-cadeau-homme-30-ans/ | idée cadeau homme 30 ans | 30 à 39 ans, par budget et par profil, sans cliché (demande de Jeremy du 3 déc)
 - [ ] idee-cadeau-ado-15-17-ans/ | idée cadeau ado 17 ans | 15 à 17 ans, fille et garçon, par budget ; lien vers cadeau-secret-santa-ado/ sans répéter les mêmes idées (demande de Jeremy du 3 déc)
@@ -20,7 +21,6 @@
 - [ ] cadeau-fait-maison-secret-santa/ | cadeau fait maison noël | recettes et DIY simples, emballage
 - [x] tirage-au-sort-secret-santa-whatsapp/ | secret santa whatsapp | organiser le tirage dans un groupe WhatsApp avec les liens privés
 - [ ] secret-santa-classe/ | secret santa classe école | règles pour une classe, budget 5 €, parents
-- [ ] echange-de-cadeaux-nouvel-an/ | échange de cadeaux nouvel an | jeux d'échange, idées
 - [x] cadeau-secret-santa-dernier-moment/ | cadeau dernière minute | idées livrées vite, cartes cadeaux, fait maison
 - [x] jeux-echange-cadeaux-noel/ | jeu échange cadeaux noël | variantes : cadeau volé, dés, Yankee swap
 - [x] liste-envies-secret-santa/ | liste d'envies secret santa | comment faire une bonne liste, exemples
@@ -33,7 +33,6 @@
 - [ ] emballage-cadeau-original/ | emballage cadeau original | idées simples et zéro déchet
 
 # Occasions de l'année (après le 24 déc : mercredi et vendredi). Prendre en priorité un sujet dont la date « dès » est passée, sinon le premier sujet « toute l'année ».
-- [ ] echange-cadeaux-nouvel-an-amis/ | échange cadeaux nouvel an | règles, idées, jeux | dès 2026-12-26
 - [ ] idee-cadeau-saint-valentin-petit-budget/ | cadeau saint valentin pas cher | idées par budget 10 à 50 € | dès 2027-01-13
 - [ ] idee-cadeau-fete-des-meres/ | idée cadeau fête des mères | par budget | dès 2027-04-28
 - [ ] cadeau-fin-annee-maitresse/ | cadeau maîtresse fin d'année | cadeau commun de la classe, cagnotte | dès 2027-05-19
