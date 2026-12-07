@@ -648,4 +648,52 @@ PAGES = [
 <h3>Doit-on révéler qui a offert quoi ?</h3>
 <p>C'est au groupe de décider. Beaucoup jouent aux devinettes puis révèlent tout à la fin. D'autres préfèrent garder le mystère, avec un <a href="/message-secret-santa/">petit mot signé du Père Noël</a> dans le paquet.</p>
 """},
+{
+"slug": "echange-de-cadeaux-nouvel-an",
+"title": "Échange de cadeaux du Nouvel An : tirage au sort et jeux",
+"desc": "Organiser un échange de cadeaux pour le Nouvel An : tirage au sort en ligne, budget, jeux à faire avant minuit et idées de cadeaux à petit prix. Gratuit.",
+"date": "2026-12-07",
+"body": """
+<p>Noël est passé, les cadeaux de famille sont ouverts, mais la soirée du 31 décembre approche. Un <strong>échange de cadeaux pour le Nouvel An</strong> est une bonne façon d'animer le réveillon entre amis, sans faire exploser le budget. Chacun offre un seul petit cadeau, tiré au sort ou gagné au jeu, et l'ouverture devient un moment de la soirée. Voici comment l'organiser, et trois jeux pour le rendre mémorable.</p>
+<h2>Pourquoi un échange de cadeaux au réveillon ?</h2>
+<p>Le soir du 31, on attend minuit pendant de longues heures. Un échange de cadeaux donne un rendez-vous à la soirée, crée des rires et laisse à chacun un petit souvenir de la nouvelle année. Comme il arrive juste après Noël, on garde des budgets modestes : l'idée est de s'amuser, pas de refaire une deuxième tournée de gros cadeaux.</p>
+<h2>Étape 1 : choisir la formule</h2>
+<p>Deux formules marchent bien pour le Nouvel An :</p>
+<ul>
+<li><strong>Le tirage au sort</strong> : chacun reçoit à l'avance le nom de la personne à qui il offre. C'est le principe du <a href="/secret-santa-c-est-quoi/">Secret Santa</a>, simplement déplacé au 31 décembre. Idéal si les invités se connaissent bien.</li>
+<li><strong>Le cadeau mystère</strong> : chacun apporte un cadeau neutre, emballé, et les paquets sont distribués pendant un jeu. Parfait quand le groupe est mélangé ou quand on ne sait pas encore qui vient.</li>
+</ul>
+<h2>Étape 2 : fixer le budget</h2>
+<p>Juste après les fêtes, un petit montant met tout le monde à l'aise. 10 € est le budget le plus courant pour un échange du Nouvel An, 15 € si le groupe préfère. Annoncez un montant précis plutôt qu'une fourchette, pour que les cadeaux se valent. Pour des idées au bon prix, voyez nos <a href="/idee-cadeau-10-euros/">idées de cadeaux à 10 €</a>.</p>
+<h2>Étape 3 : faire le tirage au sort</h2>
+<p>Si vous choisissez le tirage, faites-le au plus tard une semaine avant le réveillon, ou même dès le repas de Noël si le groupe y était. Sur <a href="/">Qui offre à qui</a>, choisissez le type d'événement « Nouvel An », entrez les prénoms et les e-mails : chacun reçoit son nom en privé, et même l'organisateur ne connaît pas les résultats. Vous pouvez exclure les couples pour qu'ils ne se tirent pas entre eux. Le tirage prend 2 minutes, il est gratuit et sans compte.</p>
+<p>Vos amis préfèrent tout régler par messages ? Voyez notre guide du <a href="/tirage-au-sort-secret-santa-whatsapp/">tirage au sort sur WhatsApp</a>.</p>
+<h2>Trois jeux pour l'échange du 31 décembre</h2>
+<h3>Le compte à rebours des cadeaux</h3>
+<p>Les paquets sont ouverts un par un à intervalles réguliers pendant la soirée, par exemple toutes les vingt minutes à partir de 22 heures. Le dernier cadeau s'ouvre juste avant minuit. La soirée garde un fil, et l'attente fait partie du jeu.</p>
+<h3>Le vol de cadeaux</h3>
+<p>Chacun tire un numéro. Le premier ouvre un paquet ; le suivant choisit entre ouvrir un nouveau paquet ou voler un cadeau déjà ouvert. Un cadeau ne peut être volé que deux fois. C'est la version du Nouvel An du « White Elephant », expliqué en détail dans nos <a href="/jeux-echange-cadeaux-noel/">jeux d'échange de cadeaux</a>.</p>
+<h3>Les bonnes résolutions</h3>
+<p>Chaque cadeau est accompagné d'une petite carte avec une résolution pour l'année qui vient, en lien avec l'objet : un carnet pour « écrire plus », une gourde pour « boire plus d'eau », un jeu de cartes pour « voir plus souvent les copains ». On lit les cartes à voix haute avant d'ouvrir : fous rires garantis.</p>
+<h2>Bien organiser la soirée</h2>
+<ul>
+<li><strong>Prévenez tôt</strong> : entre Noël et le Nouvel An, les boutiques sont prises d'assaut ; donnez au moins une semaine.</li>
+<li><strong>Prévoyez un panier</strong> où déposer les cadeaux en arrivant, sans nom d'expéditeur.</li>
+<li><strong>Répartissez aussi le repas</strong> : un tableau <a href="/qui-apporte-quoi/">qui apporte quoi</a> avec le modèle « Nouvel An » évite d'avoir trois bouteilles de champagne et pas de glaçons.</li>
+<li><strong>Un cadeau de secours</strong> : gardez un petit paquet en réserve pour l'invité de dernière minute.</li>
+</ul>
+<h2>Idées de cadeaux pour le Nouvel An</h2>
+<p>Les cadeaux qui évoquent la fête ou la nouvelle année plaisent particulièrement ce soir-là.</p>
+<div class="idees">
+""" + idee("Agenda ou planner 2027", "Pour commencer l'année bien organisé", "agenda 2027") + idee("Jeu de cartes d'ambiance", "À ouvrir et à jouer tout de suite", "jeu de cartes soiree") + idee("Flûtes à champagne originales", "Pour trinquer à minuit", "flutes champagne originales") + idee("Carnet de résolutions", "Le cadeau qui colle au thème", "carnet objectifs annee") + idee("Boîte de chocolats fins", "Gourmand et toujours bien reçu", "coffret chocolats") + """
+</div>
+<p>À court d'idées pour une personne en particulier ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous en propose 6 dans votre budget, en 30 secondes.</p>
+<h2>Questions fréquentes</h2>
+<h3>Peut-on refaire le même groupe qu'à Noël ?</h3>
+<p>Oui. Si vous avez fait le tirage de Noël sur Qui offre à qui, l'e-mail de l'organisateur contient un lien pour refaire le tirage avec les mêmes personnes : changez simplement le nom de l'événement, et personne ne retombe sur la même personne.</p>
+<h3>Quand faire l'échange pendant la soirée ?</h3>
+<p>Plutôt entre le dîner et minuit, quand tout le monde est arrivé et avant les embrassades. Avec le compte à rebours des cadeaux, l'échange s'étale sur toute la soirée.</p>
+<h3>Faut-il un thème ?</h3>
+<p>Ce n'est pas obligatoire, mais « les fêtes », « une bonne résolution » ou « une couleur, l'or ou l'argent » donnent une direction à chacun. D'autres idées dans nos <a href="/theme-secret-santa/">thèmes de Secret Santa</a>.</p>
+"""},
 ]
