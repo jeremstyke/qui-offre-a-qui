@@ -6,7 +6,7 @@
 - [x] tirage-au-sort-secret-santa-sans-email/ | tirage au sort secret santa sans email | alternatives honnêtes (papiers, SMS, WhatsApp) et pourquoi l'e-mail garde le secret (prioritaire)
 - [x] tirage-au-sort-cadeau-entre-amis/ | tirage au sort cadeau entre amis | organiser entre amis, budget, soirée (prioritaire)
 - [x] secret-santa-c-est-quoi/ | c'est quoi un secret santa | définition, origine, différence avec le Père Noël secret, lien vers les règles (prioritaire)
-- [ ] echange-de-cadeaux-nouvel-an/ | échange de cadeaux nouvel an | jeux d'échange, idées (prioritaire, demande de Jeremy du 7 déc : tirage au sort cadeaux Nouvel An)
+- [x] echange-de-cadeaux-nouvel-an/ | échange de cadeaux nouvel an | jeux d'échange, idées (prioritaire, demande de Jeremy du 7 déc : tirage au sort cadeaux Nouvel An)
 - [ ] idee-cadeau-femme-30-ans/ | idée cadeau femme 30 ans | 30 à 39 ans, par budget et par profil (sport, maison, bien-être, sorties), anniversaire et Noël (demande de Jeremy du 3 déc)
 - [ ] idee-cadeau-homme-30-ans/ | idée cadeau homme 30 ans | 30 à 39 ans, par budget et par profil, sans cliché (demande de Jeremy du 3 déc)
 - [ ] idee-cadeau-ado-15-17-ans/ | idée cadeau ado 17 ans | 15 à 17 ans, fille et garçon, par budget ; lien vers cadeau-secret-santa-ado/ sans répéter les mêmes idées (demande de Jeremy du 3 déc)
