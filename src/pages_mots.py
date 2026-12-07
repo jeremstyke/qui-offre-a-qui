@@ -80,7 +80,7 @@ PAGES_MOTS = [
 <p>Pour l'organisation à distance, voyez notre guide <a href="/secret-santa-a-distance/">Secret Santa à distance</a>.</p>
 <h2>5. Le message de rappel</h2>
 <div class="msg"><p>Petit rappel 🎄 Le Secret Santa, c'est dans [une semaine], le [date]. Budget [20] €. Vous avez perdu le nom de votre personne ? Pas de panique, vous pouvez retrouver votre tirage en ligne avec votre adresse e-mail.</p></div>
-<p>Le lien pour retrouver son tirage : <a href="/retrouver/">qui-offre-a-qui.fr/retrouver</a>. Un lien trop long à coller dans le groupe ? Raccourcissez-le avec <a href="https://hoplien.fr/?src=qoaq">Hoplien</a>, gratuit et sans inscription.</p>
+<p>Le lien pour retrouver son tirage : <a href="/retrouver/">qui-offre-a-qui.fr/retrouver</a>.</p>
 <h2>6. Le message à glisser avec le cadeau</h2>
 <div class="msg"><p>Joyeux Noël [Prénom] ! Ton Père Noël secret a cherché longtemps... j'espère que ça te plaira. Signé : quelqu'un qui te veut du bien 🎅</p></div>
 <h2>Faire le tirage une fois que tout le monde a répondu</h2>

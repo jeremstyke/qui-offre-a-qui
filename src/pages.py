@@ -165,7 +165,6 @@ PAGES = [
 <li><strong>Pensez à l'usage</strong> : un cadeau utilisé chaque semaine vaut mieux qu'un objet de déco.</li>
 <li><strong>Gardez le ticket cadeau</strong> pour un éventuel échange.</li>
 </ul>
-<p>Vous offrez à une personne âgée ? Les idées utiles du quotidien (lampe, téléphone simple, plaid chauffant) sont détaillées dans notre guide <a href="https://vieillir-chez-soi.fr/cadeau-personne-agee/">cadeau pour une personne âgée</a>.</p>
 <h2>Questions fréquentes</h2>
 <h3>Quel cadeau à 50 € pour quelqu'un qui a déjà tout ?</h3>
 <p>Un consommable haut de gamme ou un objet de confort, comme un plaid chauffant ou un appareil à raclette pour les repas à plusieurs.</p>
@@ -292,7 +291,6 @@ PAGES = [
 <li><strong>Vérifiez les avis réels</strong> sur la fiche produit avant d'acheter.</li>
 <li><strong>Pensez à la livraison</strong> : en décembre, commandez au moins une semaine avant l'échange.</li>
 </ul>
-<p>Vous avez tiré un amoureux de la nature ? Une mangeoire, un nichoir ou un guide des oiseaux tient souvent dans ce budget : voyez les idées de <a href="https://lesoiseauxdujardin.fr/cadeau-passionne-oiseaux/">cadeau pour un passionné d'oiseaux</a>.</p>
 <h2>Questions fréquentes</h2>
 <h3>Quel cadeau à 30 € pour une personne qui a déjà tout ?</h3>
 <p>Misez sur le consommable de qualité (gourmandises, coffret apéritif) ou sur une activité à partager, comme un jeu de société.</p>
@@ -328,10 +326,8 @@ PAGES = [
 """ + idee("Plaid chauffant", "Pour les grands-parents frileux", "plaid chauffant") + idee("Jeu de société familial", "À ouvrir le soir même", "jeu de societe famille") + idee("Cadre photo numérique", "Pour partager les photos de famille", "cadre photo numerique") + idee("Lampe d'ambiance", "Les ados adorent", "lampe led chambre ado") + idee("Coffret gourmand", "Une valeur sûre pour les adultes", "coffret gourmand") + idee("Livre de recettes", "Pour les cuisiniers de la famille", "livre de recettes") + """
 </div>
 <p>Pour aller plus loin, consultez nos sélections <a href="/idee-cadeau-20-euros/">à 20 €</a>, <a href="/idee-cadeau-30-euros/">à 30 €</a> et <a href="/idee-cadeau-50-euros/">à 50 €</a>.</p>
-<p>Un bébé est arrivé dans l'année ou des jeunes mariés fêtent leur premier Noël ? Nos sites frères ont des idées sur mesure : <a href="https://malistebebe.fr/cadeau-naissance-utile-noel/">cadeaux de naissance utiles à Noël</a> sur Ma liste bébé, et <a href="https://malistedemariage.fr/cadeau-noel-jeunes-maries/">cadeau de Noël pour des jeunes mariés</a> sur Ma liste mariage.</p>
 <h2>Le jour de l'échange</h2>
 <p>Posez tous les cadeaux sous le sapin avec seulement le prénom du destinataire. Ouvrez-les un par un, du plus jeune au plus âgé par exemple : chacun tente de deviner son Père Noël secret avant la révélation.</p>
-<p>Besoin d'idées pour certains membres de la famille ? Nos sites frères ont des guides dédiés : <a href="https://vieillir-chez-soi.fr/cadeau-noel-grand-parent-plus-de-80-ans/">cadeau de Noël pour un grand-parent de plus de 80 ans</a>, <a href="https://malistebebe.fr/premier-noel-de-bebe/">premier Noël de bébé</a> et <a href="https://malistedemariage.fr/cadeau-noel-jeunes-maries/">cadeau de Noël pour des jeunes mariés</a>.</p>
 <h2>Questions fréquentes</h2>
 <h3>Faut-il inclure les enfants dans le tirage ?</h3>
 <p>C'est au choix. Beaucoup de familles gardent les cadeaux classiques pour les enfants et font le tirage entre adultes et ados.</p>
