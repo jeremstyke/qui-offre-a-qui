@@ -228,6 +228,18 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 @media(max-width:480px){nav.top a{white-space:nowrap}nav.top a:first-child{font-size:17px}nav.top a.cta{font-size:14px;padding:7px 10px}.nav-d{gap:10px}}
 .hero .ia-hero{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px}
 
+/* 7 déc 2026 (Jeremy) : sur téléphone, le formulaire doit se voir dès le premier écran (les visiteurs partaient en moins de 10 s). */
+.hero .court{display:none}
+@media (max-width:600px){
+#vue-orga header.hero{padding:18px 0 20px}
+#vue-orga .hero h1{font-size:28px;max-width:none;margin-bottom:8px}
+#vue-orga .hero p:not(.deja):not(.court),#vue-orga .hero .chips{display:none}
+#vue-orga .hero .court{display:block;font-size:16px;margin:0}
+#vue-orga .hero .deja{margin-top:8px;font-size:14px}
+#vue-orga .hero .ia-hero{margin-top:8px;padding:6px 12px;font-size:14px}
+#vue-orga main>section.carte:first-of-type{margin-top:14px}
+}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -302,6 +314,7 @@ footer .amz{color:#b9cdc5}
 <header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
 <h1>Tirage au sort de cadeaux en ligne, gratuit et sans compte</h1>
 <p>Organisez votre Père Noël secret en 2 minutes : entrez les prénoms et les e-mails, lancez le tirage, et chacun reçoit son résultat par e-mail. Pas de compte, 100 % gratuit. Personne ne sait qui offre à qui, pas même l'organisateur.</p>
+<p class="court">Entrez les prénoms, lancez : chacun reçoit son résultat en secret. Gratuit, sans compte.</p>
 <div class="chips"><span>Prêt en 2 minutes</span><span>Sans compte</span><span>100 % gratuit</span><span>Vraiment secret</span></div>
 <p class="deja">Déjà tiré ? <a href="/retrouver/">Retrouver mon tirage</a></p>
 <a class="ia-hero" href="/trouver-un-cadeau/">✨ Pas d'idée de cadeau ? L'assistant IA</a>
@@ -314,7 +327,14 @@ footer .amz{color:#b9cdc5}
 </section>
 
 <section class="carte">
-<h2>1. L'événement</h2>
+<h2>1. Les participants</h2>
+<p class="sous">Au moins 3 personnes. Avec un e-mail, chacun reçoit son résultat en secret. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS.</p>
+<div id="liste"></div>
+<button class="btn s petit" id="ajout">Ajouter une personne</button>
+</section>
+
+<section class="carte">
+<h2>2. L'événement</h2>
 <p class="sous">Choisissez l'occasion, puis donnez-lui un nom.</p>
 <label for="type">Occasion</label>
 <select id="type"><option value="noel">Noël (Père Noël secret)</option><option value="nouvelan">Nouvel An</option><option value="stnicolas">Saint-Nicolas</option><option value="anniv">Anniversaire</option><option value="collegues">Entre collègues</option><option value="amis">Soirée entre amis</option><option value="classe">Fin d'année (classe, club, asso)</option><option value="ange">Ange gardien (EVJF, colo, séminaire)</option><option value="autre">Autre occasion</option></select>
@@ -327,12 +347,6 @@ footer .amz{color:#b9cdc5}
 </div>
 </section>
 
-<section class="carte">
-<h2>2. Les participants</h2>
-<p class="sous">Au moins 3 personnes. Avec un e-mail, chacun reçoit son résultat en secret. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS.</p>
-<div id="liste"></div>
-<button class="btn s petit" id="ajout">Ajouter une personne</button>
-</section>
 
 <section class="carte">
 <h2>3. Les exclusions (facultatif)</h2>
@@ -652,6 +666,14 @@ var m=location.hash.match(/r=([^&]+)/);
 if(m){try{afficherRes(decode(m[1]))}catch(e){rendreListe();rendreExc();rendreMes()}}else{rendreListe();rendreExc();rendreMes();if(gm){var GT={id:+gm[1],g:gm[2],ev:"",ts:Date.now(),n:0};suivre(GT)}}
 brancherPartage();
 })();
+/* 7 déc 2026 (Jeremy) : mesurer chaque étape du tirage (début de saisie, 3 prénoms, clic sur Lancer, erreur affichée). */
+(function(){
+  var vu={};function et(k){if(vu[k])return;vu[k]=1;try{window.qoaqHit&&window.qoaqHit("etape",k)}catch(e){}}
+  document.addEventListener("input",function(e){var t=e.target;if(!t||!t.closest)return;if(t.closest("#liste")){et("saisie");var n=[].slice.call(document.querySelectorAll("#liste input.nom")).filter(function(x){return x.value.trim()}).length;if(n>=3)et("3-prenoms")}else if(t.closest("#vue-orga main"))et("saisie")},true);
+  var bt=document.getElementById("tirer");if(bt)bt.addEventListener("click",function(){et("clic-lancer")},true);
+  var er=document.getElementById("err");if(er&&window.MutationObserver)new MutationObserver(function(){var x=er.textContent.trim();if(x){try{window.qoaqHit&&window.qoaqHit("etape","erreur:"+x.slice(0,60))}catch(e){}}}).observe(er,{childList:true,characterData:true,subtree:true});
+})();
+
 </script>
 <footer><div class="wrap">
 <div class="nlpied"><h2>Ne ratez pas le tirage de l'an prochain</h2><p>Nos meilleures idées cadeaux avant les fêtes et un rappel pour le tirage de l'an prochain. Pas plus de 2 e-mails par mois, désinscription en un clic.</p><form class="nlf" data-src="pied" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m'inscris</button></form><p class="nlm" role="status"></p></div>

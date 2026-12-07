@@ -2,6 +2,7 @@
 <header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
 <h1>Tirage au sort de cadeaux en ligne, gratuit et sans compte</h1>
 <p>Organisez votre Père Noël secret en 2 minutes : entrez les prénoms et les e-mails, lancez le tirage, et chacun reçoit son résultat par e-mail. Pas de compte, 100 % gratuit. Personne ne sait qui offre à qui, pas même l'organisateur.</p>
+<p class="court">Entrez les prénoms, lancez : chacun reçoit son résultat en secret. Gratuit, sans compte.</p>
 <div class="chips"><span>Prêt en 2 minutes</span><span>Sans compte</span><span>100 % gratuit</span><span>Vraiment secret</span></div>
 <p class="deja">Déjà tiré ? <a href="/retrouver/">Retrouver mon tirage</a></p>
 <a class="ia-hero" href="/trouver-un-cadeau/">✨ Pas d'idée de cadeau ? L'assistant IA</a>
@@ -14,7 +15,14 @@
 </section>
 
 <section class="carte">
-<h2>1. L'événement</h2>
+<h2>1. Les participants</h2>
+<p class="sous">Au moins 3 personnes. Avec un e-mail, chacun reçoit son résultat en secret. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS.</p>
+<div id="liste"></div>
+<button class="btn s petit" id="ajout">Ajouter une personne</button>
+</section>
+
+<section class="carte">
+<h2>2. L'événement</h2>
 <p class="sous">Choisissez l'occasion, puis donnez-lui un nom.</p>
 <label for="type">Occasion</label>
 <select id="type"><option value="noel">Noël (Père Noël secret)</option><option value="nouvelan">Nouvel An</option><option value="stnicolas">Saint-Nicolas</option><option value="anniv">Anniversaire</option><option value="collegues">Entre collègues</option><option value="amis">Soirée entre amis</option><option value="classe">Fin d'année (classe, club, asso)</option><option value="ange">Ange gardien (EVJF, colo, séminaire)</option><option value="autre">Autre occasion</option></select>
@@ -27,12 +35,6 @@
 </div>
 </section>
 
-<section class="carte">
-<h2>2. Les participants</h2>
-<p class="sous">Au moins 3 personnes. Avec un e-mail, chacun reçoit son résultat en secret. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS.</p>
-<div id="liste"></div>
-<button class="btn s petit" id="ajout">Ajouter une personne</button>
-</section>
 
 <section class="carte">
 <h2>3. Les exclusions (facultatif)</h2>

@@ -221,3 +221,10 @@ var m=location.hash.match(/r=([^&]+)/);
 if(m){try{afficherRes(decode(m[1]))}catch(e){rendreListe();rendreExc();rendreMes()}}else{rendreListe();rendreExc();rendreMes();if(gm){var GT={id:+gm[1],g:gm[2],ev:"",ts:Date.now(),n:0};suivre(GT)}}
 brancherPartage();
 })();
+/* 7 déc 2026 (Jeremy) : mesurer chaque étape du tirage (début de saisie, 3 prénoms, clic sur Lancer, erreur affichée). */
+(function(){
+  var vu={};function et(k){if(vu[k])return;vu[k]=1;try{window.qoaqHit&&window.qoaqHit("etape",k)}catch(e){}}
+  document.addEventListener("input",function(e){var t=e.target;if(!t||!t.closest)return;if(t.closest("#liste")){et("saisie");var n=[].slice.call(document.querySelectorAll("#liste input.nom")).filter(function(x){return x.value.trim()}).length;if(n>=3)et("3-prenoms")}else if(t.closest("#vue-orga main"))et("saisie")},true);
+  var bt=document.getElementById("tirer");if(bt)bt.addEventListener("click",function(){et("clic-lancer")},true);
+  var er=document.getElementById("err");if(er&&window.MutationObserver)new MutationObserver(function(){var x=er.textContent.trim();if(x){try{window.qoaqHit&&window.qoaqHit("etape","erreur:"+x.slice(0,60))}catch(e){}}}).observe(er,{childList:true,characterData:true,subtree:true});
+})();
