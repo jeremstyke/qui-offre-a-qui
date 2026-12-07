@@ -98,7 +98,7 @@ def main():
         # Accueil
         carte('accueil', "Père Noël secret, Secret Santa", "Le tirage au sort de cadeaux, en 2 minutes", "Chacun reçoit son résultat par e-mail. Même l'organisateur ne sait pas qui offre à qui.", os.path.join(ROOT, 'og.png'))
         carte('guides', "Idées et conseils", "Tous nos guides cadeaux", "Des idées par budget, de 5 à 100 €, et des conseils pour organiser votre Père Noël secret.", os.path.join(ROOT, 'og', 'guides.png'))
-        carte('trouver-un-cadeau', "Assistant cadeaux gratuit", "Trouver une idée de cadeau avec l'IA", "6 idées sur mesure en 30 secondes, dans votre budget, de 5 à 100 €.", os.path.join(ROOT, 'og', 'trouver-un-cadeau.png'))
+        # trouver-un-cadeau : image dédiée faite par tools/og_ia.py
         carte('qui-apporte-quoi', "Repas de Noël, Nouvel An, anniversaire", "Qui apporte quoi ? La liste du repas", "Partagez un lien, chacun coche ce qu'il apporte. Fini les trois bûches et zéro pain.", os.path.join(ROOT, 'og', 'qui-apporte-quoi.png'))
         for q in PAGES:
             t = q['title']; titre, _, reste = t.partition(' : ')

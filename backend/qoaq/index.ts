@@ -295,9 +295,13 @@ Deno.serve(async (req) => {
       (to || []).forEach((t: any) => { const q = dateFr(t.date_ech);
         blocs.push(`<li style="margin:0 0 14px"><b>${esc(t.ev)}</b>${q ? ` (${esc(q)})` : ""} <span style="color:#5b6b66">(vous êtes l'organisateur)</span><br><a href="${SITE}/#g=${t.id}.${t.gestion}" style="color:#1f6b4f;font-weight:bold">Suivre le tirage</a>${t.liste_id ? ` · <a href="${esc(lienListe(t.liste_id))}" style="color:#1f6b4f">Liste du repas</a>` : ""}</li>`);
         lignes.push(`${t.ev} (organisateur) : ${SITE}/#g=${t.id}.${t.gestion}`); });
+      // 7 déc 2026 : case « Prévenez-moi l'an prochain » cochée sur /retrouver/ : la confirmation se fait par le bouton de cet e-mail (double opt-in)
+      const { data: dejaR } = b.abo ? await sb.from("qoaq_abonnes").select("actif").eq("email", em).maybeSingle() : { data: null };
+      const lienR = b.abo && !dejaR?.actif ? `${FN}?ins=${await jetonE(em, "retrouver")}` : "";
+      const insR = lienR ? `<div style="border:1px solid #e2e8e5;border-radius:12px;padding:14px 16px;margin:18px 0 8px"><p style="margin:0 0 6px;font-size:15px;font-weight:bold">On vous prévient l'an prochain ?</p><p style="margin:0 0 10px;font-size:14px;line-height:1.5;color:#5b6b66">Vous l'avez demandé : confirmez d'un clic pour recevoir un rappel avant le tirage de l'an prochain et nos meilleures idées cadeaux. 2 e-mails par mois au plus, désinscription en un clic.</p><a href="${lienR}" style="display:inline-block;background:#1f6b4f;color:#fff;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:10px;font-size:14px">Oui, prévenez-moi</a></div>` : "";
       await envoyerLot([{ from: FROM, reply_to: REPLY, to: [em], subject: "Vos tirages au sort sur Qui offre à qui",
-        html: cadre("Vos tirages au sort", `<p style="margin:0 0 14px;font-size:15px;line-height:1.5">Vous avez demandé à retrouver vos tirages. Voici vos liens : gardez cet e-mail.</p><ul style="padding-left:18px;margin:0;font-size:15px;line-height:1.5">${blocs.join("")}</ul>`, `Vous recevez ce message parce que quelqu'un a demandé à retrouver les tirages liés à cette adresse sur <a href="${SITE}/retrouver/" style="color:#5b6b66">qui-offre-a-qui.fr</a>. Si ce n'est pas vous, ignorez-le : personne d'autre ne reçoit ces liens.`),
-        text: "Vos tirages :\n" + lignes.join("\n") + `\n\nQui offre à qui, ${SITE}/` }]);
+        html: cadre("Vos tirages au sort", `<p style="margin:0 0 14px;font-size:15px;line-height:1.5">Vous avez demandé à retrouver vos tirages. Voici vos liens : gardez cet e-mail.</p><ul style="padding-left:18px;margin:0;font-size:15px;line-height:1.5">${blocs.join("")}</ul>${insR}`, `Vous recevez ce message parce que quelqu'un a demandé à retrouver les tirages liés à cette adresse sur <a href="${SITE}/retrouver/" style="color:#5b6b66">qui-offre-a-qui.fr</a>. Si ce n'est pas vous, ignorez-le : personne d'autre ne reçoit ces liens.`),
+        text: "Vos tirages :\n" + lignes.join("\n") + (lienR ? `\n\nÊtre prévenu l'an prochain (confirmez) : ${lienR}` : "") + `\n\nQui offre à qui, ${SITE}/` }]);
     }
     return J({ ok: true });
   }

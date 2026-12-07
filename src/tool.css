@@ -175,3 +175,26 @@ html.rp-embed .rp-grille .c-x{width:28px}
 html.rp-embed .rp-meta label:not(.rp-moi){display:none}
 html.rp-embed .rp-grille input{padding:10px 5px;font-size:14px}
 html.rp-embed .rp-grille td.qui input{padding-right:40px}
+
+/* 7 déc 2026 : tableau lisible sur téléphone (une ligne = Quoi en entier, puis Qui et Note dessous) */
+@media(max-width:600px){
+.rp-barre{padding:6px 0;gap:6px;flex-wrap:nowrap}
+.rp-barre #rp-share{flex:1 1 auto;font-size:15px;padding:10px 12px}
+.rp-barre .act .btn{padding:9px 11px;font-size:14px;white-space:nowrap}
+.rp-scroll{overflow:visible;margin:0;padding:0}
+.rp-grille,.rp-grille tbody{display:block;min-width:0}
+.rp-grille colgroup,.rp-grille thead{display:none}
+.rp-grille tr.cat{display:block;margin-top:12px}
+.rp-grille tr.cat th{display:block;border-radius:10px 10px 0 0;font-size:15px}
+.rp-grille tr:not(.cat){display:grid;grid-template-columns:1fr 1fr 40px;grid-template-areas:"quoi quoi x" "qui note x";border:1px solid #dbe4e0;border-top:0;background:#fff}
+.rp-grille tr:not(.cat) td{border:0}
+.rp-grille tr:not(.cat) td:first-child{grid-area:quoi}
+.rp-grille tr:not(.cat) td.qui{grid-area:qui;border-top:1px dashed #e4ebe8}
+.rp-grille tr:not(.cat) td:nth-child(3){grid-area:note;border-top:1px dashed #e4ebe8;border-left:1px dashed #e4ebe8}
+.rp-grille tr:not(.cat) td.x{grid-area:x;display:flex;align-items:center;justify-content:center;border-left:1px solid #eef2f0}
+.rp-grille input{padding:10px 9px;font-size:16px;min-height:42px}
+.rp-grille [data-f="label"]{font-size:16px}
+.rp-grille td.qui input{padding-right:52px}
+.rp-grille tr.fantome{grid-template-areas:"quoi quoi quoi"}
+.rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
+}

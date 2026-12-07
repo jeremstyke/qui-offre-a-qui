@@ -191,6 +191,29 @@ html.rp-embed .rp-meta label:not(.rp-moi){display:none}
 html.rp-embed .rp-grille input{padding:10px 5px;font-size:14px}
 html.rp-embed .rp-grille td.qui input{padding-right:40px}
 
+/* 7 déc 2026 : tableau lisible sur téléphone (une ligne = Quoi en entier, puis Qui et Note dessous) */
+@media(max-width:600px){
+.rp-barre{padding:6px 0;gap:6px;flex-wrap:nowrap}
+.rp-barre #rp-share{flex:1 1 auto;font-size:15px;padding:10px 12px}
+.rp-barre .act .btn{padding:9px 11px;font-size:14px;white-space:nowrap}
+.rp-scroll{overflow:visible;margin:0;padding:0}
+.rp-grille,.rp-grille tbody{display:block;min-width:0}
+.rp-grille colgroup,.rp-grille thead{display:none}
+.rp-grille tr.cat{display:block;margin-top:12px}
+.rp-grille tr.cat th{display:block;border-radius:10px 10px 0 0;font-size:15px}
+.rp-grille tr:not(.cat){display:grid;grid-template-columns:1fr 1fr 40px;grid-template-areas:"quoi quoi x" "qui note x";border:1px solid #dbe4e0;border-top:0;background:#fff}
+.rp-grille tr:not(.cat) td{border:0}
+.rp-grille tr:not(.cat) td:first-child{grid-area:quoi}
+.rp-grille tr:not(.cat) td.qui{grid-area:qui;border-top:1px dashed #e4ebe8}
+.rp-grille tr:not(.cat) td:nth-child(3){grid-area:note;border-top:1px dashed #e4ebe8;border-left:1px dashed #e4ebe8}
+.rp-grille tr:not(.cat) td.x{grid-area:x;display:flex;align-items:center;justify-content:center;border-left:1px solid #eef2f0}
+.rp-grille input{padding:10px 9px;font-size:16px;min-height:42px}
+.rp-grille [data-f="label"]{font-size:16px}
+.rp-grille td.qui input{padding-right:52px}
+.rp-grille tr.fantome{grid-template-areas:"quoi quoi quoi"}
+.rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
+}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -377,7 +400,7 @@ function ligne(i,cat){
   return '<tr'+(i?' data-id="'+i.id+'"':' class="fantome"')+' data-cat="'+esc(cat)+'"'+(i&&i.qui?' data-pris="1"':'')+'>'
    +'<td><input data-f="label" value="'+esc(i?i.label:"")+'" placeholder="'+(i?"Quoi ?":"+ Ajouter")+'" aria-label="Quoi ('+esc(cat)+')" maxlength="60"></td>'
    +'<td class="qui"><input data-f="qui" value="'+esc(i?i.qui||"":"")+'" placeholder="Qui ?" aria-label="Qui l\'apporte" maxlength="30"><button type="button" class="moi'+(vide&&i?'':' cache')+'" tabindex="-1">Moi</button></td>'
-   +'<td><input data-f="note" value="'+esc(i?i.note||"":"")+'" placeholder="…" aria-label="Note" maxlength="80"></td>'
+   +'<td><input data-f="note" value="'+esc(i?i.note||"":"")+'" placeholder="Note" aria-label="Note" maxlength="80"></td>'
    +'<td class="x">'+(i?'<button type="button" class="del" aria-label="Supprimer la ligne">×</button>':'')+'</td></tr>';
 }
 function rendre(forcer){

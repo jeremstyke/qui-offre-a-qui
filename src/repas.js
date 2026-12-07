@@ -49,7 +49,7 @@ function ligne(i,cat){
   return '<tr'+(i?' data-id="'+i.id+'"':' class="fantome"')+' data-cat="'+esc(cat)+'"'+(i&&i.qui?' data-pris="1"':'')+'>'
    +'<td><input data-f="label" value="'+esc(i?i.label:"")+'" placeholder="'+(i?"Quoi ?":"+ Ajouter")+'" aria-label="Quoi ('+esc(cat)+')" maxlength="60"></td>'
    +'<td class="qui"><input data-f="qui" value="'+esc(i?i.qui||"":"")+'" placeholder="Qui ?" aria-label="Qui l\'apporte" maxlength="30"><button type="button" class="moi'+(vide&&i?'':' cache')+'" tabindex="-1">Moi</button></td>'
-   +'<td><input data-f="note" value="'+esc(i?i.note||"":"")+'" placeholder="…" aria-label="Note" maxlength="80"></td>'
+   +'<td><input data-f="note" value="'+esc(i?i.note||"":"")+'" placeholder="Note" aria-label="Note" maxlength="80"></td>'
    +'<td class="x">'+(i?'<button type="button" class="del" aria-label="Supprimer la ligne">×</button>':'')+'</td></tr>';
 }
 function rendre(forcer){

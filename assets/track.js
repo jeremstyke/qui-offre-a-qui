@@ -104,8 +104,9 @@ document.addEventListener('click', function(e){
 (function(){try{
   var P = location.pathname;
   if (P === '/' || /^\/(retrouver|qui-apporte-quoi|newsletter|mentions-legales|codes-promo)\//.test(P)) return;
-  var zone = document.querySelector('main article'); if (!zone || document.getElementById('qq-partage')) return;
-  var url = location.origin + P, titre = (document.querySelector('h1') || {}).textContent || document.title;
+  var IA = P === '/trouver-un-cadeau/';
+  var zone = IA ? document.querySelector('main') : document.querySelector('main article'); if (!zone || document.getElementById('qq-partage')) return;
+  var url = location.origin + P, titre = IA ? "Pas d'idée de cadeau ? L'IA trouve pour vous" : (document.querySelector('h1') || {}).textContent || document.title;
   var U = encodeURIComponent(url + '?src=partage'), T = encodeURIComponent(titre.trim());
         var ic = {
           wa: '<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.8-2.7-1.1-4.4-3.9-4.5-4.1-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4 0 .1 0 .7-.4 1.4Z"/>',
@@ -130,7 +131,7 @@ document.addEventListener('click', function(e){
         var d = document.createElement("div"); d.id = "qq-partage";
         d.style.cssText = "margin:30px 0 10px;border:1px solid #dfe3ea;border-radius:18px;background:#fff;box-shadow:0 6px 24px rgba(16,32,74,.08);overflow:hidden;display:flex;flex-wrap:wrap";
         var h = (og ? '<div style="flex:1 1 240px;max-width:100%;aspect-ratio:1200/630;background:#eef2f6 url(\'' + og.replace(/'/g, "%27") + '\') center/cover no-repeat" role="img" aria-label="Aperçu du partage"></div>' : '') +
-          '<div style="flex:999 1 300px;padding:16px 18px;min-width:0"><p style="margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:.02em;color:#b8344a">Partagez ce guide avec votre groupe</p>' +
+          '<div style="flex:999 1 300px;padding:16px 18px;min-width:0"><p style="margin:0 0 4px;font-size:13px;font-weight:700;letter-spacing:.02em;color:#b8344a">' + (IA ? "Partagez l'assistant avec votre groupe" : 'Partagez ce guide avec votre groupe') + '</p>' +
           '<p style="margin:0 0 2px;font-weight:800;font-size:17px;line-height:1.3;color:#172033">' + titre.trim().replace(/</g, "&lt;") + '</p>' +
           '<p style="margin:0 0 12px;font-size:13px;color:#6b7385">' + dom + '</p><div style="display:flex;flex-wrap:wrap;gap:8px">';
         if (navigator.share && mob) h += '<button type="button" data-n="natif" style="display:inline-flex;align-items:center;gap:6px;padding:10px 15px;border-radius:999px;border:0;background:#b8344a;color:#fff;font:inherit;font-weight:700;cursor:pointer">Partager</button>';
@@ -140,7 +141,8 @@ document.addEventListener('click', function(e){
         d.innerHTML = h + '</div></div>';
 
   var h2 = [].slice.call(zone.querySelectorAll('h2')).filter(function(x){return /lire aussi/i.test(x.textContent)})[0];
-  if (h2) h2.parentNode.insertBefore(d, h2); else zone.appendChild(d);
+  if (IA) { var r = document.getElementById('tc-res'); r.parentNode.insertBefore(d, r.nextSibling); d.style.margin = '18px 0'; }
+  else if (h2) h2.parentNode.insertBefore(d, h2); else zone.appendChild(d);
   d.addEventListener('click', function (e) {
     var a = e.target.closest('[data-n]'); if (!a) return;
     var n = a.getAttribute('data-n');
