@@ -1,6 +1,6 @@
 # Télécharge les photos de tools/photos.txt depuis Openverse (CC0 / domaine public), 1600 px de large max,
 # dans assets/photos/<slug>.jpg (+ <slug>.json : source, auteur, licence). Lancé par GitHub Actions.
-import os, io, json, urllib.request, urllib.parse
+import os, io, re, json, urllib.request, urllib.parse
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'assets', 'photos'); os.makedirs(OUT, exist_ok=True)
@@ -27,7 +27,8 @@ for slug, q, rang in lignes:
     try:
         u = 'https://api.openverse.org/v1/images/?' + urllib.parse.urlencode({'q': q, 'license': 'cc0,pdm', 'source': 'rawpixel', 'aspect_ratio': 'wide', 'mature': 'false', 'page_size': 20})
         res = json.loads(get(u))['results']
-        libres = [r for r in res if r['id'] not in utilises]
+        BAD = re.compile(r'png|sticker|vintage|illustration|drawing|print|museum|negative|postcard|engraving|poster|reagan|president', re.I)
+        libres = [r for r in res if r['id'] not in utilises and not BAD.search(r.get('title') or '')]
         ok = False
         for r in libres[rang:]:
             try:

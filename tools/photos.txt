@@ -2,28 +2,28 @@
 # Format : slug | recherche en anglais | rang (facultatif, 0 = premier résultat libre)
 # Une ligne ici + push = GitHub Actions télécharge la photo dans assets/photos/<slug>.jpg (le bac à sable n'a pas accès au web).
 # Pour changer une photo : changer le rang ou la recherche, puis push.
-accueil | christmas gifts under tree | 0
+accueil | christmas presents | 0
 guides | wrapped christmas presents | 0
 qui-apporte-quoi | christmas dinner table | 0
-pere-noel-secret-famille | family christmas presents | 0
-secret-santa-a-distance | video call christmas | 0
-regles-pere-noel-secret | secret santa | 0
-cadeau-secret-santa-collegue | office christmas party | 0
+pere-noel-secret-famille | family christmas | 0
+secret-santa-a-distance | laptop christmas | 0
+regles-pere-noel-secret | santa hat | 0
+cadeau-secret-santa-collegue | christmas gifts desk | 0
 jeu-ange-gardien | christmas candle | 0
 tirage-au-sort-secret-santa-sans-email | smartphone christmas | 0
-tirage-au-sort-cadeau-entre-amis | friends christmas party | 0
-idee-cadeau-secret-santa-homme | gift box man | 0
+tirage-au-sort-cadeau-entre-amis | christmas celebration friends | 0
+idee-cadeau-secret-santa-homme | brown gift box | 0
 idee-cadeau-secret-santa-femme | gift box ribbon pink | 0
-cadeau-secret-santa-ado | teenager christmas | 0
-idee-cadeau-humour-secret-santa | funny christmas sweater | 0
+cadeau-secret-santa-ado | headphones | 0
+idee-cadeau-humour-secret-santa | christmas sweater | 0
 cadeau-secret-santa-dernier-moment | christmas shopping | 0
 tirage-au-sort-secret-santa-whatsapp | phone message | 0
-jeux-echange-cadeaux-noel | gift exchange | 0
+jeux-echange-cadeaux-noel | people exchanging gifts | 0
 liste-envies-secret-santa | christmas wish list | 0
 theme-secret-santa | christmas decorations | 0
-message-secret-santa | christmas card writing | 0
-appli-secret-santa | smartphone app | 0
-idee-cadeau-5-euros | small gift | 0
+message-secret-santa | christmas card | 0
+appli-secret-santa | smartphone hand | 0
+idee-cadeau-5-euros | small christmas gift | 0
 idee-cadeau-10-euros | christmas mug | 0
 idee-cadeau-15-euros | hot chocolate | 0
 idee-cadeau-20-euros | christmas present | 0
@@ -36,9 +36,9 @@ idee-cadeau-50-euros | christmas gifts | 1
 idee-cadeau-55-euros | wrapped gifts | 0
 idee-cadeau-60-euros | christmas tree presents | 0
 idee-cadeau-65-euros | gift ribbon | 0
-idee-cadeau-70-euros | holiday gifts | 0
-idee-cadeau-75-euros | present box | 0
-idee-cadeau-80-euros | christmas morning gifts | 0
+idee-cadeau-70-euros | red gift box | 0
+idee-cadeau-75-euros | christmas gift wrapped | 0
+idee-cadeau-80-euros | gift box christmas tree | 0
 idee-cadeau-85-euros | gift boxes | 0
 idee-cadeau-90-euros | christmas presents table | 0
 idee-cadeau-95-euros | gifts | 0
