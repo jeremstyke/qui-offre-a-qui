@@ -690,7 +690,7 @@ PAGES = [
 <p>À court d'idées pour une personne en particulier ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous en propose 6 dans votre budget, en 30 secondes.</p>
 <h2>Questions fréquentes</h2>
 <h3>Peut-on refaire le même groupe qu'à Noël ?</h3>
-<p>Oui. Si vous avez fait le tirage de Noël sur Qui offre à qui, l'e-mail de l'organisateur contient un lien pour refaire le tirage avec les mêmes personnes : changez simplement le nom de l'événement, et personne ne retombe sur la même personne.</p>
+<p>Oui. Si vous avez fait le tirage de Noël sur Qui offre à qui, l'e-mail de l'organisateur contient un lien pour refaire le tirage avec les mêmes personnes : changez simplement le type et le nom de l'événement : le tirage évite que chacun retombe sur la même personne.</p>
 <h3>Quand faire l'échange pendant la soirée ?</h3>
 <p>Plutôt entre le dîner et minuit, quand tout le monde est arrivé et avant les embrassades. Avec le compte à rebours des cadeaux, l'échange s'étale sur toute la soirée.</p>
 <h3>Faut-il un thème ?</h3>
