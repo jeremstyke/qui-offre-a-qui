@@ -595,4 +595,57 @@ PAGES = [
 <h3>Faut-il dire qui a offert quoi ?</h3>
 <p>C'est au choix du groupe. Beaucoup préfèrent un petit jeu de devinettes à la fin, puis la révélation. Si vous voulez garder le secret, glissez un <a href="/message-secret-santa/">message signé du Père Noël</a> dans le paquet.</p>
 """},
+{
+"slug": "secret-santa-c-est-quoi",
+"title": "Secret Santa, c'est quoi ? Définition, règles et origine",
+"desc": "Secret Santa, c'est quoi ? Un échange de cadeaux où chacun offre à une personne tirée au sort, en secret. Définition, règles, budget et différences.",
+"date": "2026-12-07",
+"body": """
+<p>Au bureau, dans une famille ou entre amis, quelqu'un lance l'idée en décembre : « Et si on faisait un Secret Santa ? ». Si vous ne savez pas exactement de quoi il s'agit, voici l'essentiel. Le <strong>Secret Santa</strong> est un échange de cadeaux où chaque participant offre un seul cadeau, à une personne tirée au sort, sans lui dire que c'est lui. Simple, peu coûteux, et souvent plus drôle qu'une montagne de cadeaux.</p>
+<h2>La définition en une phrase</h2>
+<p>Secret Santa veut dire « Père Noël secret » en anglais. Chaque participant devient le Père Noël caché d'une seule autre personne du groupe : il connaît le nom de celle à qui il offre, mais elle ne sait pas de qui viendra son cadeau. En France, on dit indifféremment Secret Santa ou <a href="/regles-pere-noel-secret/">Père Noël secret</a> : c'est exactement le même jeu.</p>
+<h2>Comment ça se passe, étape par étape</h2>
+<ol>
+<li><strong>On forme le groupe</strong> : collègues, cousins, bande d'amis, à partir de 3 personnes.</li>
+<li><strong>On fixe les règles</strong> : un budget (souvent 10 à 20 €), une date d'échange, et parfois un thème.</li>
+<li><strong>On tire au sort</strong> : chacun reçoit le nom d'une personne, sans jamais tomber sur lui-même.</li>
+<li><strong>Chacun cherche son cadeau</strong> en gardant le secret, pendant une ou deux semaines.</li>
+<li><strong>On échange</strong> : le jour J, tous les paquets sont ouverts, et chacun peut essayer de deviner qui le lui a offert.</li>
+</ol>
+<p>Le tirage est l'étape délicate. Avec des papiers dans un bol, on finit souvent par piocher son propre nom, et quelqu'un doit tout recommencer. En ligne, sur <a href="/">Qui offre à qui</a>, vous entrez les prénoms et les e-mails, et chacun reçoit son résultat en privé : même l'organisateur ne sait pas qui offre à qui. C'est gratuit, sans compte, et ça prend 2 minutes.</p>
+<h2>Pourquoi tant de groupes l'adoptent</h2>
+<p>Le Secret Santa répond à un vrai problème de fin d'année : offrir à tout le monde coûte cher et finit en petits cadeaux achetés en vitesse. Ici, on ne fait qu'un seul cadeau, mais on y réfléchit vraiment.</p>
+<ul>
+<li><strong>Le budget reste maîtrisé</strong> : une seule dépense, connue d'avance, la même pour tous.</li>
+<li><strong>Personne n'est oublié</strong> : chaque participant reçoit un cadeau, ni plus ni moins que les autres.</li>
+<li><strong>Le secret crée du jeu</strong> : les devinettes, les fausses pistes et la révélation font souvent le meilleur moment de la soirée.</li>
+<li><strong>C'est inclusif</strong> : au travail, même les collègues qui se connaissent peu trouvent leur place.</li>
+</ul>
+<h2>Secret Santa, Père Noël secret, ange gardien : quelles différences ?</h2>
+<p>Ces noms désignent des jeux très proches. <strong>Secret Santa</strong> et <strong>Père Noël secret</strong> sont le même échange, l'un en anglais, l'autre en français. Ailleurs, on trouve aussi « Kris Kringle » dans plusieurs pays anglophones, « Wichteln » en Allemagne ou « amigo secreto » dans les pays hispanophones et lusophones.</p>
+<p>L'<a href="/jeu-ange-gardien/">ange gardien</a> va un peu plus loin : pendant plusieurs jours, on fait de petites attentions discrètes à sa personne (un mot, un café, une friandise), et la révélation a lieu à la fin. C'est le cousin du Secret Santa pour les colonies, les classes et les équipes qui se voient tous les jours.</p>
+<h2>Les règles qui évitent les déceptions</h2>
+<p>Quelques règles simples suffisent pour que tout le monde passe un bon moment :</p>
+<ul>
+<li><strong>Un montant précis</strong>, plutôt qu'une fourchette : « 15 € » est plus clair que « entre 10 et 30 € ».</li>
+<li><strong>Une date d'échange annoncée dès le tirage</strong>, pour que chacun ait le temps de chercher.</li>
+<li><strong>Des exclusions si besoin</strong> : un couple ne devrait pas se tirer l'un l'autre, ils s'offrent déjà des cadeaux.</li>
+<li><strong>Un mot sur les goûts</strong> : chacun peut écrire une petite <a href="/liste-envies-secret-santa/">liste d'envies</a> pour guider son Père Noël.</li>
+<li><strong>Pas de cadeau gênant</strong> : l'humour est bienvenu, la moquerie non, surtout entre collègues.</li>
+</ul>
+<h2>Quel budget prévoir ?</h2>
+<p>Il n'y a pas de règle officielle. Au bureau, 10 à 15 € est le plus courant, pour que personne ne se sente obligé. Entre amis ou en famille, on monte souvent à 20 ou 30 €. L'important est que le montant convienne à la personne qui a le plus petit budget du groupe. Pour trouver un cadeau au bon prix, parcourez nos <a href="/idee-cadeau-15-euros/">idées de cadeaux à 15 €</a> ou nos <a href="/idee-cadeau-20-euros/">idées à 20 €</a>, et si vous séchez, notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose 6 idées sur mesure.</p>
+<h2>Des cadeaux qui marchent presque toujours</h2>
+<p>Quand on connaît peu la personne, mieux vaut un cadeau utile ou gourmand qu'un objet trop personnel.</p>
+<div class="idees">
+""" + idee("Coffret de thés ou de cafés", "Gourmand, partageable, rarement en double", "coffret the cafe cadeau") + idee("Jeu de cartes d'ambiance", "Parfait pour animer la soirée d'échange", "jeu de cartes ambiance") + idee("Plaid doux", "Le cadeau réconfortant de l'hiver", "plaid polaire doux") + idee("Mug isotherme", "Utile au bureau comme en balade", "mug isotherme") + idee("Chaussettes de Noël amusantes", "Le classique qui fait toujours sourire", "chaussettes de noel humour") + """
+</div>
+<h2>Questions fréquentes</h2>
+<h3>Secret Santa, c'est forcément à Noël ?</h3>
+<p>Non. Le jeu est né autour de Noël, mais il marche pour un départ en retraite, un anniversaire de groupe ou une fête de fin d'année scolaire. Seul le nom change.</p>
+<h3>L'organisateur peut-il participer ?</h3>
+<p>Oui, à condition que le tirage soit fait sans qu'il voie les résultats. C'est le cas avec un tirage en ligne par e-mail : il reçoit son nom comme tout le monde.</p>
+<h3>Doit-on révéler qui a offert quoi ?</h3>
+<p>C'est au groupe de décider. Beaucoup jouent aux devinettes puis révèlent tout à la fin. D'autres préfèrent garder le mystère, avec un <a href="/message-secret-santa/">petit mot signé du Père Noël</a> dans le paquet.</p>
+"""},
 ]
