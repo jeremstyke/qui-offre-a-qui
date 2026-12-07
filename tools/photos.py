@@ -19,6 +19,7 @@ for f in os.listdir(OUT):
         except Exception: pass
 rapport = []
 for slug, q, rang in lignes:
+    if q.startswith('='): continue
     meta_f = os.path.join(OUT, slug + '.json'); dest = os.path.join(OUT, slug + '.jpg')
     if os.path.exists(meta_f) and os.path.exists(dest):
         m = json.load(open(meta_f))
@@ -45,6 +46,15 @@ for slug, q, rang in lignes:
         if not ok: rapport.append(f'ECHEC {slug} aucune photo utilisable pour « {q} »')
     except Exception as e:
         rapport.append(f'ECHEC {slug} {e}')
+import shutil
+for slug, q, rang in lignes:
+    if q.startswith('='):
+        src = os.path.join(OUT, q[1:].strip() + '.jpg')
+        if os.path.exists(src):
+            shutil.copyfile(src, os.path.join(OUT, slug + '.jpg'))
+            json.dump({'id': 'copie', 'q': q, 'rang': rang}, open(os.path.join(OUT, slug + '.json'), 'w'))
+            rapport.append(f'ok {slug} copie de {q[1:].strip()}')
+        else: rapport.append(f'ECHEC {slug} : {q[1:].strip()} absente')
 for f in os.listdir(OUT):
     if f.endswith('.id'): os.remove(os.path.join(OUT, f))
 open(os.path.join(OUT, 'rapport.txt'), 'w').write('\n'.join(rapport) + '\n')
