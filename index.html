@@ -261,7 +261,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
+<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/trouver-un-cadeau/">Idée cadeau IA</a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
 <header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
 <h1>Tirage au sort de cadeaux en ligne, gratuit et sans compte</h1>
 <p>Organisez votre Père Noël secret en 2 minutes : entrez les prénoms et les e-mails, lancez le tirage, et chacun reçoit son résultat par e-mail. Pas de compte, 100 % gratuit. Personne ne sait qui offre à qui, pas même l'organisateur.</p>
@@ -568,6 +568,9 @@ function afficherRes(o){
     a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les idées</a>';
     g.appendChild(a);
   });
+  if(o.t!=="ange"){var ia=document.getElementById("r-ia");if(!ia){ia=document.createElement("div");ia.id="r-ia";g.parentNode.insertBefore(ia,g.nextSibling)}
+    ia.style.cssText="margin:14px 0 0;padding:14px 16px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";
+    ia.innerHTML='<b>✨ Pas d\'idée pour '+escH(o.a)+' ?</b><p style="margin:4px 0 10px">L\'assistant cadeaux vous propose 6 idées sur mesure en 30 secondes, dans votre budget.</p><a class="btn p petit" style="width:auto" href="/trouver-un-cadeau/?pour='+encodeURIComponent(o.a)+'&b='+encodeURIComponent(o.b||"20")+'">Trouver une idée avec l\'IA</a>';}
   var lienPerso=location.href;
   $("r-copie").onclick=function(){var bt=this;navigator.clipboard&&navigator.clipboard.writeText(lienPerso).then(function(){bt.textContent="Lien copié"})};
   var pm=location.hash.match(/[&#]p=(\d+\.\d+\.[a-f0-9]{16})/);

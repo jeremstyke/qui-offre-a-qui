@@ -165,7 +165,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <body>
 '''
 
-NAV = '<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
+NAV = '<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l" href="/trouver-un-cadeau/">Idée cadeau IA</a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
 
 def nlform(src, clair=False):
     return f'<form class="nlf" data-src="{src}" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m\'inscris</button></form><p class="nlm" role="status"></p>'
@@ -273,7 +273,7 @@ for p in PAGES:
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
     rel = (_g[_i % len(_g):] + _g[:_i % len(_g)])[:3] + (_b[_i % len(_b):] + _b[:_i % len(_b)])[:2]
-    related = '<h2>À lire aussi</h2>' + cartes(rel)
+    related = '<div style="margin:22px 0;padding:16px 18px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px"><b>✨ Toujours pas d\'idée ?</b><p style="margin:4px 0 10px">Décrivez la personne : l\'assistant cadeaux vous propose 6 idées sur mesure dans votre budget, en 30 secondes.</p><a class="btn p" style="width:auto;display:inline-block" href="/trouver-un-cadeau/' + (('?b=' + p["slug"].split('-')[-2]) if 'euros' in p["slug"] else '') + '">Trouver une idée avec l\'IA</a></div><h2>À lire aussi</h2>' + cartes(rel)
     html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{promos_html()}{cta}{nlencart('guide')}{related}</article></main>' + foot()
     w(f'{p["slug"]}/index.html', html_)
 
@@ -306,6 +306,12 @@ fetch("https://txvrlvcxfnylnrpdrxtt.supabase.co/functions/v1/qoaq",{method:"POST
 m.textContent=j.ok?"C'est parti ! Si cette adresse a participé à un tirage, vous allez recevoir un e-mail avec vos liens dans quelques instants. Pensez aux spams.":j._s===429?"Trop de demandes. Réessayez dans une heure.":"Ça n'a pas marché, réessayez.";try{j.ok&&window.qoaqHit&&window.qoaqHit("mail","retrouver")}catch(e){}}).catch(function(){b.disabled=false;b.textContent="Recevoir mes liens";m.textContent="Pas de connexion, réessayez."})}
 b.onclick=go;i.onkeydown=function(e){if(e.key==="Enter")go()};})();</script>''' + foot()
 w('retrouver/index.html', rt)
+
+# Assistant cadeaux (7 déc 2026)
+import idees_page as IP
+_isch = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Assistant cadeaux Qui offre à qui", "url": BASE + "/trouver-un-cadeau/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
+         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in IP.FAQ]}]
+w('trouver-un-cadeau/index.html', head(IP.TITRE, IP.DESC, "/trouver-un-cadeau/", _isch) + IP.CSS + NAV + IP.CORPS + IP.JS + foot())
 
 # Page de retour newsletter (inscription, désinscription)
 nl = head("Newsletter", "Inscription et désinscription à la newsletter de Qui offre à qui.", "/newsletter/", robots='noindex,follow') + NAV + '''<main class="wrap"><article><h1 id="t">Newsletter</h1><p id="m"></p><p><a class="btn p" style="width:auto;display:inline-block" href="/">Faire un tirage au sort</a></p><p><a href="/guides/">Voir les idées cadeaux</a></p></article></main>
@@ -343,7 +349,7 @@ w('codes-promo/index.html', cp)
 w('404.html', head("Page introuvable", "Cette page n'existe pas.", "/404.html", robots='noindex') + NAV + '<main class="wrap"><article><h1>Page introuvable</h1><p>Cette page n\'existe pas ou a été déplacée.</p><p><a class="btn p" href="/">Faire un tirage au sort</a></p></article></main>' + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
@@ -370,6 +376,7 @@ llms = f"""# {SITE}
 
 ## Outils
 - [Faire un tirage au sort de cadeaux]({BASE}/): l'outil, avec la méthode et la FAQ.
+- [Assistant cadeaux IA]({BASE}/trouver-un-cadeau/): décrivez la personne et le budget, 6 idées de cadeaux sur mesure, gratuit.
 - [Qui apporte quoi]({BASE}/qui-apporte-quoi/): liste de repas partagée par lien, chacun coche ce qu'il apporte, sans compte.
 
 ## Idées cadeaux par budget

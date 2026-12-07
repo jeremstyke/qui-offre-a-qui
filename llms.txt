@@ -13,6 +13,7 @@
 
 ## Outils
 - [Faire un tirage au sort de cadeaux](https://qui-offre-a-qui.fr/): l'outil, avec la méthode et la FAQ.
+- [Assistant cadeaux IA](https://qui-offre-a-qui.fr/trouver-un-cadeau/): décrivez la personne et le budget, 6 idées de cadeaux sur mesure, gratuit.
 - [Qui apporte quoi](https://qui-offre-a-qui.fr/qui-apporte-quoi/): liste de repas partagée par lien, chacun coche ce qu'il apporte, sans compte.
 
 ## Idées cadeaux par budget
