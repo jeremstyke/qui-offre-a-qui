@@ -761,7 +761,7 @@ PAGES = [
 <h2>Questions fréquentes</h2>
 <h3>Quel budget pour le cadeau d'une femme de 30 ans ?</h3>
 <p>Il dépend de votre lien avec elle. Entre amis, 20 à 50 € est courant ; pour une compagne, une sœur ou un anniversaire rond, on monte souvent à 100 € ou plus, parfois en se cotisant à plusieurs.</p>
-<h3>Que offrir à une femme de 30 ans qui a déjà tout ?</h3>
+<h3>Quoi offrir à une femme de 30 ans qui a déjà tout ?</h3>
 <p>Une expérience plutôt qu'un objet : un atelier, un massage, une sortie, un week-end. Ou un consommable de qualité qu'elle n'achète pas pour elle-même : bon café, thé rare, chocolats fins.</p>
 <h3>Quelle idée de dernière minute pour ses 30 ans ?</h3>
 <p>Une carte cadeau dans sa boutique ou son activité préférée, accompagnée d'un mot personnel, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose aussi des idées immédiates.</p>
