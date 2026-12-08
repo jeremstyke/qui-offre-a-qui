@@ -273,6 +273,66 @@ Deno.serve(async (req) => {
     await sb.from("qoaq_tirages").update({ paires: null }).lt("created_at", new Date(Date.now() - 425 * 864e5).toISOString()).not("paires", "is", null);
   } catch (_) { /* ignore */ }
 
+
+  // 8 déc 2026 : listes d'envies. Dans un tirage, chaque participant écrit ses envies ; celui qui lui offre les voit.
+  const nettoie = (x: unknown) => (Array.isArray(x) ? x : []).map((v) => court(v, 120)).filter(Boolean).slice(0, 12);
+  if (b.action === "envies_lire" || b.action === "envies_maj") {
+    const m = /^(\d+)\.(\d+)\.([a-f0-9]{16})$/.exec(String(b.p || ""));
+    if (!m || (await sig(+m[1], +m[2])) !== m[3]) return J({ ok: false, raison: "lien" }, 400);
+    const tid = +m[1], idx = +m[2];
+    const { data: t } = await sb.from("qoaq_tirages").select("ev,paires,budget").eq("id", tid).maybeSingle();
+    const paires: any[] = Array.isArray(t?.paires) ? t!.paires : [];
+    if (!t || !paires[idx]) return J({ ok: false, raison: "tirage" }, 404);
+    const moi = String(paires[idx][0] || ""), lui = String(paires[idx][1] || "");
+    const jLui = paires.findIndex((x) => String(x?.[0] || "") === lui);
+    if (b.action === "envies_maj") {
+      const items = nettoie(b.items);
+      await sb.from("qoaq_envies").upsert({ tirage_id: tid, idx, items, updated_at: new Date().toISOString() }, { onConflict: "tirage_id,idx" });
+      // Prévenir celui qui m'offre un cadeau (au plus une fois toutes les 6 heures), sans jamais dire qui il est aux autres
+      const jDonneur = paires.findIndex((x) => String(x?.[1] || "") === moi);
+      if (items.length && jDonneur > -1) {
+        const { data: e0 } = await sb.from("qoaq_envies").select("notif_at").eq("tirage_id", tid).eq("idx", idx).maybeSingle();
+        if (!e0?.notif_at || Date.now() - new Date(e0.notif_at).getTime() > 6 * 3600e3) {
+          const { data: d } = await sb.from("qoaq_participants").select("email,url,nom").eq("tirage_id", tid).eq("idx", jDonneur).maybeSingle();
+          if (d?.email && d?.url) {
+            const liste = items.map((x) => `<li style="margin:0 0 4px">${esc(x)}</li>`).join("");
+            await envoyerLot([{ from: FROM, reply_to: REPLY, to: [d.email], subject: `${moi} a écrit sa liste d'envies`,
+              html: cadre(`${esc(moi)} a écrit sa liste d'envies 🎁`, `<p style="margin:0 0 10px;font-size:15px;line-height:1.5">Bonne nouvelle pour « ${esc(t.ev)} » : la personne à qui vous offrez un cadeau vient de noter ses envies. Elle ne sait pas que c'est vous qui les lisez.</p><ul style="padding-left:18px;margin:0 0 8px;font-size:15px">${liste}</ul>${bouton(d.url, "Voir ses envies et des idées")}`, `Vous recevez cet e-mail parce que vous participez au tirage « ${esc(t.ev)} ».`),
+              text: `${moi} a écrit sa liste d'envies pour « ${t.ev} » :\n${items.map((x) => "- " + x).join("\n")}\n\nVoir ses envies : ${d.url}` }]);
+            await sb.from("qoaq_envies").update({ notif_at: new Date().toISOString() }).eq("tirage_id", tid).eq("idx", idx);
+          }
+        }
+      }
+    }
+    const { data: ev } = await sb.from("qoaq_envies").select("idx,items").eq("tirage_id", tid).in("idx", [idx, jLui]);
+    const de = (i: number) => (ev || []).find((x: any) => x.idx === i)?.items || [];
+    return J({ ok: true, mes: de(idx), siennes: jLui > -1 ? de(jLui) : [], pour: lui });
+  }
+
+  // Liste de Noël en ligne seule (sans tirage) : un lien à partager, un lien privé pour la modifier
+  if (b.action === "wl_creer" || b.action === "wl_maj" || b.action === "wl_lire") {
+    if (b.action === "wl_lire") {
+      const { data } = await sb.from("qoaq_wl").select("prenom,titre,items,updated_at").eq("id", court(b.id, 16)).maybeSingle();
+      return data ? J({ ok: true, ...data }) : J({ ok: false, raison: "introuvable" }, 404);
+    }
+    const prenom = court(b.prenom, 40), titre = court(b.titre, 80), items = nettoie(b.items);
+    if (b.action === "wl_creer") {
+      const ip1 = req.headers.get("cf-connecting-ip") || req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "?";
+      const ipH1 = await sha("qoaqwl|" + ip1);
+      const { count } = await sb.from("qoaq_wl").select("id", { count: "exact", head: true }).eq("ip_hash", ipH1).gte("created_at", new Date(Date.now() - 3600e3).toISOString());
+      if ((count || 0) >= 10) return J({ ok: false, raison: "limite" }, 429);
+      const A = "abcdefghjkmnpqrstuvwxyz23456789";
+      const id = Array.from({ length: 8 }, () => A[rnd(A.length)]).join(""), cle = (await sha(id + crypto.randomUUID())).slice(0, 20);
+      const { error } = await sb.from("qoaq_wl").insert({ id, cle, prenom, titre, items, ip_hash: ipH1 });
+      if (error) return J({ ok: false, raison: "serveur" }, 500);
+      return J({ ok: true, id, cle });
+    }
+    const { data: w0 } = await sb.from("qoaq_wl").select("cle").eq("id", court(b.id, 16)).maybeSingle();
+    if (!w0 || w0.cle !== court(b.cle, 40)) return J({ ok: false, raison: "lien" }, 403);
+    await sb.from("qoaq_wl").update({ prenom, titre, items, updated_at: new Date().toISOString() }).eq("id", court(b.id, 16));
+    return J({ ok: true });
+  }
+
   if (b.action === "retrouver") {
     const em = court(b.email, 254).toLowerCase();
     if (!EMAIL.test(em)) return J({ ok: false, raison: "email" }, 400);

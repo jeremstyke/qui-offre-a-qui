@@ -182,7 +182,7 @@ def foot():
 <div class="pied">
 <div><h2>Idées cadeaux par budget</h2><div class="pastilles">{bud}</div>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
-<div><h2>Guides</h2><ul>{gd}<li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
+<div><h2>Guides</h2><ul>{gd}<li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/recommander-qui-offre-a-qui/">Recommander le site</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/roue-aleatoire/">Roue aléatoire</a> · <a href="/nombre-aleatoire/">Nombre aléatoire</a> · <a href="/tirage-au-sort-noms/">Tirage de noms</a> · <a href="/pile-ou-face/">Pile ou face</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
 </div>
 <div class="bas">
 <p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><p>Notre autre site : <a href="https://pdfdemarches.fr/?src=qoaq">PDF Démarches</a>, pour faire vos démarches administratives plus simplement (PDF, scanner, courriers, CV).</p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
@@ -359,8 +359,76 @@ w('codes-promo/index.html', cp)
 # 404
 w('404.html', head("Page introuvable", "Cette page n'existe pas.", "/404.html", robots='noindex') + NAV + '<main class="wrap"><article><h1>Page introuvable</h1><p>Cette page n\'existe pas ou a été déplacée.</p><p><a class="btn p" href="/">Faire un tirage au sort</a></p></article></main>' + foot())
 
+
+# Générateur de Secret Santa (8 déc 2026) : le même outil que l'accueil, page dédiée à la requête « générateur secret santa »
+gtool = open(os.path.join(HERE, 'tool_body.html')).read().replace('<main class="wrap">', '<main class="wrap" id="outil">', 1)
+gtool = gtool.replace('<h1>Tirage au sort de cadeaux en ligne, gratuit et sans compte</h1>', '<h1>Générateur de Secret Santa en ligne, gratuit</h1>', 1)
+gtool = re.sub(r'(<header class="hero">.*?<h1>.*?</h1>\s*)<p>.*?</p>', lambda m: m.group(1) + "<p>Le générateur de Secret Santa tire au sort qui offre un cadeau à qui, puis envoie à chacun son résultat en privé, par e-mail ou par un lien WhatsApp. Sans compte, sans application à installer, et même l'organisateur ne voit rien.</p>", gtool, count=1, flags=re.S)
+GFAQ = [("Qu'est-ce qu'un générateur de Secret Santa ?", "C'est un outil qui fait le tirage au sort à votre place : il associe chaque participant à une autre personne à qui il offrira un cadeau, sans que personne ne tombe sur lui-même, puis il prévient chacun en secret."),
+        ("Le générateur de Secret Santa est-il gratuit ?", "Oui, entièrement gratuit, sans compte et sans limite pour une famille, un groupe d'amis ou une équipe jusqu'à 40 personnes."),
+        ("Faut-il les e-mails de tout le monde ?", "Non. Avec un e-mail, la personne reçoit son résultat directement. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS, et vous ne voyez pas le résultat."),
+        ("Peut-on exclure des couples ?", "Oui. Dans la partie Exclusions, indiquez les personnes qui ne doivent pas se tirer entre elles, par exemple deux conjoints."),
+        ("Le générateur marche-t-il sur téléphone ?", "Oui, il est pensé pour le téléphone : les participants ouvrent leur résultat d'un clic, sans application à installer.")]
+GSEO = """<section class="carte"><h2>Comment marche le générateur de Secret Santa ?</h2>
+<ol><li><strong>Entrez les prénoms</strong> des participants (au moins 3) et, si vous les avez, leurs e-mails.</li>
+<li><strong>Choisissez l'occasion, le budget et la date</strong> de l'échange : Noël, Nouvel An, collègues, anniversaire.</li>
+<li><strong>Ajoutez les exclusions</strong> si deux personnes ne doivent pas se tirer, par exemple un couple.</li>
+<li><strong>Lancez le générateur</strong> : chacun reçoit son résultat en secret, avec des idées de cadeaux dans le budget.</li></ol>
+<p>Le tirage est vérifié pour que personne ne se tire lui-même et que vos exclusions soient respectées. Si un participant ne retrouve pas son e-mail, il récupère son lien sur la page <a href="/retrouver/">Retrouver mon tirage</a>.</p></section>
+<section class="carte"><h2>Générateur de Secret Santa : par e-mail, WhatsApp ou sans e-mail</h2>
+<p>Vous pouvez mélanger les deux : ceux qui ont donné leur e-mail reçoivent leur résultat directement, les autres reçoivent un lien privé que vous leur transférez. Pour un groupe qui ne communique que par messages, voyez notre guide du <a href="/tirage-au-sort-secret-santa-whatsapp/">Secret Santa sur WhatsApp</a>, ou le <a href="/tirage-au-sort-secret-santa-sans-email/">tirage sans e-mail</a>.</p>
+<p>Besoin des règles à envoyer au groupe ? Elles sont dans notre page <a href="/regles-pere-noel-secret/">règles du Père Noël secret</a>, et nos <a href="/theme-secret-santa/">idées de thèmes</a> donnent un fil conducteur aux cadeaux.</p></section>"""
+gtool = gtool.replace('</main>\n</div>\n\n<div id="vue-res"', GSEO + '<section class="carte faq"><h2>Questions fréquentes</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in GFAQ) + '</section>' + f'{promos_html()}</main>\n</div>\n\n<div id="vue-res"', 1)
+gsch = [crumb([{"@type": "ListItem", "position": 2, "name": "Générateur de Secret Santa", "item": BASE + "/generateur-secret-santa/"}]),
+        {"@context": "https://schema.org", "@type": "WebApplication", "name": "Générateur de Secret Santa", "url": BASE + "/generateur-secret-santa/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
+        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in GFAQ]}]
+w('generateur-secret-santa/index.html', head("Générateur de Secret Santa en ligne gratuit, sans compte",
+  "Générateur de Secret Santa gratuit : entrez les prénoms, lancez, et chacun reçoit en secret à qui il offre, par e-mail ou WhatsApp. Exclusions, budget, sans compte.",
+  "/generateur-secret-santa/", gsch) + NAV + gtool + '<script>\n' + js + '\n</script>\n' + foot())
+
+# Outils de hasard (8 déc 2026)
+import outils_hasard as OH
+_oh_nav = '<p class="pastilles clair" style="margin:18px 0 0">' + ''.join(f'<a href="/{o["slug"]}/">{esc(o["h1"])}</a>' for o in OH.OUTILS) + '</p>'
+for o in OH.OUTILS:
+    _u = f'/{o["slug"]}/'
+    _sch = [crumb([{"@type": "ListItem", "position": 2, "name": o["h1"], "item": BASE + _u}]),
+            {"@context": "https://schema.org", "@type": "WebApplication", "name": o["h1"], "url": BASE + _u, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
+            {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in o["faq"]]}]
+    _faq = '<h2>Questions fréquentes</h2><div class="faq">' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in o["faq"]) + '</div>'
+    _body = (f'<main class="wrap"><article><h1>{esc(o["h1"])}</h1><p>{o["intro"]}</p>{o["outil"]}{o["corps"]}{OH.SS}{_faq}'
+             f'<h2>Nos autres outils de hasard</h2>{_oh_nav}</article></main>')
+    w(f'{o["slug"]}/index.html', head(o["title"], o["desc"], _u, _sch).replace('</style>', OH.CSS + '</style>', 1) + NAV + _body + '<script>\n' + OH.ALEA + o["js"] + '\n</script>\n' + foot())
+
+
+# Liste de Noël en ligne (8 déc 2026)
+import liste_noel as LN
+_lsch = [crumb([{"@type": "ListItem", "position": 2, "name": "Liste de Noël en ligne", "item": BASE + "/liste-de-noel-en-ligne/"}]),
+         {"@context": "https://schema.org", "@type": "WebApplication", "name": "Liste de Noël en ligne", "url": BASE + "/liste-de-noel-en-ligne/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}]
+w('liste-de-noel-en-ligne/index.html', head(LN.TITRE, LN.DESC, "/liste-de-noel-en-ligne/", _lsch).replace('</style>', OH.CSS + '</style>', 1) + NAV + LN.CORPS + '<script>\n' + LN.JS + '\n</script>\n' + foot())
+
+
+# Page pour blogs et sites (8 déc 2026) : un lien ou un bouton à copier, pour être cité
+_kit_lien = '<a href="https://qui-offre-a-qui.fr/generateur-secret-santa/?src=blog">Générateur de Secret Santa gratuit</a>'
+_kit_bouton = '<a href="https://qui-offre-a-qui.fr/?src=bouton" style="display:inline-block;background:#b3263a;color:#fff;font:bold 16px system-ui,sans-serif;padding:12px 18px;border-radius:10px;text-decoration:none">🎁 Faire le tirage au sort des cadeaux</a>'
+_kit = f"""<main class="wrap"><article>
+<h1>Recommander Qui offre à qui sur votre blog ou votre site</h1>
+<p>Vous écrivez sur Noël, la famille, les fêtes au bureau ou les idées cadeaux ? Vous pouvez proposer Qui offre à qui à vos lecteurs : le tirage au sort des cadeaux est gratuit, sans compte et sans application. Copiez un des codes ci-dessous dans votre article.</p>
+<h2>Un lien simple</h2>
+<p>Rendu : {_kit_lien}</p>
+<textarea readonly onclick="this.select()" style="width:100%;box-sizing:border-box;min-height:70px;font:14px monospace;padding:10px;border:1px solid #c9d6d0;border-radius:10px">{esc(_kit_lien)}</textarea>
+<h2>Un bouton</h2>
+<p>Rendu :</p><p>{_kit_bouton}</p>
+<textarea readonly onclick="this.select()" style="width:100%;box-sizing:border-box;min-height:110px;font:14px monospace;padding:10px;border:1px solid #c9d6d0;border-radius:10px">{esc(_kit_bouton)}</textarea>
+<h2>Une description à reprendre</h2>
+<p>« Qui offre à qui est un site français gratuit pour organiser un Secret Santa ou un échange de cadeaux : on écrit les prénoms, on ajoute des exclusions si besoin (couples, frères et sœurs), et chacun reçoit son résultat par e-mail ou par un lien WhatsApp. Personne, pas même l'organisateur, ne voit qui offre à qui. Chaque participant peut aussi écrire sa liste d'envies. »</p>
+<h2>Nos outils gratuits</h2>
+<ul><li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/roue-aleatoire/">Roue aléatoire</a>, <a href="/nombre-aleatoire/">nombre aléatoire</a>, <a href="/tirage-au-sort-noms/">tirage au sort de noms</a>, <a href="/pile-ou-face/">pile ou face</a></li></ul>
+<p>Une question, un partenariat ? Écrivez à <a href="mailto:contact@cvlibre.com">contact@cvlibre.com</a>.</p>
+</article></main>"""
+w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
+
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-de-noel-en-ligne/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f"/{o['slug']}/", today, "0.7") for o in OH.OUTILS] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []

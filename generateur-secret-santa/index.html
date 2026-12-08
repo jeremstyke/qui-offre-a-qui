@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="p:domain_verify" content="502de97823af7b5b65ae1355e5e955dd"/>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8638687738606649" crossorigin="anonymous"></script>
+<meta name="google-site-verification" content="0tjo6Bj7KcNHJMLQKuavVd_d7pBDPoJX3TaLWRm1GA4">
+<title>Générateur de Secret Santa en ligne gratuit, sans compte</title>
+<meta name="description" content="Générateur de Secret Santa gratuit : entrez les prénoms, lancez, et chacun reçoit en secret à qui il offre, par e-mail ou WhatsApp. Exclusions, budget, sans compte.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://qui-offre-a-qui.fr/generateur-secret-santa/">
+<meta property="og:title" content="Générateur de Secret Santa en ligne gratuit, sans compte"><meta property="og:description" content="Générateur de Secret Santa gratuit : entrez les prénoms, lancez, et chacun reçoit en secret à qui il offre, par e-mail ou WhatsApp. Exclusions, budget, sans compte."><meta property="og:url" content="https://qui-offre-a-qui.fr/generateur-secret-santa/"><meta property="og:type" content="website"><meta property="og:image" content="https://qui-offre-a-qui.fr/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Générateur de Secret Santa en ligne gratuit, sans compte"><meta property="og:site_name" content="Qui offre à qui"><meta name="twitter:image" content="https://qui-offre-a-qui.fr/og.jpg"><meta name="twitter:title" content="Générateur de Secret Santa en ligne gratuit, sans compte"><meta name="twitter:description" content="Générateur de Secret Santa gratuit : entrez les prénoms, lancez, et chacun reçoit en secret à qui il offre, par e-mail ou WhatsApp. Exclusions, budget, sans compte."><meta name="twitter:card" content="summary_large_image"><meta property="og:locale" content="fr_FR">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#123d34">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--pin:#123d34;--pin2:#1d5a4c;--or:#e9b949;--baie:#b8344a;--papier:#f7f8f4;--encre:#17221f;--gris:#5d6b67;--ligne:#d9e1dc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papier);color:var(--encre);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif}
+a{color:var(--pin2)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header.hero{background:var(--pin);color:#fff;padding:44px 0 56px;position:relative;overflow:hidden}
+.hero h1,.hero #r-titre{font:800 clamp(34px,7vw,58px)/1.02 "Bricolage Grotesque",sans-serif;margin:0 0 14px;letter-spacing:-.02em;max-width:12ch}
+.hero p{margin:0;max-width:46ch;color:#d6e6e0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.chips span{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px 12px;font-size:14px}
+.ruban{position:absolute;right:-40px;top:0;bottom:0;width:120px;background:var(--baie);transform:skewX(-12deg);opacity:.9}
+.ruban:after{content:"";position:absolute;left:44px;top:0;bottom:0;width:12px;background:var(--or)}
+.demo{background:var(--or);color:var(--encre);font-size:14px;text-align:center;padding:6px 12px}
+main{padding:28px 0 60px}
+.carte{background:#fff;border:1px solid var(--ligne);border-radius:14px;padding:22px;margin-bottom:18px}
+.carte h2{font:800 22px/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 4px}
+.carte .sous{color:var(--gris);margin:0 0 16px;font-size:15px}
+label{display:block;font-weight:700;font-size:15px;margin:12px 0 6px}
+input,select{width:100%;font:inherit;padding:11px 12px;border:1px solid #b9c6c0;border-radius:10px;background:#fff;color:var(--encre)}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.ligne{display:flex;gap:10px}.ligne>*{flex:1}
+.pers{display:flex;gap:8px;margin-bottom:8px}
+.pers input.nom{flex:1 1 40%}.pers input.mail{flex:1 1 60%}
+@media(max-width:560px){.pers{flex-wrap:wrap}.pers input.nom{flex:1 1 calc(100% - 52px)}.pers input.mail{order:3;flex:1 1 100%;margin-bottom:10px}}
+.x{flex:0 0 44px;border:1px solid var(--ligne);background:#fff;border-radius:10px;font-size:20px;color:var(--gris);cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 17px "Atkinson Hyperlegible",sans-serif;border:0;border-radius:12px;padding:13px 20px;cursor:pointer;text-decoration:none}
+.btn.p{background:var(--baie);color:#fff;width:100%;font-size:18px;padding:16px}
+.btn.s{background:#e8efeb;color:var(--pin)}
+.btn.petit{padding:8px 12px;font-size:15px}
+.exc{display:flex;gap:8px;align-items:center;margin-bottom:8px}.exc select{flex:1}
+.err{color:var(--baie);font-weight:700;margin-top:10px;min-height:1em}
+.res li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--ligne);list-style:none}
+.res ul{padding:0;margin:0}
+.res .act{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.note{font-size:14px;color:var(--gris)}
+.reveal{text-align:center}
+.reveal .pour{font:800 clamp(40px,10vw,72px)/1 "Bricolage Grotesque",sans-serif;color:var(--baie);margin:10px 0 4px}
+.paquet{width:180px;height:150px;margin:20px auto;position:relative;cursor:pointer;background:var(--baie);border-radius:10px;transition:transform .5s}
+.paquet:before{content:"";position:absolute;left:78px;top:0;bottom:0;width:24px;background:var(--or)}
+.paquet:after{content:"";position:absolute;left:0;right:0;top:58px;height:24px;background:var(--or)}
+.paquet.ouvert{transform:scale(.6) rotate(-8deg);opacity:.25}
+@media (prefers-reduced-motion:reduce){.paquet{transition:none}}
+.idees{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
+.idee{border:1px solid var(--ligne);border-radius:12px;padding:14px;background:#fff}
+.idee b{display:block;margin-bottom:4px}.idee span{display:block;color:var(--gris);font-size:14px;margin-bottom:10px}
+.cache{display:none}
+footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
+@media (max-width:600px){.ruban{width:56px;right:-34px}.hero .wrap{padding-right:40px}}
+
+.mailbox{margin-top:18px;padding-top:16px;border-top:1px solid var(--ligne)}
+.mailbox h3{margin:0 0 4px;font-size:18px}
+.coche{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px;margin:12px 0 14px;cursor:pointer}
+.coche input{width:20px;height:20px;flex:0 0 20px;margin:2px 0 0}
+#liens small,.mes small{display:block;font-weight:400;font-size:13px;color:var(--gris)}
+.mes{list-style:none;padding:0;margin:0}
+.mes li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--ligne)}
+.mes .act{display:flex;gap:6px;align-items:center}
+.garder .act{display:flex;gap:8px;flex-wrap:wrap}
+
+.suivi{list-style:none;padding:0;margin:8px 0 0}
+.suivi li{padding:12px 0;border-bottom:1px solid var(--ligne)}
+.suivi .l1{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.suivi .l2{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:4px}
+.suivi .em{font-size:14px;color:var(--gris);word-break:break-all}
+.suivi .l3{display:flex;gap:8px;margin-top:8px}
+.suivi .l3 input{flex:1}
+.suivi .ok{font-size:13px;font-weight:700;color:#1d6b4f;background:#e3f2eb;border-radius:999px;padding:3px 10px}
+.suivi .ko{font-size:13px;font-weight:700;color:var(--baie);background:#fbe7ea;border-radius:999px;padding:3px 10px}
+.suivi .msg{margin:6px 0 0;font-size:14px;color:var(--baie)}
+.suivi .msg:empty{display:none}
+#suivi li{display:block}
+#suivi .l3.cache{display:none}
+#suivi .act{display:flex;gap:6px;flex-wrap:wrap}
+
+.nav-d{display:flex;align-items:center;gap:14px}
+.nav-l{font-weight:700;font-size:15px}
+@media(max-width:480px){.nav-l{display:none}.nav-ia{display:inline}}
+.nav-ia .sm{display:none}@media(max-width:480px){.nav-ia .lg{display:none}.nav-ia .sm{display:inline;font-size:14px;white-space:nowrap}}
+.rp-cat h3{margin:14px 0 8px;font-size:17px}
+.rp-cat .ajout{margin-bottom:4px}
+.rp-tete{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.rp-tete h2{margin:0}
+.rp-compte{text-align:center;background:#eef3f0;border-radius:12px;padding:8px 12px;min-width:74px}
+.rp-compte b{display:block;font-size:22px}
+.rp-compte span{font-size:13px;color:var(--gris)}
+.rp-partage{background:#fdf6e3;border-radius:12px;padding:12px 14px;margin:14px 0 4px}
+.rp-partage p{margin:0 0 8px}
+.rp-partage .act{display:flex;gap:8px;flex-wrap:wrap}
+.rp-bloc h2{margin:0 0 6px}
+.rp-items{list-style:none;padding:0;margin:0}
+.rp-items li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--ligne)}
+.rp-items .lab{flex:1;font-weight:700}
+.rp-items li.pris .lab{color:var(--gris);font-weight:400}
+.rp-items .qui{background:#e3f2eb;color:#1d6b4f;font-weight:700;font-size:14px;border-radius:999px;padding:4px 12px}
+.rp-ajout{display:flex;gap:8px;margin-top:10px}
+.rp-ajout input{flex:1}
+input.attention{outline:3px solid var(--baie)}
+.rp-mail{margin:10px 0 4px}
+.rp-mail summary{cursor:pointer;font-weight:700;color:var(--pin2)}
+.mes li .act a.btn{text-decoration:none}
+.rr-cat{font-size:16px;margin:14px 0 4px}
+#res-repas{margin:12px 0 0;font-size:15px}
+.hero .deja{margin:14px 0 0;font-size:15px}
+.hero .deja a{color:#fff;font-weight:700}
+.viral{background:#fdf6e3;border-color:#efd9a0}
+.viral h2{margin-top:0}
+.viral .act,.viral-orga .act{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.viral .btn.p{width:auto;font-size:17px;padding:13px 22px}
+.viral-orga{background:#fdf6e3;border-radius:12px;padding:12px 14px;margin:14px 0 0}
+.viral-orga p{margin:0}
+.sr{position:absolute;left:-9999px}
+
+/* Qui apporte quoi : tableau façon tableur */
+.rp-modeles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:6px 0 16px}
+.rp-modeles button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:2px solid var(--ligne);border-radius:14px;background:#fff}
+.rp-modeles button b{font-size:16px}
+.rp-modeles button span{font-size:13px;color:var(--gris)}
+.rp-modeles button[aria-checked="true"]{border-color:var(--pin2);background:#eef6f2;box-shadow:0 0 0 2px var(--pin2) inset}
+.rp-modeles button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+#rp-go{margin-top:14px}
+.rp-barre{position:sticky;top:0;z-index:5;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--papier);padding:10px 0;margin-bottom:6px}
+.rp-barre #rp-share{width:auto;flex:1 1 220px;font-size:17px;padding:13px 18px}
+.rp-barre .act{display:flex;gap:8px}
+#rp-share.pulse{animation:rp-pulse 1.2s ease-in-out 4}
+@keyframes rp-pulse{50%{box-shadow:0 0 0 8px rgba(179,38,58,.25)}}
+@media (prefers-reduced-motion:reduce){#rp-share.pulse{animation:none}}
+.rp-feuille{padding:16px 14px}
+.rp-titre{width:100%;font:800 26px/1.15 "Bricolage Grotesque",sans-serif;border:2px solid transparent;border-radius:10px;padding:4px 6px;margin:0 0 6px;background:transparent}
+.rp-titre:hover{border-color:var(--ligne)}.rp-titre:focus{border-color:var(--pin2);background:#fff}
+.rp-meta{display:flex;flex-wrap:wrap;gap:8px 14px;margin:0 0 10px}
+.rp-meta label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--gris);margin:0;font-weight:700}
+.rp-meta input{padding:7px 9px;font-size:15px;border-radius:8px;width:auto;max-width:170px}
+.rp-meta .rp-moi input{border-color:var(--or)}
+#rp-moi.attention{outline:3px solid var(--baie)}
+.rp-etat{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px;color:var(--gris);margin:0 0 8px}
+.rp-etat b{color:var(--encre);font-size:16px}
+#rp-maj.ok{color:#1d6b4f;font-weight:700}
+.rp-scroll{overflow-x:auto;margin:0 -14px;padding:0 14px}
+.rp-grille{width:100%;min-width:320px;border-collapse:collapse;table-layout:fixed;font-size:15px}
+.rp-grille .c-quoi{width:40%}.rp-grille .c-qui{width:29%}.rp-grille .c-note{width:23%}.rp-grille .c-x{width:34px}
+.rp-grille thead th{position:sticky;top:0;background:#123d34;color:#fff;font-size:13px;text-align:left;padding:8px 6px;font-weight:700}
+.rp-grille thead th:first-child{border-top-left-radius:8px}.rp-grille thead th:last-child{border-top-right-radius:8px}
+.rp-grille td{border:1px solid #dbe4e0;padding:0;background:#fff;position:relative}
+.rp-grille tr.cat th{background:#eef3f0;color:#123d34;text-align:left;padding:7px 8px;font-size:14px;border:1px solid #dbe4e0;letter-spacing:.01em}
+.rp-grille tr.cat th span{float:right;font-weight:400;color:var(--gris);font-size:13px}
+.rp-grille input{display:block;width:100%;border:0;border-radius:0;background:transparent;padding:11px 7px;font-size:15px;line-height:1.2;min-height:44px}
+.rp-grille input:focus{outline:2px solid #1f6b4f;outline-offset:-2px;background:#fffef5}
+.rp-grille [data-f="label"]{font-weight:700}
+.rp-grille tr[data-pris] td.qui{background:#e3f2eb}
+.rp-grille tr[data-pris] td.qui input{color:#1d6b4f;font-weight:700}
+.rp-grille td.qui input{padding-right:44px}
+.rp-grille td.qui .moi{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:1px solid #b7dcc9;background:#eef6f2;color:#1d6b4f;font:700 12px system-ui,sans-serif;border-radius:999px;padding:5px 8px;cursor:pointer}
+.rp-grille tr.fantome [data-f="label"]{font-weight:400}
+.rp-grille tr.fantome [data-f="label"]::placeholder{color:#1f6b4f;font-weight:700}
+.rp-grille tr.fantome td{background:#fbfcfb}
+.rp-grille td.x{text-align:center}
+.rp-grille .del{border:0;background:none;color:#9aa7a2;font-size:20px;cursor:pointer;padding:6px 0;width:100%}
+.rp-grille .del:hover{color:var(--baie)}
+.rp-grille .del.sur{font-size:11px;color:var(--baie);font-weight:700}
+.rp-feuille .rp-ajout{margin-top:14px}
+body.rp-mode-tab .hero p,body.rp-mode-tab .hero .chips{display:none}
+body.rp-mode-tab .hero h1,body.rp-mode-tab .hero #r-titre{margin-bottom:0}
+@media(max-width:480px){.rp-titre{font-size:22px}.rp-grille{font-size:14px}.rp-grille input{padding:10px 5px;font-size:14px}.rp-grille td.qui input{padding-right:40px}.rp-meta input{max-width:130px}}
+
+/* Tableau du repas intégré sous le résultat du tirage */
+html.rp-embed body{background:#fff}
+html.rp-embed nav.top,html.rp-embed header.hero,html.rp-embed footer,html.rp-embed #rp-creer,html.rp-embed main>section.carte:not(.rp-feuille),html.rp-embed .encart,html.rp-embed .rp-barre,html.rp-embed .rp-mail,html.rp-embed ins,html.rp-embed .adsbygoogle,html.rp-embed .rp-feuille>.rp-ajout{display:none!important}
+html.rp-embed main.wrap{padding:0;max-width:none}
+html.rp-embed .rp-feuille{border:0;box-shadow:none;padding:2px 2px 8px;margin:0}
+html.rp-embed .rp-titre{font-size:20px}
+html.rp-embed .rp-scroll{margin:0;padding:0}
+.rr-frame{width:100%;border:0;display:block;min-height:420px;height:640px}
+html.rp-embed .rp-grille{min-width:0}
+html.rp-embed .rp-grille .c-x{width:28px}
+html.rp-embed .rp-meta label:not(.rp-moi){display:none}
+html.rp-embed .rp-grille input{padding:10px 5px;font-size:14px}
+html.rp-embed .rp-grille td.qui input{padding-right:40px}
+
+/* 7 déc 2026 : tableau lisible sur téléphone (une ligne = Quoi en entier, puis Qui et Note dessous) */
+@media(max-width:600px){
+.rp-barre{padding:6px 0;gap:6px;flex-wrap:nowrap}
+.rp-barre #rp-share{flex:1 1 auto;font-size:15px;padding:10px 10px;white-space:nowrap}
+.rp-barre .act .btn{font-size:13px!important;padding:9px 9px!important}
+.rp-grille td{border-radius:0!important}
+.rp-barre .act .btn{padding:9px 11px;font-size:14px;white-space:nowrap}
+.rp-scroll{overflow:visible;margin:0;padding:0}
+.rp-grille,.rp-grille tbody{display:block;min-width:0}
+.rp-grille colgroup,.rp-grille thead{display:none}
+.rp-grille tr.cat{display:block;margin-top:12px}
+.rp-grille tr.cat th{display:block;border-radius:10px 10px 0 0;font-size:15px}
+.rp-grille tr:not(.cat){display:grid;grid-template-columns:1fr 1fr 40px;grid-template-areas:"quoi quoi x" "qui note x";border:1px solid #dbe4e0;border-top:0;background:#fff}
+.rp-grille tr:not(.cat) td{border:0}
+.rp-grille tr:not(.cat) td:first-child{grid-area:quoi}
+.rp-grille tr:not(.cat) td.qui{grid-area:qui;border-top:1px dashed #e4ebe8}
+.rp-grille tr:not(.cat) td:nth-child(3){grid-area:note;border-top:1px dashed #e4ebe8;border-left:1px dashed #e4ebe8}
+.rp-grille tr:not(.cat) td.x{grid-area:x;display:flex;align-items:center;justify-content:center;border-left:1px solid #eef2f0}
+.rp-grille input{padding:10px 9px;font-size:16px;min-height:42px}
+.rp-grille [data-f="label"]{font-size:16px}
+.rp-grille td.qui input{padding-right:52px}
+.rp-grille tr.fantome{grid-template-areas:"quoi quoi quoi"}
+.rp-grille tr.fantome td.qui,.rp-grille tr.fantome td:nth-child(3),.rp-grille tr.fantome td.x{display:none}
+}
+
+/* 7 déc 2026 : encart assistant IA dans les guides et à l'accueil */
+.ia-pub{display:flex;align-items:center;gap:14px;margin:22px 0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#123d34,#1f5a4c);color:#fff!important;text-decoration:none!important;box-shadow:0 6px 20px rgba(18,61,52,.18)}
+.ia-pub .ia-ic{font-size:28px;flex:none}
+.ia-pub b{display:block;font-size:17px;color:#fff}
+.ia-pub small{display:block;font-size:14px;line-height:1.4;color:#d6e4de;margin-top:2px}
+.ia-pub .ia-go{margin-left:auto;flex:none;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 14px;font-size:14px}
+.ia-pub:hover .ia-go{background:#f3d27a}
+@media(max-width:480px){.ia-pub{flex-wrap:wrap}.ia-pub>span:nth-child(2){flex:1 1 200px;min-width:0}.ia-pub .ia-go{margin-left:42px}}
+@media(max-width:480px){nav.top a{white-space:nowrap}nav.top a:first-child{font-size:17px}nav.top a.cta{font-size:14px;padding:7px 10px}.nav-d{gap:10px}}
+.hero .ia-hero{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:#e9b949;color:#123d34;font-weight:800;border-radius:999px;padding:8px 16px;text-decoration:none;font-size:15px}
+
+/* 7 déc 2026 (Jeremy) : sur téléphone, le formulaire doit se voir dès le premier écran (les visiteurs partaient en moins de 10 s). */
+.hero .court{display:none}
+@media (max-width:600px){
+#vue-orga header.hero{padding:18px 0 20px}
+#vue-orga .hero h1{font-size:28px;max-width:none;margin-bottom:8px}
+#vue-orga .hero p:not(.deja):not(.court),#vue-orga .hero .chips{display:none}
+#vue-orga .hero .court{display:block;font-size:16px;margin:0}
+#vue-orga .hero .deja{margin-top:8px;font-size:14px}
+#vue-orga .hero .ia-hero{margin-top:8px;padding:6px 12px;font-size:14px}
+#vue-orga main>section.carte:first-of-type{margin-top:14px}
+}
+
+.envies{list-style:none;padding:0;margin:8px 0 0}.envies li{background:#f3f6f4;border-radius:10px;padding:10px 12px;margin:0 0 8px}.envies li a{display:inline-block;margin-left:6px;font-size:14px;color:#1f6b4f;font-weight:700}
+
+.une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
+
+.msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
+.faq details{border-top:1px solid #e2e8e5}.faq details:last-child{border-bottom:1px solid #e2e8e5}.faq summary{cursor:pointer;font-weight:700;padding:14px 28px 14px 0;list-style:none;position:relative;line-height:1.35}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";position:absolute;right:4px;top:12px;font-size:22px;color:#1f6b4f}.faq details[open] summary:after{content:"2"}.faq details p{margin:0 0 14px}.pq li{margin-bottom:6px}
+
+.vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#123d34;margin:10px 0 6px}
+.vid button{all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative}
+.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.vid .play{position:absolute;left:12px;right:auto;top:auto;bottom:10px;width:clamp(34px,9%,60px);height:auto;aspect-ratio:1;margin:0;border-radius:50%;background:#b3263a;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.vid .play::after{content:"";position:absolute;left:38%;top:28%;border-left:solid #fff;border-width:0 0 0 0;width:0;height:0;border-left-width:clamp(12px,1.2vw + 8px,20px);border-top:clamp(8px,0.8vw + 5px,13px) solid transparent;border-bottom:clamp(8px,0.8vw + 5px,13px) solid transparent}
+.vid button:focus-visible{outline:4px solid var(--or,#e9b949);outline-offset:-4px}
+.vid-note{font-size:14px;color:#5b6b66;margin:0}
+.nlbox{border:2px solid var(--or,#e8b04a);background:#fffaf0}
+.nlcoche{background:#fffaf0;border:2px solid var(--or,#e8b04a);border-radius:12px;padding:12px 14px}
+.nlf{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.nlf input{flex:1 1 200px;min-width:0;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid #c9d6d0}
+.nlf button{flex:0 0 auto;font:700 16px system-ui,sans-serif;padding:12px 18px;border:0;border-radius:10px;background:#b3263a;color:#fff;cursor:pointer}
+.nlf button:disabled{opacity:.6}
+.nlm{font-size:14px;margin:8px 0 0;min-height:1em}
+.nlpied{background:rgba(255,255,255,.08);border-radius:14px;padding:18px 20px;margin:0 0 26px}
+.nlpied h2{font:800 18px/1.3 "Bricolage Grotesque",sans-serif;color:#fff;margin:0 0 4px}
+.nlpied p{margin:0}
+.nlpied .nlm{color:#fff}
+nav.top{background:var(--pin);border-bottom:1px solid rgba(255,255,255,.12)}
+nav.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
+nav.top a{color:#fff;text-decoration:none;font:800 19px "Bricolage Grotesque",sans-serif}
+nav.top a.cta{font:700 15px "Atkinson Hyperlegible",sans-serif;background:var(--baie);padding:8px 14px;border-radius:10px}
+article h1{font:800 clamp(30px,6vw,44px)/1.1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.01em}
+article h2{font:800 24px/1.25 "Bricolage Grotesque",sans-serif;margin:32px 0 10px}
+article h3{font-size:18px;margin:20px 0 6px}
+article .meta{color:var(--gris);font-size:14px}
+.encart{background:var(--pin);color:#fff;border-radius:14px;padding:20px;margin:28px 0}
+.encart a.btn{background:var(--or);color:var(--encre)}
+.voir{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:12px 0 0}
+.voir a{display:block;background:#fff;border:1px solid var(--ligne);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--encre)}
+.voir a:hover{border-color:var(--pin2)}
+.voir b{display:block;font-size:16px;line-height:1.3}
+.voir span{display:block;font-size:14px;color:var(--gris);margin-top:2px}
+.voir img{display:block;width:calc(100% + 28px);height:auto;aspect-ratio:21/9;object-fit:cover;margin:-12px -14px 10px;border-radius:12px 12px 0 0;background:#e7efe9}
+.voir a{overflow:hidden}
+.pcode{background:#fff;border:2px dashed #e9b949;border-radius:16px;padding:18px 20px;margin:20px 0}.pcode h2{margin:0 0 6px}.pc-l{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}.pc-l code{background:#123d34;color:#fff;padding:8px 14px;border-radius:8px;font-weight:700;font-size:1.15em;letter-spacing:.04em}.pc-v{color:#6b7a74;font-size:.9em}
+.promos{background:#fff7e6;border:2px dashed #e9b949;border-radius:16px;padding:18px 20px;margin:28px 0}.promos h2{margin-top:0}.promos ul{padding-left:18px}.promos li{margin:8px 0}.promos code{background:#123d34;color:#fff;padding:2px 8px;border-radius:6px;font-weight:700}.promos .pm{font-size:.85em;color:#6b7a74;margin:8px 0 0}
+footer{background:var(--pin);color:#dfe9e4;text-align:left;margin-top:40px;padding:32px 0 36px}
+footer a{color:#fff}
+.pied{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pied h2{font:800 16px/1.3 "Bricolage Grotesque",sans-serif;color:#fff;margin:0 0 10px}
+.pastilles{display:flex;flex-wrap:wrap;gap:8px}
+.pastilles.clair a{background:#eef3f0;color:var(--encre)}
+.pastilles a{background:rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;text-decoration:none;font-weight:700;font-size:15px}
+.pied ul{list-style:none;padding:0;margin:0}
+.pied li{margin:0 0 6px}
+.pied li a{text-decoration:none}
+.pied li a:hover,.pastilles a:hover{text-decoration:underline}
+.bas{border-top:1px solid rgba(255,255,255,.18);margin-top:24px;padding-top:16px;font-size:14px}
+.bas p{margin:4px 0}.soc{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 6px}
+.soc span{font-size:14px;opacity:.85}
+.soc a{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;transition:background .2s,transform .2s}
+.soc a:hover,.soc a:focus-visible{transform:translateY(-2px)}
+.soc a.fb:hover,.soc a.fb:focus-visible{background:#1877f2}
+.soc a.yt:hover,.soc a.yt:focus-visible{background:#f00}
+.soc a.pi:hover,.soc a.pi:focus-visible{background:#e60023}
+.soc svg{width:24px;height:24px;fill:currentColor}
+footer .amz{color:#b9cdc5}
+@media(max-width:600px){.pied{grid-template-columns:1fr}}
+.amz{font-size:13px;color:var(--gris)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Qui offre à qui", "item": "https://qui-offre-a-qui.fr/"}, {"@type": "ListItem", "position": 2, "name": "Générateur de Secret Santa", "item": "https://qui-offre-a-qui.fr/generateur-secret-santa/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Générateur de Secret Santa", "url": "https://qui-offre-a-qui.fr/generateur-secret-santa/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu'est-ce qu'un générateur de Secret Santa ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est un outil qui fait le tirage au sort à votre place : il associe chaque participant à une autre personne à qui il offrira un cadeau, sans que personne ne tombe sur lui-même, puis il prévient chacun en secret."}}, {"@type": "Question", "name": "Le générateur de Secret Santa est-il gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, entièrement gratuit, sans compte et sans limite pour une famille, un groupe d'amis ou une équipe jusqu'à 40 personnes."}}, {"@type": "Question", "name": "Faut-il les e-mails de tout le monde ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Avec un e-mail, la personne reçoit son résultat directement. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS, et vous ne voyez pas le résultat."}}, {"@type": "Question", "name": "Peut-on exclure des couples ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Dans la partie Exclusions, indiquez les personnes qui ne doivent pas se tirer entre elles, par exemple deux conjoints."}}, {"@type": "Question", "name": "Le générateur marche-t-il sur téléphone ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, il est pensé pour le téléphone : les participants ouvrent leur résultat d'un clic, sans application à installer."}}]}</script>
+<script src="/assets/track.js?v=20261207" defer></script>
+</head>
+<body>
+<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
+<header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
+<h1>Générateur de Secret Santa en ligne, gratuit</h1>
+<p>Le générateur de Secret Santa tire au sort qui offre un cadeau à qui, puis envoie à chacun son résultat en privé, par e-mail ou par un lien WhatsApp. Sans compte, sans application à installer, et même l'organisateur ne voit rien.</p>
+<p class="court">Entrez les prénoms, lancez : chacun reçoit son résultat en secret. Gratuit, sans compte.</p>
+<div class="chips"><span>Prêt en 2 minutes</span><span>Sans compte</span><span>100 % gratuit</span><span>Vraiment secret</span></div>
+<p class="deja">Déjà tiré ? <a href="/retrouver/">Retrouver mon tirage</a></p>
+<a class="ia-hero" href="/trouver-un-cadeau/">✨ Pas d'idée de cadeau ? L'assistant IA</a>
+</div></header>
+<main class="wrap" id="outil">
+<section class="carte cache" id="mes">
+<h2>Vos derniers tirages</h2>
+<p class="sous">Gardés sur cet appareil uniquement.</p>
+<ul id="mes-l" class="mes"></ul>
+</section>
+
+<section class="carte">
+<h2>1. Les participants</h2>
+<p class="sous">Au moins 3 personnes. Avec un e-mail, chacun reçoit son résultat en secret. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS.</p>
+<div id="liste"></div>
+<button class="btn s petit" id="ajout">Ajouter une personne</button>
+</section>
+
+<section class="carte">
+<h2>2. L'événement</h2>
+<p class="sous">Choisissez l'occasion, puis donnez-lui un nom.</p>
+<label for="type">Occasion</label>
+<select id="type"><option value="noel">Noël (Père Noël secret)</option><option value="nouvelan">Nouvel An</option><option value="stnicolas">Saint-Nicolas</option><option value="anniv">Anniversaire</option><option value="collegues">Entre collègues</option><option value="amis">Soirée entre amis</option><option value="classe">Fin d'année (classe, club, asso)</option><option value="ange">Ange gardien (EVJF, colo, séminaire)</option><option value="autre">Autre occasion</option></select>
+<label for="ev">Nom de l'événement</label>
+<input id="ev" value="Noël en famille 2026">
+<div class="ligne">
+<div><label for="budget">Budget par cadeau</label>
+<select id="budget"><option value="5">5 €</option><option value="10">10 €</option><option value="15">15 €</option><option value="20" selected>20 €</option><option value="25">25 €</option><option value="30">30 €</option><option value="35">35 €</option><option value="40">40 €</option><option value="45">45 €</option><option value="50">50 €</option><option value="55">55 €</option><option value="60">60 €</option><option value="65">65 €</option><option value="70">70 €</option><option value="75">75 €</option><option value="80">80 €</option><option value="85">85 €</option><option value="90">90 €</option><option value="95">95 €</option><option value="100">100 €</option></select></div>
+<div><label for="date">Date de l'échange</label><input id="date" type="date" value="2026-12-24"></div>
+</div>
+</section>
+
+
+<section class="carte">
+<h2>3. Les exclusions (facultatif)</h2>
+<p class="sous">Par exemple, deux conjoints qui ne doivent pas se tirer l'un l'autre.</p>
+<p class="sous cache" id="exc-info">Avec 3 personnes, pas d'exclusion possible : sinon les 2 personnes exclues devraient offrir à la même. Ajoutez une 4e personne pour en mettre une.</p>
+<div id="excs"></div>
+<button class="btn s petit" id="ajoutExc">Ajouter une exclusion</button>
+</section>
+
+<section class="carte">
+<h2>4. Vous, l'organisateur (facultatif)</h2>
+<p class="sous">Recevez une confirmation et un lien de suivi pour renvoyer un e-mail si quelqu'un ne le trouve pas. Vous ne verrez aucun résultat.</p>
+<label for="m-orga">Votre e-mail pour le suivi</label>
+<input id="m-orga" type="email" inputmode="email" autocomplete="email" placeholder="vous@exemple.fr">
+<label class="coche nlcoche"><input type="checkbox" id="m-rappel"> <span><b>Oui, prévenez-moi l'an prochain</b> pour refaire le tirage en 2 minutes, et envoyez-moi vos meilleures idées cadeaux avant les fêtes. Pas plus de 2 e-mails par mois, désinscription en un clic.</span></label>
+</section>
+
+<button class="btn p" id="tirer">Lancer le tirage</button>
+<p class="err" id="err" role="alert"></p>
+
+<section class="carte res cache" id="res">
+<h2 id="res-titre">C'est tiré et envoyé !</h2>
+<p class="sous" id="res-info"></p>
+<ul id="suivi" class="suivi"></ul>
+<p class="cache" id="res-repas"></p>
+<div class="viral-orga"><p><b>Vos amis ou collègues aussi font un échange de cadeaux ?</b> Faites-leur découvrir le site :</p><p class="act"><button class="btn p petit" data-partage="orga">Partager le site</button><a class="btn s petit" target="_blank" rel="noopener" data-wa="orga" href="#">WhatsApp</a></p></div>
+<p class="note">Rien reçu ? Demandez de regarder dans les spams, puis renvoyez ou corrigez l'adresse. Ce suivi est gardé sur cet appareil, dans « Vos derniers tirages », et chacun peut retrouver son e-mail sur la page <a href="/retrouver/">Retrouver mon tirage</a>.</p>
+</section>
+<section class="carte"><h2>Comment marche le générateur de Secret Santa ?</h2>
+<ol><li><strong>Entrez les prénoms</strong> des participants (au moins 3) et, si vous les avez, leurs e-mails.</li>
+<li><strong>Choisissez l'occasion, le budget et la date</strong> de l'échange : Noël, Nouvel An, collègues, anniversaire.</li>
+<li><strong>Ajoutez les exclusions</strong> si deux personnes ne doivent pas se tirer, par exemple un couple.</li>
+<li><strong>Lancez le générateur</strong> : chacun reçoit son résultat en secret, avec des idées de cadeaux dans le budget.</li></ol>
+<p>Le tirage est vérifié pour que personne ne se tire lui-même et que vos exclusions soient respectées. Si un participant ne retrouve pas son e-mail, il récupère son lien sur la page <a href="/retrouver/">Retrouver mon tirage</a>.</p></section>
+<section class="carte"><h2>Générateur de Secret Santa : par e-mail, WhatsApp ou sans e-mail</h2>
+<p>Vous pouvez mélanger les deux : ceux qui ont donné leur e-mail reçoivent leur résultat directement, les autres reçoivent un lien privé que vous leur transférez. Pour un groupe qui ne communique que par messages, voyez notre guide du <a href="/tirage-au-sort-secret-santa-whatsapp/">Secret Santa sur WhatsApp</a>, ou le <a href="/tirage-au-sort-secret-santa-sans-email/">tirage sans e-mail</a>.</p>
+<p>Besoin des règles à envoyer au groupe ? Elles sont dans notre page <a href="/regles-pere-noel-secret/">règles du Père Noël secret</a>, et nos <a href="/theme-secret-santa/">idées de thèmes</a> donnent un fil conducteur aux cadeaux.</p></section><section class="carte faq"><h2>Questions fréquentes</h2><details><summary>Qu&#x27;est-ce qu&#x27;un générateur de Secret Santa ?</summary><p>C&#x27;est un outil qui fait le tirage au sort à votre place : il associe chaque participant à une autre personne à qui il offrira un cadeau, sans que personne ne tombe sur lui-même, puis il prévient chacun en secret.</p></details><details><summary>Le générateur de Secret Santa est-il gratuit ?</summary><p>Oui, entièrement gratuit, sans compte et sans limite pour une famille, un groupe d&#x27;amis ou une équipe jusqu&#x27;à 40 personnes.</p></details><details><summary>Faut-il les e-mails de tout le monde ?</summary><p>Non. Avec un e-mail, la personne reçoit son résultat directement. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS, et vous ne voyez pas le résultat.</p></details><details><summary>Peut-on exclure des couples ?</summary><p>Oui. Dans la partie Exclusions, indiquez les personnes qui ne doivent pas se tirer entre elles, par exemple deux conjoints.</p></details><details><summary>Le générateur marche-t-il sur téléphone ?</summary><p>Oui, il est pensé pour le téléphone : les participants ouvrent leur résultat d&#x27;un clic, sans application à installer.</p></details></section><section class="promos"><h2>Codes promo chez nos partenaires</h2><ul><li data-fin="2026-12-31"><b>ANITA &amp; ZAHA</b> : -40 % sur tout le site : parfums de Grasse, coffrets beauté, savons et bougies Made in France. Code <code>ANITAZAHA40</code> jusqu'au 31 décembre. <a href="https://www.awin1.com/cread.php?awinmid=115393&amp;awinaffid=3158017" rel="sponsored nofollow">J'en profite</a></li></ul><p class="pm"><a href="/codes-promo/">Voir tous les codes promo</a>. Liens affiliés : le site touche une commission, sans surcoût pour vous.</p></section><script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".promos li").forEach(function(l){if(l.dataset.fin<d)l.remove()});document.querySelectorAll(".promos").forEach(function(s){if(!s.querySelector("li"))s.remove()})})()</script></main>
+</div>
+
+<div id="vue-res" class="cache">
+<header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
+<h2 id="r-titre">Bonjour</h2>
+<p id="r-ev"></p>
+</div></header>
+<main class="wrap">
+<section class="carte reveal">
+<p id="r-intro">Votre tirage est prêt. Appuyez sur le paquet pour découvrir à qui vous offrez un cadeau.</p>
+<div class="paquet" id="paquet" role="button" tabindex="0" aria-label="Ouvrir le paquet"></div>
+<div id="nom" class="cache"><p id="r-qui">Vous offrez un cadeau à</p><div class="pour" id="r-pour"></div><p id="r-budget"></p></div>
+</section>
+<section class="carte cache" id="r-idees">
+<h2>Des idées à moins de <span id="r-b"></span> €</h2>
+<p class="sous">Une sélection simple pour ne pas chercher pendant des heures. <a id="r-guide" href="/idee-cadeau-20-euros/">Plus d'idées</a></p>
+<div class="idees" id="grille"></div>
+<p style="margin-top:16px"><a class="btn p" id="r-guide2" href="/idee-cadeau-20-euros/">Voir 15 idées à <span id="r-b2"></span> €</a></p>
+</section>
+<section class="carte cache" id="r-envies">
+<h2>Ses envies</h2>
+<div id="r-siennes"><p class="sous">Pas encore de liste d'envies. On vous prévient par e-mail dès qu'elle en écrit une.</p></div>
+<h2 style="margin-top:22px">Ma liste d'envies</h2>
+<p class="sous">Écrivez ce qui vous ferait plaisir, une idée par ligne. La personne qui a tiré votre nom la verra et sera prévenue par e-mail. Vous ne saurez pas qui c'est.</p>
+<textarea id="r-mes" rows="5" maxlength="1600" style="width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d6d0;border-radius:10px" placeholder="Un livre de cuisine italienne&#10;Des chaussettes rigolotes&#10;Un jeu de société pour deux"></textarea>
+<p class="act"><button class="btn p" id="r-mes-ok" style="width:auto">Enregistrer ma liste</button></p><p class="note" id="r-mes-msg" role="status"></p>
+</section>
+<section class="carte cache nlbox" id="nl">
+<h2>Gardez une longueur d'avance 🎁</h2>
+<p class="sous">Recevez nos meilleures idées cadeaux avant les fêtes et un rappel pour le tirage de l'an prochain. Pas plus de 2 e-mails par mois, désinscription en un clic.</p>
+<button class="btn p" id="nl-ok" style="width:auto;font-size:16px;padding:12px 20px">Oui, je veux les idées</button>
+<p class="note" id="nl-msg" role="status"></p>
+</section>
+<section class="carte cache" id="r-repas">
+<h2>Qui apporte quoi au repas ?</h2>
+<p class="sous">Un tableau commun à tous les participants du tirage : écrivez directement dedans ce que vous apportez, tout le monde le voit.</p>
+<div id="r-repas-l"></div>
+<p style="margin-top:12px"><a id="r-repas-lien" href="/qui-apporte-quoi/">Ouvrir le tableau en grand et le partager</a></p>
+</section>
+<section class="carte cache viral" id="r-autre">
+<h2>Un autre groupe à organiser&nbsp;?</h2>
+<p>Collègues, amis, belle-famille, club... Faites leur tirage en 2 minutes, gratuitement et sans compte.</p>
+<p class="act"><a class="btn p" href="/?src=participant#outil" id="r-autre-go">Organiser un tirage</a></p>
+<p class="act"><button class="btn s petit" data-partage="resultat">Partager le site</button><a class="btn s petit" target="_blank" rel="noopener" data-wa="resultat" href="#">WhatsApp</a></p>
+</section>
+<section class="carte garder">
+<p><b>Gardez l'e-mail reçu</b> pour revoir votre résultat plus tard, ou copiez votre lien :</p>
+<p class="act"><button class="btn s petit" id="r-copie">Copier mon lien</button></p>
+</section>
+<p class="note" style="text-align:center"><a href="./">Organiser mon propre tirage (Noël, anniversaire, collègues...)</a></p>
+</main>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var noms=["","",""],mails=["","",""];
+var API="https://txvrlvcxfnylnrpdrxtt.supabase.co/functions/v1/qoaq";
+var MSG="Pour votre Père Noël secret ou votre échange de cadeaux : le tirage au sort se fait en 2 minutes, gratuit et sans compte, et chacun reçoit son résultat par e-mail. https://qui-offre-a-qui.fr/";
+function brancherPartage(){
+  document.querySelectorAll("[data-wa]").forEach(function(a){a.href="https://wa.me/?text="+encodeURIComponent(MSG.replace("https://qui-offre-a-qui.fr/","https://qui-offre-a-qui.fr/?src=wa-"+a.dataset.wa));a.onclick=function(){try{window.qoaqHit&&window.qoaqHit("partage","site-wa-"+a.dataset.wa)}catch(e){}}});
+  document.querySelectorAll("[data-partage]").forEach(function(b){b.onclick=function(){var u="https://qui-offre-a-qui.fr/?src=partage-"+b.dataset.partage;try{window.qoaqHit&&window.qoaqHit("partage","site-"+b.dataset.partage)}catch(e){}
+    if(navigator.share){navigator.share({title:"Qui offre à qui",text:MSG.replace(/ https.*$/,""),url:u}).catch(function(){})}
+    else if(navigator.clipboard){navigator.clipboard.writeText(MSG.replace("https://qui-offre-a-qui.fr/",u)).then(function(){b.textContent="Lien copié"})}}});
+}
+try{if(/[?&]src=participant/.test(location.search))localStorage.setItem("qoaq_src","participant");else if(/[?&]src=/.test(location.search)&&!localStorage.getItem("qoaq_src"))localStorage.setItem("qoaq_src",(location.search.match(/[?&]src=([a-z0-9-]{1,30})/)||[,""])[1])}catch(e){}
+function escH(x){return String(x||"").replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function rendreListe(){
+  var l=$("liste");l.innerHTML="";
+  noms.forEach(function(n,i){
+    var d=document.createElement("div");d.className="pers";
+    d.innerHTML='<input class="nom" aria-label="Prénom '+(i+1)+'" placeholder="Prénom" value="'+escH(n)+'"><input class="mail" type="email" inputmode="email" autocomplete="off" aria-label="E-mail de la personne '+(i+1)+'" placeholder="E-mail (facultatif)" value="'+escH(mails[i])+'"><button class="x" aria-label="Retirer">×</button>';
+    var ins=d.querySelectorAll("input");
+    ins[0].oninput=function(e){noms[i]=e.target.value;rendreExc()};
+    ins[1].oninput=function(e){mails[i]=e.target.value.trim()};
+    d.querySelector("button").onclick=function(){noms.splice(i,1);mails.splice(i,1);excs=excs.filter(function(p){return p[0]!==i&&p[1]!==i}).map(function(p){return [p[0]>i?p[0]-1:p[0],p[1]>i?p[1]-1:p[1]]});rendreListe();rendreExc()};
+    l.appendChild(d);
+  });
+}
+var excs=[];
+function opts(sel){return noms.map(function(n,i){return '<option value="'+i+'"'+(i==sel?" selected":"")+'>'+(n||"Personne "+(i+1))+'</option>'}).join("")}
+function rendreExc(){
+  var e=$("excs");e.innerHTML="";
+  var peu=noms.length<4;if(peu)excs=[];
+  $("exc-info").classList.toggle("cache",!peu);$("ajoutExc").classList.toggle("cache",peu);
+  excs=excs.filter(function(p){return p[0]<noms.length&&p[1]<noms.length});
+  excs.forEach(function(p,k){
+    var d=document.createElement("div");d.className="exc";
+    d.innerHTML='<select aria-label="Personne">'+opts(p[0])+'</select><span>et</span><select aria-label="Personne">'+opts(p[1])+'</select><button class="x" aria-label="Retirer">×</button>';
+    var s=d.querySelectorAll("select");
+    s[0].onchange=function(){p[0]=+this.value};s[1].onchange=function(){p[1]=+this.value};
+    d.querySelector("button").onclick=function(){excs.splice(k,1);rendreExc()};
+    e.appendChild(d);
+  });
+}
+$("ajout").onclick=function(){noms.push("");mails.push("");rendreListe();rendreExc();var ins=document.querySelectorAll("#liste input.nom");ins[ins.length-1].focus()};
+$("ajoutExc").onclick=function(){if(noms.length>3){excs.push([0,1]);rendreExc()}};
+function excValides(){var vu={};return excs.filter(function(p){if(p[0]===p[1])return false;var k=Math.min(p[0],p[1])+"-"+Math.max(p[0],p[1]);if(vu[k])return false;vu[k]=1;return true})}
+function possible(n,ex){var no={};ex.forEach(function(p){no[p[0]+"-"+p[1]]=1;no[p[1]+"-"+p[0]]=1});var pris=[];function f(i){if(i===n)return true;for(var j=0;j<n;j++){if(j!==i&&!pris[j]&&!no[i+"-"+j]){pris[j]=1;if(f(i+1))return true;pris[j]=0}}return false}return n<=12?f(0):true}
+
+function decode(t){var s=atob(t),r="";for(var i=0;i<s.length;i++)r+=String.fromCharCode(s.charCodeAt(i)^23);return JSON.parse(decodeURIComponent(escape(r)))}
+var EMAIL=/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,24}$/i;
+var courant=null;
+function post(o){return fetch(API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(o)}).then(function(r){return r.json().then(function(j){j._s=r.status;return j})})}
+function ics(T){
+  var y=new Date().getFullYear()+1,u="https://qui-offre-a-qui.fr/#refaire="+T.id+"."+T.g;
+  var c=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Qui offre a qui//FR","BEGIN:VEVENT","UID:qoaq-"+T.id+"-"+y+"@qui-offre-a-qui.fr","DTSTAMP:"+new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z","DTSTART;VALUE=DATE:"+y+"1115","DTEND;VALUE=DATE:"+y+"1116","SUMMARY:Refaire le tirage"+(T.ev?" "+T.ev.replace(/[,;\\]/g," "):"")+" (Qui offre à qui)","DESCRIPTION:Refaire le tirage en 1 clic avec les mêmes personnes, sans retomber sur les mêmes paires : "+u,"URL:"+u,"BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Refaire le tirage","TRIGGER:PT9H","END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+  return URL.createObjectURL(new Blob([c],{type:"text/calendar"}));
+}
+function anProchain(T){
+  var z=$("an-prochain");if(!z){z=document.createElement("div");z.id="an-prochain";z.style.cssText="margin:18px 0 0;padding:16px 18px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";$("suivi").parentNode.insertBefore(z,$("suivi").nextSibling)}
+  if(!T.g){z.classList.add("cache");return}z.classList.remove("cache");
+  var u="https://qui-offre-a-qui.fr/#refaire="+T.id+"."+T.g;
+  z.innerHTML='<b>L\'an prochain, refaites ce tirage en 1 clic</b><p style="margin:6px 0 12px">Mêmes personnes, et personne ne retombe sur la même personne que cette année. Gardez le lien ou ajoutez un rappel à votre agenda pour mi-novembre.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn p petit" style="width:auto" id="ap-ics" download="rappel-tirage.ics" href="#">Rappel dans mon agenda</a><button class="btn s petit" id="ap-copie" type="button">Copier le lien</button></div>';
+  $("ap-ics").onclick=function(){this.href=ics(T);try{window.qoaqHit&&window.qoaqHit("partage","rappel-ics")}catch(e){}};
+  $("ap-copie").onclick=function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){b.textContent="Lien copié ✓"});else prompt("Copiez le lien :",u)};
+}
+function afficherSuivi(T,parts,neuf){
+  courant=T;$("res").classList.remove("cache");anProchain(T);
+  var ok=parts.filter(function(p){return p.statut==="envoye"}).length,nl=parts.filter(function(p){return p.statut==="lien"}).length,nm=parts.length-nl;
+  $("res-titre").textContent=neuf?(nl?"C'est tiré !":"C'est tiré et envoyé !"):"Suivi de votre tirage";
+  $("res-info").textContent=(T.ev?"« "+T.ev+" » : ":"")+(nm?(ok>1?ok+" participants ont reçu leur résultat":ok+" participant a reçu son résultat")+" par e-mail. ":"")+(nl?"Envoyez à "+(nl>1?"chacun des "+nl+" autres":"la dernière personne")+" son lien privé ci-dessous, par WhatsApp ou SMS, sans l'ouvrir vous-même : il dévoile son résultat. ":"Personne ne connaît le tirage, pas même vous.")+(ok<nm?" Certains envois ont échoué : vérifiez l'adresse et renvoyez.":"");
+  var rr=$("res-repas");if(T.liste){rr.innerHTML='Liste commune du repas : <a href="/qui-apporte-quoi/#l='+escH(T.liste)+'">voir qui apporte quoi</a>. Les participants la retrouvent sous leur résultat.';rr.classList.remove("cache")}else rr.classList.add("cache");
+  var ul=$("suivi");ul.innerHTML="";
+  parts.forEach(function(p){
+    var li=document.createElement("li");
+    if(p.statut==="lien"){
+      var txt=p.nom+", voici ton lien pour le tirage"+(T.ev?" « "+T.ev+" »":"")+" : tu es le seul à voir à qui tu offres un cadeau. "+p.url;
+      li.innerHTML='<div class="l1"><b>'+escH(p.nom)+'</b><span class="ok">Lien privé</span></div><div class="l2"><span class="em">Ne l\'ouvrez pas : envoyez-le à '+escH(p.nom)+'</span><span class="act"><a class="btn s petit" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt)+'">WhatsApp</a><a class="btn s petit" href="sms:?&body='+encodeURIComponent(txt)+'">SMS</a><button class="btn s petit cp">Copier</button></span></div><p class="msg" role="status"></p>';
+      li.querySelector(".cp").onclick=function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){b.textContent="Copié"});};
+      li.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("partage","lien-"+(a.href.indexOf("wa.me")>0?"wa":"sms"))}catch(e){}})});
+      ul.appendChild(li);return;
+    }
+    var st=p.statut==="envoye"?'<span class="ok">Envoyé</span>':'<span class="ko">Échec de l\'envoi</span>';
+    li.innerHTML='<div class="l1"><b>'+escH(p.nom)+'</b>'+st+'</div><div class="l2"><span class="em">'+escH(p.email)+'</span><span class="act"><button class="btn s petit r1">Renvoyer</button><button class="btn s petit r2">Corriger l\'e-mail</button></span></div><div class="l3 cache"><input type="email" inputmode="email" aria-label="Nouvelle adresse de '+escH(p.nom)+'" value="'+escH(p.email)+'"><button class="btn s petit r3">Envoyer</button></div><p class="msg" role="status"></p>';
+    var msg=li.querySelector(".msg");
+    function renvoyer(email,bt){
+      bt.disabled=true;var avant=bt.textContent;bt.textContent="Envoi...";msg.textContent="";
+      post({action:"renvoyer",id:T.id,g:T.g,i:p.i,email:email||""}).then(function(j){
+        if(j.ok){afficherSuivi(T,j.participants,false);}
+        else{bt.disabled=false;bt.textContent=avant;msg.textContent=j._s===429?"Trop de renvois pour ce tirage.":j.raison==="email"?"Cette adresse n'est pas valide.":"L'envoi n'a pas marché, réessayez."}
+      }).catch(function(){bt.disabled=false;bt.textContent=avant;msg.textContent="Pas de connexion, réessayez."});
+    }
+    li.querySelector(".r1").onclick=function(){renvoyer("",this)};
+    li.querySelector(".r2").onclick=function(){li.querySelector(".l3").classList.toggle("cache");li.querySelector(".l3 input").focus()};
+    li.querySelector(".r3").onclick=function(){var v=li.querySelector(".l3 input").value.trim();if(!EMAIL.test(v)){msg.textContent="Cette adresse n'est pas valide.";return}renvoyer(v,this)};
+    ul.appendChild(li);
+  });
+}
+function memoriser(T){
+  try{var L=JSON.parse(localStorage.getItem("qoaq_suivis")||"[]");L.unshift(T);localStorage.setItem("qoaq_suivis",JSON.stringify(L.slice(0,8)))}catch(e){}
+  rendreMes();
+}
+function suivre(T){
+  $("res").classList.remove("cache");$("suivi").innerHTML="";$("res-titre").textContent="Suivi de votre tirage";$("res-info").textContent="Chargement...";
+  post({action:"etat",id:T.id,g:T.g}).then(function(j){
+    if(j.ok){T.ev=j.ev;T.liste=j.liste||T.liste;afficherSuivi(T,j.participants,false)}
+    else $("res-info").textContent="Ce tirage n'est plus disponible : les adresses sont effacées 30 jours après l'échange.";
+  }).catch(function(){$("res-info").textContent="Pas de connexion, réessayez."});
+  $("res").scrollIntoView({behavior:"smooth"});
+}
+function rendreMes(){
+  var L=[],R=[];try{L=JSON.parse(localStorage.getItem("qoaq_suivis")||"[]");R=JSON.parse(localStorage.getItem("qoaq_resultats")||"[]")}catch(e){}
+  var c=$("mes");if(!c)return;
+  if(!L.length&&!R.length){c.classList.add("cache");return}
+  c.classList.remove("cache");var ul=$("mes-l");ul.innerHTML="";
+  R.forEach(function(x){var li=document.createElement("li");li.innerHTML='<span><b>'+escH(x.ev)+'</b><small>Votre résultat ('+escH(x.de)+')</small></span><span class="act"><a class="btn s petit" href="'+escH(x.u)+'">Revoir</a></span>';ul.appendChild(li)});
+  L.forEach(function(T,k){
+    var li=document.createElement("li");
+    var dt=new Date(T.ts).toLocaleDateString("fr-FR",{day:"numeric",month:"long"});
+    li.innerHTML='<span><b>'+escH(T.ev)+'</b><small>'+T.n+' participants, tiré le '+dt+'</small></span><span class="act"><button class="btn s petit">Suivre</button><button class="x" aria-label="Oublier ce tirage">×</button></span>';
+    var b=li.querySelectorAll("button");
+    b[0].onclick=function(){suivre(T)};
+    b[1].onclick=function(){L.splice(k,1);try{localStorage.setItem("qoaq_suivis",JSON.stringify(L))}catch(e){}rendreMes()};
+    ul.appendChild(li);
+  });
+}
+
+$("tirer").onclick=function(){
+  var bt=this,err=$("err");err.textContent="";
+  var liste=noms.map(function(n){return n.trim()});
+  if(liste.length<3||liste.some(function(n){return !n})){err.textContent="Il faut au moins 3 prénoms, sans ligne vide.";return}
+  if(liste.length>40){err.textContent="40 personnes maximum par tirage. Pour un groupe plus grand, faites 2 tirages séparés.";return}
+  for(var q=0;q<liste.length;q++){if(mails[q]&&!EMAIL.test(mails[q])){err.textContent="L'e-mail de "+liste[q]+" n'est pas valide (ou laissez la case vide pour recevoir un lien à partager).";var m=document.querySelectorAll("#liste input.mail")[q];m&&m.focus();return}}
+  var exv=excValides();
+  if(exv.length&&!possible(liste.length,exv)){err.textContent=liste.length===3?"À 3 personnes, une exclusion rend le tirage impossible (les 2 personnes exclues devraient offrir à la même). Retirez l'exclusion ou ajoutez une 4e personne.":"Ces exclusions rendent le tirage impossible : retirez-en une ou ajoutez une personne.";return}
+  var o=$("m-orga").value.trim();
+  if(o&&!EMAIL.test(o)){err.textContent="Votre e-mail n'est pas valide (ou laissez la case vide).";return}
+  var ty=$("type").value,ev=$("ev").value.trim()||NOMS[ty],b=$("budget").value,d=$("date").value;
+  bt.disabled=true;var avant=bt.textContent;bt.textContent="Tirage et envoi en cours...";
+  post({t:ty,ev:ev,b:b,d:d,orga:o,rappel:$("m-rappel").checked,excl:exv,prev:PREV||undefined,parts:liste.map(function(n,i){return {nom:n,email:mails[i]}})}).then(function(j){
+    bt.disabled=false;bt.textContent=avant;
+    if(j.id){
+      try{window.qoaqConv&&window.qoaqConv(liste.length)}catch(e){}
+      var T={id:j.id,g:j.g,ev:ev,ts:Date.now(),n:liste.length,liste:j.liste||null};
+      memoriser(T);afficherSuivi(T,j.participants,true);if(PREV&&j.evite){$("res-info").textContent+=" Personne n'est retombé sur la même personne que la dernière fois.";}PREV="";
+      try{var src="";try{src=localStorage.getItem("qoaq_src")||""}catch(e){}if(window.qoaqHit){window.qoaqHit("tirage",ty+"|"+liste.length+"|"+b+"|"+src);window.qoaqHit("mail",String(j.envoyes))}}catch(e){}
+      $("res").scrollIntoView({behavior:"smooth"});
+    } else err.textContent=j.raison==="exclusions"?"Ces exclusions rendent le tirage impossible : retirez-en une ou ajoutez une personne.":j.raison==="email"?"Une adresse e-mail n'est pas valide : vérifiez la liste.":j.raison==="participants"?"Il faut entre 3 et 40 personnes.":j.raison==="orga"?"Votre e-mail n'est pas valide (ou laissez la case vide).":j._s===429?"Trop de tirages depuis votre connexion. Réessayez dans une heure.":"Le tirage n'a pas marché. Réessayez dans un instant.";
+  }).catch(function(){bt.disabled=false;bt.textContent=avant;err.textContent="Pas de connexion. Vérifiez votre réseau et réessayez."});
+};
+
+var NOMS={noel:"Père Noël secret",nouvelan:"Échange de cadeaux du Nouvel An",stnicolas:"Saint-Nicolas",anniv:"Échange de cadeaux d'anniversaire",collegues:"Échange de cadeaux entre collègues",amis:"Échange de cadeaux entre amis",classe:"Échange de cadeaux de fin d'année",ange:"Jeu de l'ange gardien",autre:"Échange de cadeaux"};
+var DEF={noel:["Noël en famille 2026","2026-12-24"],nouvelan:["Nouvel An entre amis","2026-12-31"],stnicolas:["Saint-Nicolas en famille","2026-12-06"],anniv:["Anniversaire de Léa",""],collegues:["Cadeaux de l'équipe",""],amis:["Soirée cadeaux entre amis",""],classe:["Fin d'année du club",""],ange:["EVJF de Léa",""],autre:["Échange de cadeaux",""]};
+function ajuste(x){if(!x[1])return x;var now=new Date(),y=now.getFullYear(),md=x[1].slice(5);if(new Date(y+"-"+md+"T23:59:59")<now)y++;return [x[0].replace(/20\d\d/,String(y)),y+"-"+md]}
+$("type").onchange=function(){var x=ajuste(DEF[this.value]);$("ev").value=x[0];$("date").value=x[1]};
+try{var tq=(location.search.match(/[?&]t=([a-z]{3,12})/)||[])[1];if(tq&&DEF[tq]){$("type").value=tq;$("type").onchange()}}catch(e){}
+var IDEES={
+ "5":[["Bonbons originaux","Toujours un succès","bonbons originaux"],["Chaussettes fantaisie","Drôles et utiles","chaussettes fantaisie"],["Baume à lèvres","Indispensable en hiver","baume levres"],["Mini plante grasse","Un peu de vert","mini plante grasse"]],
+ "10":[["Mug original","Un classique qui fait toujours plaisir","mug cadeau original"],["Chaussettes de Noël","Drôles et douillettes","chaussettes noel fantaisie"],["Jeu de cartes d'apéro","Pour rire entre amis","jeu de cartes apero"],["Bougie parfumée","Une ambiance cocooning","bougie parfumee"]],
+ "20":[["Plaid tout doux","Pour les soirées d'hiver","plaid polaire doux"],["Jeu de société rapide","Une partie en 15 minutes","jeu de societe ambiance"],["Coffret thé ou café","Pour les gourmands","coffret the cadeau"],["Lampe veilleuse","Jolie sur une table de nuit","lampe veilleuse deco"]],
+ "30":[["Enceinte Bluetooth","Petite mais puissante","enceinte bluetooth portable"],["Coffret cocktail","Pour jouer au barman","coffret cocktail"],["Livre de recettes","Du nouveau en cuisine","livre de recettes"],["Gourde isotherme","Utile tous les jours","gourde isotherme inox"]],
+ "15":[["Coffret de thés","Pour les pauses gourmandes","coffret the"],["Jeu de cartes rapide","Parfait pour les soirées","jeu de cartes ambiance"],["Bougie parfumée","Une ambiance cocooning","bougie parfumee"],["Chaussettes de Noël","Drôles et douillettes","chaussettes noel fantaisie"]],
+ "100":[["Casque à réduction de bruit","Pour les trajets et le télétravail","casque reduction de bruit"],["Friteuse sans huile","Servira tous les jours","friteuse sans huile"],["Liseuse","Des milliers de livres dans la poche","liseuse"],["Appareil photo instantané","Des souvenirs tout de suite","appareil photo instantane"]],
+ "50":[["Écouteurs sans fil","Un vrai cadeau plaisir","ecouteurs sans fil"],["Appareil à fondue ou raclette","Pour les repas à plusieurs","appareil raclette"],["Lampe de lecture","Pour les lecteurs du soir","lampe de lecture led"],["Coffret jeu de société expert","Des heures de jeu","jeu de societe strategie"]]
+};
+function afficherRes(o){
+  try{localStorage.setItem("qoaq_src","participant")}catch(e){}
+  try{var R=JSON.parse(localStorage.getItem("qoaq_resultats")||"[]").filter(function(x){return x.u!==location.href});R.unshift({u:location.href,ev:o.e,de:o.de,ts:Date.now()});localStorage.setItem("qoaq_resultats",JSON.stringify(R.slice(0,8)))}catch(e){}
+  $("vue-orga").classList.add("cache");$("vue-res").classList.remove("cache");
+  $("r-titre").textContent="Bonjour "+o.de;
+  var dt=o.d?new Date(o.d+"T12:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long"}):"";
+  $("r-ev").textContent=o.e+(dt?", échange le "+dt:"");
+  if(o.t&&o.t!=="noel"){document.getElementById("r-titre").style.maxWidth="none"}
+  $("r-pour").textContent=o.a;$("r-budget").textContent="Budget : "+o.b+" € environ";if(o.t==="ange"){$("r-intro").textContent="Votre tirage est prêt. Appuyez sur le paquet pour découvrir de qui vous êtes l'ange gardien.";$("r-qui").textContent="Vous êtes l'ange gardien de";$("r-budget").textContent="Faites-lui de petites attentions en secret, sans vous faire démasquer 😇"+(o.b?" (budget : "+o.b+"\u00a0€ environ)":"")}$("r-b").textContent=o.b;var nb=parseInt(o.b,10);$("r-guide").href=$("r-guide2").href=(nb>=5&&nb<=100&&nb%5===0)?"/idee-cadeau-"+nb+"-euros/":"/idee-cadeau-20-euros/";$("r-b2").textContent=o.b;
+  var g=$("grille");g.innerHTML="";
+  (IDEES[o.b]||IDEES["20"]).forEach(function(x){
+    var a=document.createElement("div");a.className="idee";
+    a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les idées</a>';
+    g.appendChild(a);
+  });
+  if(o.t!=="ange"){var ia=document.getElementById("r-ia");if(!ia){ia=document.createElement("div");ia.id="r-ia";g.parentNode.insertBefore(ia,g.nextSibling)}
+    ia.style.cssText="margin:14px 0 0;padding:14px 16px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";
+    ia.innerHTML='<b>✨ Pas d\'idée pour '+escH(o.a)+' ?</b><p style="margin:4px 0 10px">L\'assistant cadeaux vous propose 6 idées sur mesure en 30 secondes, dans votre budget.</p><a class="btn p petit" style="width:auto" href="/trouver-un-cadeau/?pour='+encodeURIComponent(o.a)+'&b='+encodeURIComponent(o.b||"20")+'">Trouver une idée avec l\'IA</a>';}
+  var lienPerso=location.href;
+  $("r-copie").onclick=function(){var bt=this;navigator.clipboard&&navigator.clipboard.writeText(lienPerso).then(function(){bt.textContent="Lien copié"})};
+  var pm=location.hash.match(/[&#]p=(\d+\.\d+\.[a-f0-9]{16})/);
+  if(pm){var dejaNl=false;try{dejaNl=localStorage.getItem("qoaq_nl")==="1"}catch(e){}
+    if(!dejaNl){$("nl-ok").onclick=function(){var bt=this;bt.disabled=true;bt.textContent="Inscription...";
+      post({action:"abo",p:pm[1]}).then(function(x){if(x.ok){bt.textContent="C'est noté, merci !";$("nl-msg").textContent="Vous recevrez nos idées cadeaux et le rappel de l'an prochain.";setTimeout(function(){$("nl").classList.add("cache")},4000);try{localStorage.setItem("qoaq_nl","1");window.qoaqHit&&window.qoaqHit("lead","newsletter")}catch(e){}}else{bt.disabled=false;bt.textContent="Réessayer"}}).catch(function(){bt.disabled=false;bt.textContent="Réessayer"})};}
+  }
+  if(o.l&&/^[a-z0-9]{10}$/.test(o.l)){
+    var lien="/qui-apporte-quoi/#l="+o.l+"&n="+encodeURIComponent(o.de);$("r-repas-lien").href=lien;
+    var monterRepas=function(){
+      if($("r-repas-l").firstChild)return;
+      var f=document.createElement("iframe");f.className="rr-frame";f.title="Tableau du repas : qui apporte quoi";f.loading="lazy";
+      f.src="/qui-apporte-quoi/?e=1#l="+o.l+"&n="+encodeURIComponent(o.de);$("r-repas-l").appendChild(f);
+      window.addEventListener("message",function(ev){if(ev.origin===location.origin&&ev.data&&ev.data.qoaqH&&ev.source===f.contentWindow)f.style.height=Math.min(Math.max(ev.data.qoaqH,420),4000)+"px"});
+    };
+    post({action:"liste_lire",id:o.l}).then(function(x){if(x.ok){monterRepas();$("r-repas").dataset.ok="1";if($("paquet").classList.contains("ouvert"))$("r-repas").classList.remove("cache")}}).catch(function(){});
+    try{var M=JSON.parse(localStorage.getItem("qoaq_listes")||"[]").filter(function(x){return x.id!==o.l});M.unshift({id:o.l,t:o.e,ts:Date.now()});localStorage.setItem("qoaq_listes",JSON.stringify(M.slice(0,12)));localStorage.setItem("qoaq_prenom",o.de)}catch(e){}
+  }
+  function ouvrir(){if(!$("paquet").classList.contains("ouvert")){if(pm){var d0=false;try{d0=localStorage.getItem("qoaq_nl")==="1"}catch(e){}if(!d0)$("nl").classList.remove("cache")}try{window.qoaqHit&&window.qoaqHit("reveal",o.b)}catch(e){}}$("paquet").classList.add("ouvert");$("nom").classList.remove("cache");$("r-idees").classList.remove("cache");$("r-autre").classList.remove("cache");if($("r-repas").dataset.ok)$("r-repas").classList.remove("cache");envies()}
+  function envies(){if(!pm||o.t==="ange"||$("r-envies").dataset.ok)return;$("r-envies").dataset.ok="1";$("r-envies").classList.remove("cache");
+    function aff(l){var d=$("r-siennes");if(!l||!l.length)return;d.innerHTML='<p class="sous">'+escH(o.a)+' aimerait :</p><ul class="envies">'+l.map(function(x){return'<li><b>'+escH(x)+'</b> <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x)+'&tag=quioffreaqui-21">Chercher sur Amazon</a></li>'}).join("")+"</ul>"}
+    post({action:"envies_lire",p:pm[1]}).then(function(j){if(!j.ok)return;aff(j.siennes);if(j.mes&&j.mes.length)$("r-mes").value=j.mes.join("\n")}).catch(function(){});
+    $("r-mes-ok").onclick=function(){var b=this,it=$("r-mes").value.split("\n").map(function(x){return x.trim()}).filter(Boolean).slice(0,12);b.disabled=true;$("r-mes-msg").textContent="";
+      post({action:"envies_maj",p:pm[1],items:it}).then(function(j){b.disabled=false;$("r-mes-msg").textContent=j.ok?(it.length?"C'est enregistré. La personne qui vous offre un cadeau est prévenue.":"Liste vidée."):"Oups, réessayez dans un instant.";if(j.ok)try{window.qoaqHit&&window.qoaqHit("liste","envies:"+it.length)}catch(e){}}).catch(function(){b.disabled=false;$("r-mes-msg").textContent="Oups, réessayez dans un instant."})}}
+  $("paquet").onclick=ouvrir;$("paquet").onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();ouvrir()}};
+}
+window.addEventListener("hashchange",function(){if(/r=/.test(location.hash))location.reload()});
+var PREV="";
+var rf=location.hash.match(/refaire=(\d+)\.([a-f0-9]{24})/);
+if(rf){post({action:"refaire",id:+rf[1],g:rf[2]}).then(function(j){
+  if(!j.ok||!j.noms||j.noms.length<3)return;
+  try{if(j.t&&DEF[j.t]){$("type").value=j.t;$("type").onchange()}}catch(e){}
+  var an=new Date().getFullYear();$("ev").value=(j.ev||"").replace(/20\d\d/g,String(an))||$("ev").value;var dv=$("date").value;if(dv)$("date").value=dv.replace(/^20\d\d/,String(an));
+  if(j.b)$("budget").value=j.b;if(j.orga)$("m-orga").value=j.orga;
+  noms=j.noms.slice(0,40);mails=noms.map(function(_,i){return (j.emails&&j.emails[i])||""});
+  PREV=rf[1]+"."+rf[2];rendreListe();rendreExc();
+  var n=document.createElement("p");n.style.cssText="margin:0 0 14px;padding:12px 16px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";
+  n.innerHTML="🔁 <b>On reprend votre tirage de l'an dernier.</b> "+(j.paires?"Personne ne retombera sur la même personne. ":"")+"Vérifiez les prénoms et les e-mails, ajoutez ou retirez des personnes, puis lancez le tirage.";
+  $("tirer").parentNode.insertBefore(n,$("tirer"));
+  try{history.replaceState(null,"",location.pathname+location.search+"#outil")}catch(e){}
+  var o=$("outil")||$("liste");o&&o.scrollIntoView({behavior:"smooth"});
+  try{window.qoaqHit&&window.qoaqHit("partage","refaire")}catch(e){}
+})}
+var gm=location.hash.match(/g=(\d+)\.([a-f0-9]{24})/);
+var m=location.hash.match(/r=([^&]+)/);
+if(m){try{afficherRes(decode(m[1]))}catch(e){rendreListe();rendreExc();rendreMes()}}else{rendreListe();rendreExc();rendreMes();if(gm){var GT={id:+gm[1],g:gm[2],ev:"",ts:Date.now(),n:0};suivre(GT)}}
+brancherPartage();
+})();
+/* 7 déc 2026 (Jeremy) : mesurer chaque étape du tirage (début de saisie, 3 prénoms, clic sur Lancer, erreur affichée). */
+(function(){
+  var vu={};function et(k){if(vu[k])return;vu[k]=1;try{window.qoaqHit&&window.qoaqHit("etape",k)}catch(e){}}
+  document.addEventListener("input",function(e){var t=e.target;if(!t||!t.closest)return;if(t.closest("#liste")){et("saisie");var n=[].slice.call(document.querySelectorAll("#liste input.nom")).filter(function(x){return x.value.trim()}).length;if(n>=3)et("3-prenoms")}else if(t.closest("#vue-orga main"))et("saisie")},true);
+  var bt=document.getElementById("tirer");if(bt)bt.addEventListener("click",function(){et("clic-lancer")},true);
+  var er=document.getElementById("err");if(er&&window.MutationObserver)new MutationObserver(function(){var x=er.textContent.trim();if(x){try{window.qoaqHit&&window.qoaqHit("etape","erreur:"+x.slice(0,60))}catch(e){}}}).observe(er,{childList:true,characterData:true,subtree:true});
+})();
+
+</script>
+<footer><div class="wrap">
+<div class="nlpied"><h2>Ne ratez pas le tirage de l'an prochain</h2><p>Nos meilleures idées cadeaux avant les fêtes et un rappel pour le tirage de l'an prochain. Pas plus de 2 e-mails par mois, désinscription en un clic.</p><form class="nlf" data-src="pied" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m'inscris</button></form><p class="nlm" role="status"></p></div>
+<div class="pied">
+<div><h2>Idées cadeaux par budget</h2><div class="pastilles"><a href="/idee-cadeau-5-euros/">5 €</a><a href="/idee-cadeau-10-euros/">10 €</a><a href="/idee-cadeau-15-euros/">15 €</a><a href="/idee-cadeau-20-euros/">20 €</a><a href="/idee-cadeau-25-euros/">25 €</a><a href="/idee-cadeau-30-euros/">30 €</a><a href="/idee-cadeau-35-euros/">35 €</a><a href="/idee-cadeau-40-euros/">40 €</a><a href="/idee-cadeau-45-euros/">45 €</a><a href="/idee-cadeau-50-euros/">50 €</a><a href="/idee-cadeau-55-euros/">55 €</a><a href="/idee-cadeau-60-euros/">60 €</a><a href="/idee-cadeau-65-euros/">65 €</a><a href="/idee-cadeau-70-euros/">70 €</a><a href="/idee-cadeau-75-euros/">75 €</a><a href="/idee-cadeau-80-euros/">80 €</a><a href="/idee-cadeau-85-euros/">85 €</a><a href="/idee-cadeau-90-euros/">90 €</a><a href="/idee-cadeau-95-euros/">95 €</a><a href="/idee-cadeau-100-euros/">100 €</a></div>
+<p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
+<div><h2>Guides</h2><ul><li><a href="/regles-pere-noel-secret/">Père Noël secret</a></li><li><a href="/pere-noel-secret-famille/">Père Noël secret en famille</a></li><li><a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a></li><li><a href="/tirage-au-sort-secret-santa-whatsapp/">Secret Santa sur WhatsApp</a></li><li><a href="/idee-cadeau-secret-santa-homme/">Idée cadeau Secret Santa homme</a></li><li><a href="/idee-cadeau-secret-santa-femme/">Idée cadeau Secret Santa femme</a></li><li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/recommander-qui-offre-a-qui/">Recommander le site</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/roue-aleatoire/">Roue aléatoire</a> · <a href="/nombre-aleatoire/">Nombre aléatoire</a> · <a href="/tirage-au-sort-noms/">Tirage de noms</a> · <a href="/pile-ou-face/">Pile ou face</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
+</div>
+<div class="bas">
+<p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><p>Notre autre site : <a href="https://pdfdemarches.fr/?src=qoaq">PDF Démarches</a>, pour faire vos démarches administratives plus simplement (PDF, scanner, courriers, CV).</p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
+<p class="amz">En tant que Partenaire Amazon, Qui offre à qui réalise un bénéfice sur les achats remplissant les conditions requises.</p>
+</div>
+</div></footer>
+</body>
+</html>
