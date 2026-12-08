@@ -1,5 +1,10 @@
 # Sujets à venir pour Qui offre à qui (une page par jour du lundi au vendredi jusqu'au 24 déc 2026, puis 3 par semaine : lundi, mercredi, vendredi, jusqu'à Noël 2027)
-# Format : - [ ] slug/ | requête visée | angle
+# Format : - [ ] organiser-secret-santa-au-travail/ | secret santa entre collègues | organiser au bureau ou en télétravail : budget, date, tirage en ligne, règles, inclure les absents (PRIORITAIRE avant Noël, demande de Jeremy du 8 déc)
+- [ ] secret-santa-en-ligne-gratuit/ | secret santa en ligne | comment faire un Secret Santa en ligne gratuit en 2 minutes, pas à pas, avec captures du site, sans compte, par e-mail ou WhatsApp (PRIORITAIRE avant Noël)
+- [ ] tirage-au-sort-noel-famille/ | tirage au sort noel famille | grande famille, enfants, couples exclus, plusieurs foyers, budget unique (PRIORITAIRE avant Noël)
+- [ ] secret-santa-avec-exclusions/ | secret santa en ligne avec exclusion | exclure les couples, éviter de retomber sur la même personne que l'an dernier (PRIORITAIRE avant Noël)
+- [ ] secret-santa-derniere-minute/ | secret santa dernière minute | organiser un tirage à quelques jours de Noël : délais, cadeaux livrés vite, bons et expériences (PRIORITAIRE avant Noël)
+- [ ] slug/ | requête visée | angle
 - [x] theme-secret-santa/ | idée thème secret santa | 20 thèmes (publié le 28 nov, mots-clés peu concurrentiels)
 - [x] message-secret-santa/ | message secret santa | 6 textes à copier (publié le 28 nov)
 - [x] appli-secret-santa/ | appli secret santa | comparatif honnête applis et sites, sans téléchargement (peu concurrentiel, prioritaire)
