@@ -6,7 +6,7 @@
   function ls(k, v){ try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch(e){ return null; } }
   if (/[?&]moi=1/.test(location.search)) ls('aff_moi', '1');
   if (/[?&]moi=0/.test(location.search)) ls('aff_moi', '0');
-  var bot = /bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(navigator.userAgent);
+  var bot = (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless|preview|google-|googleother|inspection|mediapartners|pagespeed|gtmetrix/i.test(navigator.userAgent));
   var vid = ls('aff_vid'); if (!vid) { vid = Math.random().toString(36).slice(2, 12); ls('aff_vid', vid); }
   var dev = /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
   var ref = document.referrer ? (document.referrer.indexOf(location.host) > -1 ? 'interne' : document.referrer.split('/')[2] || '') : '';
@@ -78,7 +78,7 @@ document.addEventListener('click', function(e){
 // Les cookies Microsoft ne sont activés que si le visiteur accepte les cookies publicitaires dans le message de consentement (TCF, finalité 1).
 (function(){
   var EMB = /[?&]e=1/.test(location.search);
-  if (EMB || /bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(navigator.userAgent)) return;
+  if (EMB || (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless|preview|google-|googleother|inspection|mediapartners|pagespeed|gtmetrix/i.test(navigator.userAgent))) return;
   window.uetq = window.uetq || [];
   window.uetq.push('consent', 'default', {'ad_storage': 'denied'});
   (function(w, d, t, u, o){w[u] = w[u] || [], o.ts = (new Date).getTime();var n = d.createElement(t);n.src = "https://bat.bing.net/bat.js?ti=" + o.ti + ("uetq" != u ? "&q=" + u : ""),n.async = 1, n.onload = n.onreadystatechange = function(){var s = this.readyState;s && "loaded" !== s && "complete" !== s || (o.q = w[u], w[u] = new UET(o), w[u].push("pageLoad"), n.onload = n.onreadystatechange = null)};var i = d.getElementsByTagName(t)[0];i.parentNode.insertBefore(n, i);})(window, document, "script", "uetq", {ti: "187301481", enableAutoSpaTracking: true});
