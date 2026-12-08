@@ -304,9 +304,11 @@ Deno.serve(async (req) => {
         }
       }
     }
-    const { data: ev } = await sb.from("qoaq_envies").select("idx,items").eq("tirage_id", tid).in("idx", [idx, jLui]);
+    const { data: ev } = await sb.from("qoaq_envies").select("idx,items").eq("tirage_id", tid);
     const de = (i: number) => (ev || []).find((x: any) => x.idx === i)?.items || [];
-    return J({ ok: true, mes: de(idx), siennes: jLui > -1 ? de(jLui) : [], pour: lui });
+    // Tableau de tout le groupe : chacun voit les envies de tous (ça ne révèle pas qui offre à qui)
+    const tous = paires.map((x, i) => ({ nom: String(x?.[0] || ""), items: de(i) }));
+    return J({ ok: true, mes: de(idx), siennes: jLui > -1 ? de(jLui) : [], pour: lui, tous });
   }
 
   // Liste de Noël en ligne seule (sans tirage) : un lien à partager, un lien privé pour la modifier
