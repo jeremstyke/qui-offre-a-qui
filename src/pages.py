@@ -696,4 +696,74 @@ PAGES = [
 <h3>Faut-il un thème ?</h3>
 <p>Ce n'est pas obligatoire, mais « les fêtes », « une bonne résolution » ou « une couleur, l'or ou l'argent » donnent une direction à chacun. D'autres idées dans nos <a href="/theme-secret-santa/">thèmes de Secret Santa</a>.</p>
 """},
+{
+"slug": "idee-cadeau-femme-30-ans",
+"title": "Idée cadeau femme 30 ans : 30 idées par budget et par profil",
+"desc": "Idées de cadeaux pour une femme de 30 à 39 ans : par budget (moins de 20 €, 50 €, 100 € et plus) et par profil, sportive, cocooning, curieuse ou gourmande. Pour un anniversaire ou Noël.",
+"date": "2026-12-08",
+"body": """
+<p>Pour une femme de 30 ans, le bon cadeau est celui qui colle à sa vie du moment : un premier appartement à décorer, un métier prenant, des week-ends trop courts, parfois de jeunes enfants. Le plus sûr est de partir de ce qu'elle aime vraiment faire, puis de choisir le budget. Voici nos idées classées par profil et par prix, pour un anniversaire comme pour Noël.</p>
+<p>Vous voulez une réponse en 30 secondes ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose 6 idées sur mesure : décrivez la personne, indiquez le budget, c'est gratuit et sans compte.</p>
+<h2>Avant de choisir : trois questions à vous poser</h2>
+<ul>
+<li><strong>Qu'est-ce qu'elle fait de son temps libre ?</strong> Sport, sorties, lecture, cuisine, jardinage : un cadeau qui sert à une passion est rarement rangé au fond d'un placard.</li>
+<li><strong>Qu'est-ce qui lui manque en ce moment ?</strong> Du temps, du calme, un objet qu'elle repousse d'acheter pour elle-même. Les trentenaires s'offrent rarement le « petit plus » : c'est souvent là que le cadeau tombe juste.</li>
+<li><strong>Objet ou moment ?</strong> Beaucoup de femmes de cet âge ont déjà tout ce qu'il faut à la maison. Une expérience (atelier, massage, sortie) laisse un souvenir sans encombrer.</li>
+</ul>
+<h2>Cadeaux à moins de 20 €</h2>
+<p>Pour une collègue, une amie dans un échange de cadeaux ou un petit plus à côté d'un cadeau commun.</p>
+<div class="idees">
+""" + idee("Bougie parfumée de qualité", "Le cocooning en version simple et élégante", "bougie parfumee cire vegetale") + idee("Carnet ou agenda joli", "Pour celle qui note tout, au travail comme à la maison", "carnet notes couverture rigide") + idee("Coffret de thés", "Une pause à elle, tous les jours", "coffret the cadeau femme") + idee("Masque de sommeil en soie", "Pour des nuits plus douces", "masque sommeil soie") + """
+</div>
+<h2>Cadeaux entre 20 et 50 €</h2>
+<div class="idees">
+""" + idee("Livre de cuisine d'un chef ou d'une cheffe", "Pour celle qui aime recevoir", "livre de cuisine") + idee("Plaid épais", "Le cadeau des soirées canapé", "plaid doux epais") + idee("Gourde isotherme design", "Au bureau, à la salle de sport, en balade", "gourde isotherme inox") + idee("Coffret de soins pour le visage", "Un moment de bien-être à la maison", "coffret soin visage femme") + idee("Jeu de société pour adultes", "Pour les soirées entre amis", "jeu de societe adulte ambiance") + """
+</div>
+<h2>Cadeaux entre 50 et 100 €</h2>
+<div class="idees">
+""" + idee("Écouteurs sans fil", "Pour le sport, les transports et les appels", "ecouteurs sans fil") + idee("Liseuse ou abonnement à des livres audio", "Pour celle qui n'a plus le temps de lire au lit", "liseuse") + idee("Petite enceinte Bluetooth", "La musique partout, de la cuisine au jardin", "enceinte bluetooth portable") + idee("Plantes et kit de jardin d'intérieur", "Pour verdir un appartement", "kit jardin interieur") + """
+</div>
+<h2>Cadeaux à plus de 100 €</h2>
+<p>Pour un cadeau à plusieurs, pour une compagne ou pour marquer les 30 ans. À plusieurs, chacun met un peu et on vise un objet qu'elle n'aurait jamais acheté seule.</p>
+<div class="idees">
+""" + idee("Montre connectée", "Sport, sommeil, notifications : un objet utilisé tous les jours", "montre connectee femme") + idee("Machine à café à grain ou à capsules haut de gamme", "Pour les amatrices de bon café", "machine a cafe broyeur") + idee("Appareil photo instantané", "Pour garder une trace des moments entre amis", "appareil photo instantane") + idee("Sac de voyage en cuir", "Pour les week-ends improvisés", "sac de voyage cuir femme") + """
+</div>
+<h2>Par profil</h2>
+<h3>La sportive</h3>
+<p>Elle court, nage, grimpe ou fait du yoga. Choisissez du matériel qui améliore sa pratique plutôt qu'un gadget : une ceinture de course pour le téléphone, un tapis de yoga épais, une serviette microfibre, un pistolet de massage pour la récupération. Évitez les vêtements si vous ne connaissez pas sa taille.</p>
+<div class="idees">
+""" + idee("Tapis de yoga épais", "Confortable pour le dos et les genoux", "tapis de yoga epais") + idee("Pistolet de massage", "Pour la récupération après l'effort", "pistolet de massage") + """
+</div>
+<h3>La cocooning</h3>
+<p>Ses soirées idéales : un plaid, une série, une tisane. Misez sur le confort : chaussons de qualité, peignoir doux, diffuseur d'huiles essentielles, coffret de chocolats fins.</p>
+<h3>La curieuse</h3>
+<p>Elle lit, visite des expositions, apprend une langue. Un abonnement (magazine, livres audio, cours en ligne), un beau livre sur sa passion ou une place pour un spectacle lui feront plus plaisir qu'un objet.</p>
+<h3>La gourmande</h3>
+<p>Un atelier de cuisine ou de pâtisserie, un coffret d'épices du monde, un moule à gâteaux de bonne qualité ou un livre de recettes d'un pays qu'elle aime. Le cadeau gourmand a l'avantage d'être partagé.</p>
+<h3>La jeune maman</h3>
+<p>À 30 ans, beaucoup de femmes ont de jeunes enfants. Le cadeau le plus apprécié est souvent du temps pour elle : un bon pour un massage, une soirée de garde offerte, un repas livré. Un objet très pratique pour elle seule (et pas pour le bébé) fait aussi plaisir.</p>
+<h2>Pour ses 30 ans : marquer le coup</h2>
+<p>Un anniversaire rond mérite un geste un peu plus personnel. Trois idées qui marchent :</p>
+<ul>
+<li><strong>Le cadeau à plusieurs</strong> : réunissez amis et famille autour d'un objet qu'elle convoite depuis longtemps. Organisez la cagnotte à l'avance et désignez une personne pour l'achat.</li>
+<li><strong>Le souvenir</strong> : un album de photos de ses 30 années, avec un petit mot de chaque proche.</li>
+<li><strong>L'expérience</strong> : un week-end, un baptême de montgolfière, un concert. Elle s'en souviendra plus longtemps que d'un objet.</li>
+</ul>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li>Les produits de beauté au hasard : chacune a sa peau, ses parfums et ses marques. Préférez un coffret découverte ou une carte cadeau dans sa boutique préférée.</li>
+<li>Les cadeaux qui sous-entendent un défaut : balance, crème antirides, livre de développement personnel non demandé.</li>
+<li>Les vêtements sans connaître sa taille ni son style.</li>
+</ul>
+<h2>Pour Noël en famille ou entre collègues</h2>
+<p>Si vous offrez dans le cadre d'un Secret Santa, restez dans le budget fixé par le groupe et voyez nos <a href="/idee-cadeau-secret-santa-femme/">idées de cadeaux Secret Santa pour une femme</a>. Pour organiser le tirage au sort entre vous, <a href="/">Qui offre à qui</a> envoie à chacun le nom de la personne à qui il offre, par e-mail, gratuitement.</p>
+<p>Pour un homme du même âge, voyez aussi nos idées par budget, comme les <a href="/idee-cadeau-50-euros/">cadeaux à 50 €</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel budget pour le cadeau d'une femme de 30 ans ?</h3>
+<p>Il dépend de votre lien avec elle. Entre amis, 20 à 50 € est courant ; pour une compagne, une sœur ou un anniversaire rond, on monte souvent à 100 € ou plus, parfois en se cotisant à plusieurs.</p>
+<h3>Que offrir à une femme de 30 ans qui a déjà tout ?</h3>
+<p>Une expérience plutôt qu'un objet : un atelier, un massage, une sortie, un week-end. Ou un consommable de qualité qu'elle n'achète pas pour elle-même : bon café, thé rare, chocolats fins.</p>
+<h3>Quelle idée de dernière minute pour ses 30 ans ?</h3>
+<p>Une carte cadeau dans sa boutique ou son activité préférée, accompagnée d'un mot personnel, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose aussi des idées immédiates.</p>
+"""},
 ]
