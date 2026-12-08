@@ -47,4 +47,4 @@ idee-cadeau-100-euros | luxury gift | 0
 trouver-un-cadeau | =idee-cadeau-30-euros | 0
 secret-santa-c-est-quoi | christmas presents | 0
 echange-de-cadeaux-nouvel-an | new year fireworks | 0
-idee-cadeau-femme-30-ans | birthday gift woman | 0
+idee-cadeau-femme-30-ans | gift box | 0
