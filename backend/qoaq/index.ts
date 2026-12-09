@@ -80,6 +80,26 @@ const TAG = "quioffreaqui-21";
 function cleIdees(b: string) { const n = Number(b) || 20; const ks = Object.keys(IDEES).map(Number).sort((a, c) => a - c); let k = ks[0]; for (const x of ks) if (x <= n) k = x; return String(k); }
 const amz = (q: string) => `https://www.amazon.fr/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
 function joursAvant(d: string) { const now = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Paris" })); const t0 = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()); return Math.round((Date.parse(d + "T00:00:00Z") - t0) / 864e5); }
+// 9 déc 2026 : 2 jours après le tirage, on dit à l'organisateur qui n'a pas encore ouvert son résultat (sans jamais dire qui a tiré qui)
+async function relancerOrgas() {
+  const de = new Date(Date.now() - 7 * 864e5).toISOString(), a = new Date(Date.now() - 2 * 864e5).toISOString();
+  const { data: ts } = await sb.from("qoaq_tirages").select("id,ev,budget,date_ech,gestion,orga_contact,occasion").gte("created_at", "2026-12-10T00:00:00Z").gte("created_at", de).lte("created_at", a).is("relance_orga_le", null).not("orga_contact", "is", null);
+  let n = 0;
+  for (const t of ts || []) {
+    const { data: ps } = await sb.from("qoaq_participants").select("nom,vu_le,statut").eq("tirage_id", t.id);
+    const pas = (ps || []).filter((p) => !p.vu_le).map((p) => String(p.nom));
+    await sb.from("qoaq_tirages").update({ relance_orga_le: new Date().toISOString() }).eq("id", t.id);
+    if (!pas.length || !EMAIL.test(String(t.orga_contact))) continue;
+    const lien = `${SITE}/#g=${t.id}.${t.gestion}`;
+    const r = await envoyerLot([{ from: FROM, reply_to: REPLY, to: [t.orga_contact],
+      subject: `${pas.length > 1 ? pas.length + " participants n'ont" : pas[0] + " n'a"} pas encore vu son résultat`,
+      html: cadre(`Votre tirage « ${esc(t.ev)} »`, `${infos(t as T)}<p style="margin:0 0 8px;font-size:15px;line-height:1.5">Tout le monde a reçu son résultat, mais ${pas.length > 1 ? "ces personnes ne l'ont" : "cette personne ne l'a"} pas encore ouvert :</p><ul style="padding-left:18px;margin:0 0 8px;font-size:15px;line-height:1.6">${pas.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><p style="margin:0;font-size:15px;line-height:1.5">Le message est peut-être dans les indésirables. Depuis votre page de suivi, vous pouvez renvoyer le lien en un clic ou corriger une adresse. Vous ne voyez toujours pas qui offre à qui.</p>${bouton(lien, "Suivre mon tirage")}`,
+        `Message unique envoyé à l'organisateur du tirage sur qui-offre-a-qui.fr.`),
+      text: `Votre tirage « ${t.ev} » : pas encore ouvert par ${pas.join(", ")}. Renvoyer le lien : ${lien}` }]);
+    if (r[0]) n++;
+  }
+  return n;
+}
 async function envoyerRappels() {
   const auj = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Paris" }));
   const iso = (x: Date) => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`;
@@ -192,8 +212,8 @@ function tirer(n: number, ex: Set<string>, dir?: Set<string>) {
 }
 
 async function etat(id: number) {
-  const { data } = await sb.from("qoaq_participants").select("idx,nom,email,envois,statut,last_sent,url").eq("tirage_id", id).order("idx");
-  return (data || []).map((p) => ({ i: p.idx, nom: p.nom, email: p.email, envois: p.envois, statut: p.statut, le: p.last_sent, url: p.statut === "lien" ? p.url : undefined }));
+  const { data } = await sb.from("qoaq_participants").select("idx,nom,email,envois,statut,last_sent,url,vu_le").eq("tirage_id", id).order("idx");
+  return (data || []).map((p) => ({ i: p.idx, nom: p.nom, email: p.email, envois: p.envois, statut: p.statut, le: p.last_sent, vu: !!p.vu_le, url: p.statut === "lien" ? p.url : undefined }));
 }
 
 // Listes de repas partagées « qui apporte quoi » : toute personne qui a le lien peut modifier
@@ -416,6 +436,12 @@ Deno.serve(async (req) => {
     await alerteMoi(court(b.sujet, 120) || "Alerte", (Array.isArray(b.lignes) ? b.lignes : []).slice(0, 10).map((x: unknown) => court(x, 200)));
     return J({ ok: true });
   }
+  if (b.action === "vu") {
+    const m = /^(\d+)\.(\d+)\.([a-f0-9]{16})$/.exec(String(b.p || ""));
+    if (!m || (await sig(+m[1], +m[2])) !== m[3]) return J({ ok: false }, 400);
+    await sb.from("qoaq_participants").update({ vu_le: new Date().toISOString() }).eq("tirage_id", +m[1]).eq("idx", +m[2]).is("vu_le", null);
+    return J({ ok: true });
+  }
   if (b.action === "rappel_ok") {
     const m = /^(\d+)\.(\d+)\.([a-f0-9]{16})$/.exec(String(b.p || ""));
     if (!m || (await sig(+m[1], +m[2])) !== m[3]) return J({ ok: false, raison: "lien" }, 400);
@@ -425,7 +451,7 @@ Deno.serve(async (req) => {
   if (b.action === "rappels") {
     const { data: k } = await sb.from("tm_cfg").select("v").eq("k", "qoaq_rappel_key").maybeSingle();
     if (!k?.v || String(b.k || "") !== k.v) return J({ ok: false }, 403);
-    return J({ ok: true, envoyes: await envoyerRappels() });
+    return J({ ok: true, envoyes: await envoyerRappels(), orgas: await relancerOrgas() });
   }
   if (b.action === "abo") return J({ ok: await abonner(String(b.p || ""), "resultat") });
 

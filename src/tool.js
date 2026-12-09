@@ -65,19 +65,19 @@ function afficherSuivi(T,parts,neuf){
   courant=T;$("res").classList.remove("cache");anProchain(T);
   var ok=parts.filter(function(p){return p.statut==="envoye"}).length,nl=parts.filter(function(p){return p.statut==="lien"}).length,nm=parts.length-nl;
   $("res-titre").textContent=neuf?(nl?"C'est tiré !":"C'est tiré et envoyé !"):"Suivi de votre tirage";
-  $("res-info").textContent=(T.ev?"« "+T.ev+" » : ":"")+(nm?(ok>1?ok+" participants ont reçu leur résultat":ok+" participant a reçu son résultat")+" par e-mail. ":"")+(nl?"Envoyez à "+(nl>1?"chacun des "+nl+" autres":"la dernière personne")+" son lien privé ci-dessous, par WhatsApp ou SMS, sans l'ouvrir vous-même : il dévoile son résultat. ":"Personne ne connaît le tirage, pas même vous.")+(ok<nm?" Certains envois ont échoué : vérifiez l'adresse et renvoyez.":"");
+  $("res-info").textContent=(T.ev?"« "+T.ev+" » : ":"")+(nm?(ok>1?ok+" participants ont reçu leur résultat":ok+" participant a reçu son résultat")+" par e-mail. ":"")+(nl?"Envoyez à "+(nl>1?"chacun des "+nl+" autres":"la dernière personne")+" son lien privé ci-dessous, par WhatsApp ou SMS, sans l'ouvrir vous-même : il dévoile son résultat. ":"Personne ne connaît le tirage, pas même vous.")+(ok<nm?" Certains envois ont échoué : vérifiez l'adresse et renvoyez.":"")+(function(){var v=parts.filter(function(p){return p.vu}).length;return neuf?"":" "+v+" sur "+parts.length+" "+(v>1?"ont":"a")+" déjà ouvert leur résultat."})();
   var rr=$("res-repas");if(T.liste){rr.innerHTML='Liste commune du repas : <a href="/qui-apporte-quoi/#l='+escH(T.liste)+'">voir qui apporte quoi</a>. Les participants la retrouvent sous leur résultat.';rr.classList.remove("cache")}else rr.classList.add("cache");
   var ul=$("suivi");ul.innerHTML="";
   parts.forEach(function(p){
     var li=document.createElement("li");
     if(p.statut==="lien"){
       var txt=p.nom+", voici ton lien pour le tirage"+(T.ev?" « "+T.ev+" »":"")+" : tu es le seul à voir à qui tu offres un cadeau. "+p.url;
-      li.innerHTML='<div class="l1"><b>'+escH(p.nom)+'</b><span class="ok">Lien privé</span></div><div class="l2"><span class="em">Ne l\'ouvrez pas : envoyez-le à '+escH(p.nom)+'</span><span class="act"><a class="btn s petit" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt)+'">WhatsApp</a><a class="btn s petit" href="sms:?&body='+encodeURIComponent(txt)+'">SMS</a><button class="btn s petit cp">Copier</button></span></div><p class="msg" role="status"></p>';
+      li.innerHTML='<div class="l1"><b>'+escH(p.nom)+'</b><span class="ok">'+(p.vu?'Résultat vu ✓':'Lien privé')+'</span></div><div class="l2"><span class="em">Ne l\'ouvrez pas : envoyez-le à '+escH(p.nom)+'</span><span class="act"><a class="btn s petit" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(txt)+'">WhatsApp</a><a class="btn s petit" href="sms:?&body='+encodeURIComponent(txt)+'">SMS</a><button class="btn s petit cp">Copier</button></span></div><p class="msg" role="status"></p>';
       li.querySelector(".cp").onclick=function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText(txt).then(function(){b.textContent="Copié"});};
       li.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("partage","lien-"+(a.href.indexOf("wa.me")>0?"wa":"sms"))}catch(e){}})});
       ul.appendChild(li);return;
     }
-    var st=p.statut==="envoye"?'<span class="ok">Envoyé</span>':'<span class="ko">Échec de l\'envoi</span>';
+    var st=p.statut==="envoye"?(p.vu?'<span class="ok">Résultat vu ✓</span>':'<span class="ok">Envoyé, pas encore ouvert</span>'):'<span class="ko">Échec de l\'envoi</span>';
     li.innerHTML='<div class="l1"><b>'+escH(p.nom)+'</b>'+st+'</div><div class="l2"><span class="em">'+escH(p.email)+'</span><span class="act"><button class="btn s petit r1">Renvoyer</button><button class="btn s petit r2">Corriger l\'e-mail</button></span></div><div class="l3 cache"><input type="email" inputmode="email" aria-label="Nouvelle adresse de '+escH(p.nom)+'" value="'+escH(p.email)+'"><button class="btn s petit r3">Envoyer</button></div><p class="msg" role="status"></p>';
     var msg=li.querySelector(".msg");
     function renvoyer(email,bt){
@@ -151,6 +151,14 @@ var DEF={noel:["Noël en famille 2026","2026-12-24"],nouvelan:["Nouvel An entre 
 function ajuste(x){if(!x[1])return x;var now=new Date(),y=now.getFullYear(),md=x[1].slice(5);if(new Date(y+"-"+md+"T23:59:59")<now)y++;return [x[0].replace(/20\d\d/,String(y)),y+"-"+md]}
 $("type").onchange=function(){var x=ajuste(DEF[this.value]);$("ev").value=x[0];$("date").value=x[1]};
 try{var tq=(location.search.match(/[?&]t=([a-z]{3,12})/)||[])[1];if(tq&&DEF[tq]){$("type").value=tq;$("type").onchange()}}catch(e){}
+/* Partenaires affiliés (Awin...) : passer on:true et remplir lien quand le programme est accepté. Budget mini en euros. */
+var PARTENAIRES=[
+  {on:false,nom:"Ici Présent",txt:"Un coffret d'artisans français : la personne choisit elle-même son cadeau",lien:"",min:20},
+  {on:false,nom:"Photobox",txt:"Un cadeau photo personnalisé : mug, calendrier, cadre",lien:"",min:10},
+  {on:false,nom:"Darty",txt:"High-tech et petit électroménager, retrait en magasin",lien:"",min:20},
+  {on:false,nom:"Lidl",txt:"Petits prix maison, jeux et déco",lien:"",min:5},
+  {on:false,nom:"Ice-Watch",txt:"Une montre colorée, sans souci de taille",lien:"",min:50}
+];
 var IDEES={
  "5":[["Bonbons originaux","Toujours un succès","bonbons originaux"],["Chaussettes fantaisie","Drôles et utiles","chaussettes fantaisie"],["Baume à lèvres","Indispensable en hiver","baume levres"],["Mini plante grasse","Un peu de vert","mini plante grasse"]],
  "10":[["Mug original","Un classique qui fait toujours plaisir","mug cadeau original"],["Chaussettes de Noël","Drôles et douillettes","chaussettes noel fantaisie"],["Jeu de cartes d'apéro","Pour rire entre amis","jeu de cartes apero"],["Bougie parfumée","Une ambiance cocooning","bougie parfumee"]],
@@ -175,6 +183,9 @@ function afficherRes(o){
     a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les idées</a>';
     g.appendChild(a);
   });
+  (function(){var nb0=parseInt(o.b,10)||20,L=PARTENAIRES.filter(function(x){return x.on&&x.lien&&nb0>=x.min});var pz=$("r-parts");if(!L.length||o.t==="ange"){if(pz)pz.remove();return}if(!pz){pz=document.createElement("div");pz.id="r-parts";g.parentNode.insertBefore(pz,g.nextSibling)}
+    pz.style.cssText="margin:14px 0 0";pz.innerHTML='<p class="sous" style="margin:0 0 8px">Chez nos partenaires (liens affiliés) :</p><div class="idees">'+L.map(function(x){return '<div class="idee"><b>'+escH(x.nom)+'</b><span>'+escH(x.txt)+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" data-part="'+escH(x.nom)+'" href="'+escH(x.lien)+'">Voir</a></div>'}).join("")+'</div>';
+    pz.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("part",a.getAttribute("data-part"))}catch(e){}})});})();
   if(o.t!=="ange"){var ia=document.getElementById("r-ia");if(!ia){ia=document.createElement("div");ia.id="r-ia";g.parentNode.insertBefore(ia,g.nextSibling)}
     ia.style.cssText="margin:14px 0 0;padding:14px 16px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";
     ia.innerHTML='<b>✨ Pas d\'idée pour '+escH(o.a)+' ?</b><p style="margin:4px 0 10px">L\'assistant cadeaux vous propose 6 idées sur mesure en 30 secondes, dans votre budget.</p><a class="btn p petit" style="width:auto" href="/trouver-un-cadeau/?pour='+encodeURIComponent(o.a)+'&b='+encodeURIComponent(o.b||"20")+'">Trouver une idée avec l\'IA</a>';}
@@ -198,7 +209,7 @@ function afficherRes(o){
     post({action:"liste_lire",id:o.l}).then(function(x){if(x.ok){monterRepas();$("r-repas").dataset.ok="1";if($("paquet").classList.contains("ouvert"))$("r-repas").classList.remove("cache")}}).catch(function(){});
     try{var M=JSON.parse(localStorage.getItem("qoaq_listes")||"[]").filter(function(x){return x.id!==o.l});M.unshift({id:o.l,t:o.e,ts:Date.now()});localStorage.setItem("qoaq_listes",JSON.stringify(M.slice(0,12)));localStorage.setItem("qoaq_prenom",o.de)}catch(e){}
   }
-  function ouvrir(){if(!$("paquet").classList.contains("ouvert")){if(pm){var d0=false;try{d0=localStorage.getItem("qoaq_nl")==="1"}catch(e){}if(!d0)$("nl").classList.remove("cache")}try{window.qoaqHit&&window.qoaqHit("reveal",o.b)}catch(e){}}$("paquet").classList.add("ouvert");$("nom").classList.remove("cache");$("r-idees").classList.remove("cache");$("r-autre").classList.remove("cache");if($("r-repas").dataset.ok)$("r-repas").classList.remove("cache");envies()}
+  function ouvrir(){if(!$("paquet").classList.contains("ouvert")){if(pm){var d0=false;try{d0=localStorage.getItem("qoaq_nl")==="1"}catch(e){}if(!d0)$("nl").classList.remove("cache")}try{window.qoaqHit&&window.qoaqHit("reveal",o.b)}catch(e){}if(pm){try{post({action:"vu",p:pm[1]}).catch(function(){})}catch(e){}}}$("paquet").classList.add("ouvert");$("nom").classList.remove("cache");$("r-idees").classList.remove("cache");$("r-autre").classList.remove("cache");if($("r-repas").dataset.ok)$("r-repas").classList.remove("cache");envies()}
   function envies(){if(!pm||o.t==="ange"||$("r-envies").dataset.ok)return;$("r-envies").dataset.ok="1";$("r-envies").classList.remove("cache");
     function aff(l){var d=$("r-siennes");if(!l||!l.length)return;d.innerHTML='<p class="sous">'+escH(o.a)+' aimerait :</p><ul class="envies">'+l.map(function(x){return'<li><b>'+escH(x)+'</b> <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x)+'&tag=quioffreaqui-21">Chercher sur Amazon</a></li>'}).join("")+"</ul>"}
     function tab(l){if(!l||!l.length)return;var r=l.map(function(x){var c=(x.items&&x.items.length)?x.items.map(function(i){return escH(i)+' <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(i)+'&tag=quioffreaqui-21">Amazon</a>'}).join("<br>"):'<span class="sous">Pas encore de liste</span>';return"<tr><th>"+escH(x.nom)+"</th><td>"+c+"</td></tr>"}).join("");$("r-tous").innerHTML='<table class="tenv"><thead><tr><th>Qui</th><th>Veut quoi</th></tr></thead><tbody>'+r+"</tbody></table>"}
