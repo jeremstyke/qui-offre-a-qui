@@ -170,7 +170,7 @@ function afficherRes(o){
   if(o.t&&o.t!=="noel"){document.getElementById("r-titre").style.maxWidth="none"}
   $("r-pour").textContent=o.a;$("r-budget").textContent="Budget : "+o.b+" € environ";if(o.t==="ange"){$("r-intro").textContent="Votre tirage est prêt. Appuyez sur le paquet pour découvrir de qui vous êtes l'ange gardien.";$("r-qui").textContent="Vous êtes l'ange gardien de";$("r-budget").textContent="Faites-lui de petites attentions en secret, sans vous faire démasquer 😇"+(o.b?" (budget : "+o.b+"\u00a0€ environ)":"")}$("r-b").textContent=o.b;var nb=parseInt(o.b,10);$("r-guide").href=$("r-guide2").href=(nb>=5&&nb<=100&&nb%5===0)?"/idee-cadeau-"+nb+"-euros/":"/idee-cadeau-20-euros/";$("r-b2").textContent=o.b;
   var g=$("grille");g.innerHTML="";
-  (IDEES[o.b]||IDEES["20"]).forEach(function(x){
+  (IDEES[o.b]||IDEES[Object.keys(IDEES).map(Number).sort(function(a,c){return a-c}).reduce(function(k,x){return x<=(parseInt(o.b,10)||20)?x:k},5)]).forEach(function(x){
     var a=document.createElement("div");a.className="idee";
     a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les idées</a>';
     g.appendChild(a);
@@ -178,6 +178,8 @@ function afficherRes(o){
   if(o.t!=="ange"){var ia=document.getElementById("r-ia");if(!ia){ia=document.createElement("div");ia.id="r-ia";g.parentNode.insertBefore(ia,g.nextSibling)}
     ia.style.cssText="margin:14px 0 0;padding:14px 16px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";
     ia.innerHTML='<b>✨ Pas d\'idée pour '+escH(o.a)+' ?</b><p style="margin:4px 0 10px">L\'assistant cadeaux vous propose 6 idées sur mesure en 30 secondes, dans votre budget.</p><a class="btn p petit" style="width:auto" href="/trouver-un-cadeau/?pour='+encodeURIComponent(o.a)+'&b='+encodeURIComponent(o.b||"20")+'">Trouver une idée avec l\'IA</a>';}
+  (function(){var rp=$("r-rappel"),pr=location.hash.match(/[&#]p=(\d+\.\d+\.[a-f0-9]{16})/);if(!rp||!pr||o.t==="ange"||!o.d)return;var j=Math.round((new Date(o.d+"T12:00")-new Date())/864e5);if(j<3)return;var cle="qoaq_rappel_"+pr[1];var deja=false;try{deja=localStorage.getItem(cle)==="1"}catch(e){}rp.classList.remove("cache");var bt=$("r-rappel-ok");if(deja){bt.disabled=true;bt.textContent="Rappel prévu ✓";return}
+    bt.onclick=function(){bt.disabled=true;bt.textContent="Un instant...";post({action:"rappel_ok",p:pr[1]}).then(function(x){if(x.ok){bt.textContent="Rappel prévu ✓";try{localStorage.setItem(cle,"1");window.qoaqHit&&window.qoaqHit("etape","rappel-ok")}catch(e){}}else{bt.disabled=false;bt.textContent="Réessayer"}}).catch(function(){bt.disabled=false;bt.textContent="Réessayer"})};})();
   var lienPerso=location.href;
   $("r-copie").onclick=function(){var bt=this;navigator.clipboard&&navigator.clipboard.writeText(lienPerso).then(function(){bt.textContent="Lien copié"})};
   var pm=location.hash.match(/[&#]p=(\d+\.\d+\.[a-f0-9]{16})/);

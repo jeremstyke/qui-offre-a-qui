@@ -73,6 +73,48 @@ function cadre(titre: string, corps: string, pied: string) {
 }
 const bouton = (url: string, txt: string) => `<p style="margin:20px 0"><a href="${esc(url)}" style="display:inline-block;background:#b3263a;color:#fff;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:10px">${txt}</a></p>`;
 
+
+// 9 déc 2026 : rappel 7 jours avant l'échange, seulement pour les participants qui l'ont demandé sur leur page de résultat
+const IDEES: Record<string, string[][]> = {"5": [["Bonbons originaux", "Toujours un succès", "bonbons originaux"], ["Chaussettes fantaisie", "Drôles et utiles", "chaussettes fantaisie"], ["Baume à lèvres", "Indispensable en hiver", "baume levres"], ["Mini plante grasse", "Un peu de vert", "mini plante grasse"]], "10": [["Mug original", "Un classique qui fait toujours plaisir", "mug cadeau original"], ["Chaussettes de Noël", "Drôles et douillettes", "chaussettes noel fantaisie"], ["Jeu de cartes d'apéro", "Pour rire entre amis", "jeu de cartes apero"], ["Bougie parfumée", "Une ambiance cocooning", "bougie parfumee"]], "20": [["Plaid tout doux", "Pour les soirées d'hiver", "plaid polaire doux"], ["Jeu de société rapide", "Une partie en 15 minutes", "jeu de societe ambiance"], ["Coffret thé ou café", "Pour les gourmands", "coffret the cadeau"], ["Lampe veilleuse", "Jolie sur une table de nuit", "lampe veilleuse deco"]], "30": [["Enceinte Bluetooth", "Petite mais puissante", "enceinte bluetooth portable"], ["Coffret cocktail", "Pour jouer au barman", "coffret cocktail"], ["Livre de recettes", "Du nouveau en cuisine", "livre de recettes"], ["Gourde isotherme", "Utile tous les jours", "gourde isotherme inox"]], "15": [["Coffret de thés", "Pour les pauses gourmandes", "coffret the"], ["Jeu de cartes rapide", "Parfait pour les soirées", "jeu de cartes ambiance"], ["Bougie parfumée", "Une ambiance cocooning", "bougie parfumee"], ["Chaussettes de Noël", "Drôles et douillettes", "chaussettes noel fantaisie"]], "100": [["Casque à réduction de bruit", "Pour les trajets et le télétravail", "casque reduction de bruit"], ["Friteuse sans huile", "Servira tous les jours", "friteuse sans huile"], ["Liseuse", "Des milliers de livres dans la poche", "liseuse"], ["Appareil photo instantané", "Des souvenirs tout de suite", "appareil photo instantane"]], "50": [["Écouteurs sans fil", "Un vrai cadeau plaisir", "ecouteurs sans fil"], ["Appareil à fondue ou raclette", "Pour les repas à plusieurs", "appareil raclette"], ["Lampe de lecture", "Pour les lecteurs du soir", "lampe de lecture led"], ["Coffret jeu de société expert", "Des heures de jeu", "jeu de societe strategie"]]};
+const TAG = "quioffreaqui-21";
+function cleIdees(b: string) { const n = Number(b) || 20; const ks = Object.keys(IDEES).map(Number).sort((a, c) => a - c); let k = ks[0]; for (const x of ks) if (x <= n) k = x; return String(k); }
+const amz = (q: string) => `https://www.amazon.fr/s?k=${encodeURIComponent(q)}&tag=${TAG}`;
+function joursAvant(d: string) { const now = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Paris" })); const t0 = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()); return Math.round((Date.parse(d + "T00:00:00Z") - t0) / 864e5); }
+async function envoyerRappels() {
+  const auj = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Paris" }));
+  const iso = (x: Date) => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`;
+  const fin = new Date(auj); fin.setDate(fin.getDate() + 7);
+  const dem = new Date(auj); dem.setDate(dem.getDate() + 1);
+  const { data: ts } = await sb.from("qoaq_tirages").select("id,ev,budget,date_ech,occasion,paires").gte("date_ech", iso(dem)).lte("date_ech", iso(fin)).or("occasion.is.null,occasion.neq.ange");
+  let n = 0;
+  for (const t of ts || []) {
+    const paires: any[] = Array.isArray(t.paires) ? t.paires : [];
+    const { data: ps } = await sb.from("qoaq_participants").select("idx,nom,email,url").eq("tirage_id", t.id).eq("rappel_ok", true).is("rappel_le", null);
+    const mails: unknown[] = []; const faits: number[] = [];
+    for (const p of ps || []) {
+      if (!p.email || !p.url || !paires[p.idx]) continue;
+      const lui = String(paires[p.idx][1] || ""); const jLui = paires.findIndex((x) => String(x?.[0] || "") === lui);
+      const { data: e } = jLui > -1 ? await sb.from("qoaq_envies").select("items").eq("tirage_id", t.id).eq("idx", jLui).maybeSingle() : { data: null };
+      const envies: string[] = Array.isArray(e?.items) ? e!.items.slice(0, 8) : [];
+      const j = joursAvant(t.date_ech); const quand = dateFr(t.date_ech);
+      const ideesB = IDEES[cleIdees(t.budget)];
+      const blocEnvies = envies.length ? `<p style="margin:16px 0 6px;font-size:15px;font-weight:bold">Ce que ${esc(lui)} aimerait</p><ul style="padding-left:18px;margin:0;font-size:15px;line-height:1.6">${envies.map((x) => `<li>${esc(x)} <a href="${esc(amz(x))}" style="color:#1f6b4f">voir sur Amazon</a></li>`).join("")}</ul>` : "";
+      const blocIdees = `<p style="margin:16px 0 6px;font-size:15px;font-weight:bold">Des idées${t.budget ? ` autour de ${esc(t.budget)} €` : ""}</p><ul style="padding-left:18px;margin:0;font-size:15px;line-height:1.6">${ideesB.map((x) => `<li><a href="${esc(amz(x[2]))}" style="color:#1f6b4f">${esc(x[0])}</a> : ${esc(x[1])}</li>`).join("")}</ul><p style="margin:10px 0 0;font-size:15px"><a href="${esc(idees(t.budget))}" style="color:#1f6b4f">Plus d'idées</a> · <a href="${SITE}/trouver-un-cadeau/?pour=${encodeURIComponent(lui)}&b=${encodeURIComponent(t.budget || "20")}" style="color:#1f6b4f">Une idée sur mesure avec l'assistant</a></p>`;
+      mails.push({ from: FROM, reply_to: REPLY, to: [p.email],
+        subject: `Plus que ${j} jour${j > 1 ? "s" : ""} : votre cadeau pour ${lui}`,
+        html: cadre(`${esc(p.nom)}, l'échange approche 🎁`, `${infos(t as T)}<p style="margin:0;font-size:15px;line-height:1.5">Petit rappel comme vous l'avez demandé : vous offrez un cadeau à <b>${esc(lui)}</b>${quand ? `, échange le ${esc(quand)}` : ""}. Gardez le secret !</p>${blocEnvies}${blocIdees}${bouton(p.url, "Revoir mon tirage")}`,
+          `Vous recevez ce rappel unique parce que vous l'avez demandé sur votre page de résultat (qui-offre-a-qui.fr). Aucun autre e-mail ne suivra. Les liens Amazon sont affiliés : un achat peut nous rapporter une petite commission, sans frais pour vous.`),
+        text: `Bonjour ${p.nom},\n\nRappel : vous offrez un cadeau à ${lui}${quand ? ` (échange le ${quand})` : ""}.\n${envies.length ? `\nSes envies :\n${envies.map((x) => "- " + x).join("\n")}\n` : ""}\nDes idées : ${idees(t.budget)}\nRevoir mon tirage : ${p.url}\n\nQui offre à qui, ${SITE}/` });
+      faits.push(p.idx);
+    }
+    if (!mails.length) continue;
+    const r = await envoyerLot(mails);
+    const ok = faits.filter((_, i) => r[i]);
+    if (ok.length) { await sb.from("qoaq_participants").update({ rappel_le: new Date().toISOString() }).eq("tirage_id", t.id).in("idx", ok); n += ok.length; }
+  }
+  return n;
+}
+
 const MOI = "juryjeremy@gmail.com";
 async function alerteMoi(sujet: string, lignes: string[]) {
   try {
@@ -373,6 +415,17 @@ Deno.serve(async (req) => {
     if (!sec?.v || String(b.s || "") !== sec.v) return J({ ok: false }, 403);
     await alerteMoi(court(b.sujet, 120) || "Alerte", (Array.isArray(b.lignes) ? b.lignes : []).slice(0, 10).map((x: unknown) => court(x, 200)));
     return J({ ok: true });
+  }
+  if (b.action === "rappel_ok") {
+    const m = /^(\d+)\.(\d+)\.([a-f0-9]{16})$/.exec(String(b.p || ""));
+    if (!m || (await sig(+m[1], +m[2])) !== m[3]) return J({ ok: false, raison: "lien" }, 400);
+    const { error } = await sb.from("qoaq_participants").update({ rappel_ok: true }).eq("tirage_id", +m[1]).eq("idx", +m[2]).not("email", "is", null);
+    return J({ ok: !error });
+  }
+  if (b.action === "rappels") {
+    const { data: k } = await sb.from("tm_cfg").select("v").eq("k", "qoaq_rappel_key").maybeSingle();
+    if (!k?.v || String(b.k || "") !== k.v) return J({ ok: false }, 403);
+    return J({ ok: true, envoyes: await envoyerRappels() });
   }
   if (b.action === "abo") return J({ ok: await abonner(String(b.p || ""), "resultat") });
 
