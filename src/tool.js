@@ -140,7 +140,7 @@ $("tirer").onclick=function(){
       try{window.qoaqConv&&window.qoaqConv(liste.length)}catch(e){}
       var T={id:j.id,g:j.g,ev:ev,ts:Date.now(),n:liste.length,liste:j.liste||null};
       memoriser(T);afficherSuivi(T,j.participants,true);if(PREV&&j.evite){$("res-info").textContent+=" Personne n'est retombé sur la même personne que la dernière fois.";}PREV="";
-      try{var src="";try{src=localStorage.getItem("qoaq_src")||""}catch(e){}if(window.qoaqHit){window.qoaqHit("tirage",ty+"|"+liste.length+"|"+b+"|"+src);window.qoaqHit("mail",String(j.envoyes))}}catch(e){}
+      try{var src="";try{src=localStorage.getItem("qoaq_src")||""}catch(e){}if(window.qoaqHit){window.qoaqHit("tirage",ty+"|"+liste.length+"|"+b+"|"+src);window.qoaqHit("mail",String(j.envoyes))}}catch(e){}try{qrPromo()}catch(e){}
       $("res").scrollIntoView({behavior:"smooth"});
     } else err.textContent=j.raison==="exclusions"?"Ces exclusions rendent le tirage impossible : retirez-en une ou ajoutez une personne.":j.raison==="email"?"Une adresse e-mail n'est pas valide : vérifiez la liste.":j.raison==="participants"?"Il faut entre 3 et 40 personnes.":j.raison==="orga"?"Votre e-mail n'est pas valide (ou laissez la case vide).":j._s===429?"Trop de tirages depuis votre connexion. Réessayez dans une heure.":"Le tirage n'a pas marché. Réessayez dans un instant.";
   }).catch(function(){bt.disabled=false;bt.textContent=avant;err.textContent="Pas de connexion. Vérifiez votre réseau et réessayez."});
@@ -151,6 +151,31 @@ var DEF={noel:["Noël en famille 2026","2026-12-24"],nouvelan:["Nouvel An entre 
 function ajuste(x){if(!x[1])return x;var now=new Date(),y=now.getFullYear(),md=x[1].slice(5);if(new Date(y+"-"+md+"T23:59:59")<now)y++;return [x[0].replace(/20\d\d/,String(y)),y+"-"+md]}
 $("type").onchange=function(){var x=ajuste(DEF[this.value]);$("ev").value=x[0];$("date").value=x[1]};
 try{var tq=(location.search.match(/[?&]t=([a-z]{3,12})/)||[])[1];if(tq&&DEF[tq]){$("type").value=tq;$("type").onchange()}}catch(e){}
+/* 10 déc 2026 (Jeremy) : après un tirage, une fois par semaine, on présente QR Code Gratuit (son autre site) */
+function qrPromo(){
+  try{if(Date.now()-(+localStorage.getItem("qoaq_qr")||0)<7*864e5)return;localStorage.setItem("qoaq_qr",String(Date.now()))}catch(e){return}
+  setTimeout(function(){
+    if(document.getElementById("qr-promo")||document.querySelector("dialog[open]"))return;
+    var o=document.createElement("div");o.id="qr-promo";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","QR Code Gratuit");
+    o.style.cssText="position:fixed;inset:0;z-index:2147483000;background:rgba(18,61,52,.55);display:flex;align-items:center;justify-content:center;padding:16px";
+    o.innerHTML='<div style="position:relative;background:#fff;color:#1d2a26;border-radius:18px;max-width:400px;width:100%;padding:22px 20px 20px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);font-size:15px;line-height:1.45">'+
+      '<button type="button" data-q="x" aria-label="Fermer" style="position:absolute;top:6px;right:8px;border:0;background:none;font-size:26px;color:#5b6b66;cursor:pointer;padding:6px 10px">×</button>'+
+      '<img src="/assets/qrcodegratuit-panda.png" alt="" width="88" height="88" style="border-radius:20px;display:block;margin:0 auto 10px">'+
+      '<p style="margin:0 0 6px;font-weight:800;font-size:19px">Le tirage est lancé ✓</p>'+
+      '<p style="margin:0 0 14px;color:#5b6b66">Pour la fête, pensez au <b>QR code</b> : le Wi-Fi pour les invités, une invitation, une playlist ou la liste du repas en un scan. Gratuit, sans inscription.</p>'+
+      '<a data-q="go" href="https://qrcodegratuit.org/?src=quioffreaqui" target="_blank" rel="noopener" style="display:block;background:#2f45e0;color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:13px">Créer un QR code gratuit</a>'+
+      '<button type="button" data-q="x" style="margin-top:10px;border:0;background:none;color:#5b6b66;font:inherit;cursor:pointer;text-decoration:underline">Non merci</button>'+
+      '<p style="margin:8px 0 0;font-size:12px;color:#8a9692">QR Code Gratuit, un autre site du créateur de Qui offre à qui</p></div>';
+    document.body.appendChild(o);
+    try{window.qoaqHit&&window.qoaqHit("etape","qr-promo:vu")}catch(e){}
+    var esc=function(e){if(e.key==="Escape")fermer()};
+    var fermer=function(){o.remove();document.removeEventListener("keydown",esc)};
+    document.addEventListener("keydown",esc);
+    o.addEventListener("click",function(e){if(e.target===o)fermer()});
+    [].forEach.call(o.querySelectorAll('[data-q="x"]'),function(b){b.onclick=fermer});
+    var go=o.querySelector('[data-q="go"]');go.addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("etape","qr-promo:clic")}catch(e){}setTimeout(fermer,200)});go.focus();
+  },4000);
+}
 /* Partenaires affiliés (Awin...) : passer on:true et remplir lien quand le programme est accepté. Budget mini en euros. */
 var PARTENAIRES=[
   {on:false,nom:"Ici Présent",txt:"Un coffret d'artisans français : la personne choisit elle-même son cadeau",lien:"",min:20},
