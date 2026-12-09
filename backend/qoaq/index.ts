@@ -469,7 +469,12 @@ Deno.serve(async (req) => {
   if (!res) { evite = false; res = tirer(P.length, ex); }
   if (!res) return J({ ok: false, raison: "exclusions" }, 400);
 
-  const date_ech = /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null;
+  let date_ech = /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null;
+  if (date_ech) {
+    let y = +date_ech.slice(0, 4); if (y < 100) y += 2000;
+    const an = new Date().getUTCFullYear();
+    date_ech = y >= an - 1 && y <= an + 3 ? String(y) + date_ech.slice(4) : null;
+  }
   const { data: row, error } = await sb.from("qoaq_tirages").insert({
     ev, occasion: occ, budget, date_ech, nb: P.length,
     orga_email: rappel ? orga : null, orga_contact: orga || null, rappel, rappel_at: rappel ? new Date().toISOString() : null, ip_hash: ipH,
