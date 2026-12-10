@@ -48,7 +48,6 @@ CSS = """
 .pj-onglets{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}.pj-onglets button{font:700 14px system-ui,sans-serif;padding:8px 12px;border:1px solid #c9d6d0;border-radius:20px;background:#fff;cursor:pointer}.pj-onglets button.on{background:#123d34;color:#fff;border-color:#123d34}
 .pj-recap li{margin:0 0 10px}.pj-recap .am{display:inline-block;margin-top:4px;font:700 14px system-ui,sans-serif;padding:6px 10px;border-radius:9px;background:#ffd814;color:#111;text-decoration:none}
 .pj-petit{font-size:14px;color:var(--gris)}.pj-msg{min-height:1.2em;font-size:15px;color:#b3263a;margin:6px 0 0}
-.pj-code{font:800 20px ui-monospace,monospace;letter-spacing:2px;background:#f3f6f4;border-radius:10px;padding:6px 10px;display:inline-block}
 .pj-lien{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
 @media (prefers-reduced-motion:no-preference){.pj-carte.nv{animation:pjin .25s ease-out}@keyframes pjin{from{transform:translateY(8px);opacity:0}to{transform:none;opacity:1}}}
 """
@@ -66,13 +65,12 @@ CORPS = f"""<main class="wrap"><div class="pj">
 <div class="pj-in"><input id="pj-ln" maxlength="30" placeholder="Nom de la ligue (ex. Famille Martin)"><button id="pj-lc" type="button">Créer</button></div><p class="pj-msg" id="pj-lm"></p></section>
 <section class="pj-box"><h2>Les prix d'aujourd'hui</h2><ul class="pj-recap" id="pj-recap"></ul><p class="pj-petit">Prix de référence relevés en {RELEVE} : prix conseillés des marques et tarifs officiels. En magasin, une promotion peut faire baisser le prix. Les boutons « Voir sur Amazon » sont des liens affiliés : si vous achetez, le site touche une petite commission, sans surcoût pour vous.</p></section>
 </div>
-<section class="pj-box"><h2>Mon compte</h2><div id="pj-compte"><p class="pj-petit">Ton compte est lié à cet appareil, sans e-mail ni mot de passe.</p></div>
-<p class="pj-petit">Nouveau téléphone ? Entre ton code de récupération :</p><div class="pj-in"><input id="pj-rc" maxlength="11" placeholder="PRIX-XXXXXX" autocapitalize="characters"><button id="pj-rcok" type="button">Récupérer</button></div><p class="pj-msg" id="pj-rcm"></p>
-<p class="pj-petit"><button type="button" id="pj-eff" class="pj-lien">Effacer mon compte et mes scores</button></p></section>
+<section class="pj-box"><h2>Mon compte</h2><div id="pj-compte"><p class="pj-petit">Chargement…</p></div><p class="pj-msg" id="pj-cm"></p>
+<p class="pj-petit"><button type="button" id="pj-eff" class="pj-lien">Supprimer mon compte et mes scores</button></p></section>
 <section class="pj-box"><h2>Comment jouer ?</h2>
 <p>On te montre un produit et son prix. Le produit suivant coûte-t-il <strong>plus cher</strong> ou <strong>moins cher</strong> ? Tu as {CHRONO} secondes pour répondre, 6 fois de suite. Chaque bonne réponse rapporte un point, et en cas d'égalité, le plus rapide passe devant.</p>
 <p>La partie change chaque jour à minuit, et tout le monde joue la même. Compare ton score avec la France entière, crée une ligue avec tes proches, et partage ton résultat sans dévoiler les réponses.</p>
-<p class="pj-petit">Pas d'inscription : ton pseudo et tes scores servent seulement aux classements, et tu peux tout effacer à tout moment.</p></section>
+<p class="pj-petit">On peut jouer sans compte. Le compte, gratuit et facultatif, sert seulement à retrouver ses scores et ses ligues sur un autre appareil. Ton pseudo, ton e-mail et tes scores ne servent qu'au jeu, et tu peux tout supprimer à tout moment.</p></section>
 </div></main>"""
 
 JS = r"""
@@ -136,25 +134,28 @@ z.innerHTML="<h3>Aujourd'hui</h3>"+(auj.length?'<table class="pj-tab">'+auj.map(
 $("pj-inv").onclick=function(){var t="Rejoins ma ligue « "+x.nom+" » au Prix du jour : chaque jour, plus cher ou moins cher ?";trk("invite");if(navigator.share)navigator.share({text:t,url:lien}).catch(function(){});else{try{navigator.clipboard.writeText(t+" "+lien);$("pj-invm").textContent="Lien copié !"}catch(e){$("pj-invm").textContent=lien}}}}).catch(function(){z.innerHTML='<p class="pj-petit">Pas de connexion.</p>'})}}
 function ajoutLigue(c,n){var L=ls("pj_ligues")||[];if(!L.some(function(l){return l.c==c}))L.push({c:c,n:n});ls("pj_ligues",L);onglet=c}
 function compte(){api({a:"moi"}).then(function(x){if(!x)return;if(x.pseudo)ls("pj_pseudo",x.pseudo);if(x.ligues)ls("pj_ligues",x.ligues.map(function(l){return{c:l.code,n:l.nom}}));
-$("pj-compte").innerHTML=x.code?'<p>Pseudo : <strong>'+esc(x.pseudo)+'</strong></p><p>Ton code de récupération : <span class="pj-code">'+esc(x.code)+'</span></p><p class="pj-petit">Note-le : il te permet de retrouver ton compte, tes scores et tes ligues sur un autre appareil.</p>':'<p class="pj-petit">Choisis un pseudo après ta première partie pour obtenir ton code de récupération.</p>';
+if(x.email){$("pj-compte").innerHTML='<p>Connecté'+(x.pseudo?" en tant que <strong>"+esc(x.pseudo)+"</strong>":"")+" avec "+esc(x.email)+'.</p><p class="pj-petit">Tes scores et tes ligues te suivent sur tous tes appareils.</p><p class="pj-petit"><button type="button" id="pj-deco" class="pj-lien">Me déconnecter de cet appareil</button></p>';
+$("pj-deco").onclick=function(){["pj_pseudo","pj_ligues","pj_app","pj_hist"].forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});location.reload()}}
+else{$("pj-compte").innerHTML='<p>Tu joues sans compte : tes scores restent sur cet appareil. <strong>Crée un compte gratuit</strong> pour les retrouver sur ton téléphone, ta tablette ou ton ordinateur. Déjà un compte ? Entre ton e-mail, on t\'envoie un lien de connexion.</p><div class="pj-in"><input id="pj-em" type="email" inputmode="email" autocomplete="email" placeholder="ton@email.fr"><button id="pj-emok" type="button">Recevoir mon lien</button></div><p class="pj-petit">Pas de mot de passe : tu te connectes en cliquant sur le lien reçu par e-mail.</p>';
+$("pj-emok").onclick=function(){var b=this;b.disabled=true;api({a:"compte",email:$("pj-em").value.trim()}).then(function(r){b.disabled=false;$("pj-cm").style.color=r&&r.ok?"#1f6b4f":"";$("pj-cm").textContent=r&&r.ok?"C'est envoyé ! Ouvre l'e-mail et clique sur le lien (pense aux spams).":(r&&r.err||"Ça n'a pas marché, réessaie.");if(r&&r.ok)trk("compte")}).catch(function(){b.disabled=false;$("pj-cm").textContent="Pas de connexion."})}}
 if(!$("pj-apres").hidden)affOng()}).catch(function(){})}
 $("pj-lc").onclick=function(){var n=$("pj-ln").value.trim();if(n.length<2){$("pj-lm").textContent="Donne un nom à ta ligue.";return}
 if(!ls("pj_pseudo")){$("pj-lm").textContent="Choisis d'abord ton pseudo, juste au-dessus.";$("pj-ps").focus();return}
 var b=this;b.disabled=true;api({a:"creer",nom:n}).then(function(x){b.disabled=false;if(x&&x.code){ajoutLigue(x.code,x.nom);$("pj-ln").value="";$("pj-lm").textContent="Ligue créée ! Invite tes proches avec le bouton du classement.";trk("ligue");affOng();$("pj-cl").scrollIntoView({behavior:"smooth",block:"start"})}else $("pj-lm").textContent=x&&x.err||"Ça n'a pas marché, réessaie."}).catch(function(){b.disabled=false;$("pj-lm").textContent="Pas de connexion."})};
 $("pj-psok").onclick=function(){api({a:"pseudo",pseudo:$("pj-ps").value.trim()}).then(function(x){if(x&&x.ok){ls("pj_pseudo",x.pseudo);compte();affOng()}else $("pj-psm").textContent=x&&x.err||"Ce pseudo n'est pas accepté."}).catch(function(){$("pj-psm").textContent="Pas de connexion."})};
-$("pj-rcok").onclick=function(){var c=$("pj-rc").value.trim().toUpperCase();api({a:"recuperer",code:c}).then(function(x){if(x&&x.app){ls("pj_app",x.app);ls("pj_hist",{});location.reload()}else $("pj-rcm").textContent="Code inconnu, vérifie-le."}).catch(function(){$("pj-rcm").textContent="Pas de connexion."})};
-$("pj-eff").onclick=function(){if(!confirm("Effacer ton compte, ton pseudo, tes scores et tes ligues ?"))return;api({a:"effacer"}).then(function(){["pj_pseudo","pj_ligues","pj_app","pj_hist"].forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});location.reload()})};
+$("pj-eff").onclick=function(){if(!confirm("Supprimer ton compte, ton pseudo, ton e-mail, tes scores et tes ligues ?"))return;api({a:"effacer"}).then(function(){["pj_pseudo","pj_ligues","pj_app","pj_hist"].forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});location.reload()})};
 if("serviceWorker" in navigator){try{navigator.serviceWorker.register("/prix-du-jour/sw.js",{scope:"/prix-du-jour/"})}catch(e){}}
 function accueil(){$("pj-zone").innerHTML='<div class="pj-fin">'+carte(E.cartes[0])+'<p class="pj-q">Premier produit du jour. Le suivant coûte-t-il plus ou moins cher ? Tu as '+CH+' secondes par question.</p><button class="pj-go" id="pj-start" type="button">Jouer</button></div>';
 $("pj-start").onclick=function(){this.disabled=true;api({a:"go"}).then(function(x){if(x&&x.ok){trk("debut");question()}else $("pj-zone").innerHTML='<p class="pj-q">'+esc(x&&x.err||"Impossible de lancer la partie.")+"</p>"}).catch(function(){$("pj-zone").innerHTML='<p class="pj-q">Pas de connexion.</p>'})}}
-function lance(){var g=U.get("ligue");var p=g&&/^[A-Z0-9]{6}$/.test(g)?api({a:"rejoindre",code:g}).then(function(x){if(x&&x.nom){ajoutLigue(g,x.nom);$("pj-lm").textContent="Tu as rejoint la ligue « "+x.nom+" »."}}).catch(function(){}):Promise.resolve();
+function lance(){var t=U.get("connexion");if(t&&/^[a-f0-9]{48}$/.test(t)){history.replaceState(null,"",location.pathname);return api({a:"connexion",token:t}).then(function(x){if(x&&x.app){ls("pj_app",x.app);if(x.pseudo)ls("pj_pseudo",x.pseudo);ls("pj_hist",{});trk("connexion");location.reload()}else{$("pj-zone").innerHTML='<p class="pj-q">'+esc(x&&x.err||"Lien invalide.")+'</p><button class="pj-go" type="button" onclick="location.reload()">Continuer</button>'}}).catch(function(){location.reload()})}
+var g=U.get("ligue");var p=g&&/^[A-Z0-9]{6}$/.test(g)?api({a:"rejoindre",code:g}).then(function(x){if(x&&x.nom){ajoutLigue(g,x.nom);$("pj-lm").textContent="Tu as rejoint la ligue « "+x.nom+" »."}}).catch(function(){}):Promise.resolve();
 p.then(function(){return api({a:"partie"})}).then(function(x){if(!x||!x.cartes){$("pj-zone").innerHTML='<p class="pj-q">Le jeu est indisponible pour le moment.</p>';return}E=x;
 if(E.fini){garde();resultat()}else if(E.ok.length||E.encours)question();else accueil();compte()}).catch(function(){$("pj-zone").innerHTML='<p class="pj-q">Pas de connexion. Réessaie dans un instant.</p>'})}
 lance();
 """
 
 TS = r"""// Le Prix du jour (qui-offre-a-qui.fr/prix-du-jour/) : mène la partie (prix cachés jusqu'à la réponse, 10 s par question),
-// classement national, ligues entre amis, code de récupération. Généré par src/build.py depuis src/prix_jour.py.
+// classement national, ligues entre amis, compte facultatif par e-mail (lien de connexion). Généré par src/build.py depuis src/prix_jour.py.
 import { createClient } from "npm:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const ORIGINS = ["https://qui-offre-a-qui.fr", "https://www.qui-offre-a-qui.fr", "http://localhost:8000"];
@@ -176,6 +177,13 @@ function pseudoOk(s: string) {
 async function sha(s: string) { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("").slice(0, 24); }
 function alea(n: number) { const A = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", a = new Uint32Array(n); crypto.getRandomValues(a); return [...a].map((x) => A[x % A.length]).join(""); }
 async function pseudos(apps: string[]) { if (!apps.length) return {} as Record<string, string>; const { data } = await sb.from("pj_joueurs").select("app,pseudo").in("app", apps); const m: Record<string, string> = {}; (data || []).forEach((r) => (m[r.app] = r.pseudo)); return m; }
+const EMAIL = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[a-z]{2,24}$/i;
+let KEY = "";
+async function mail(to: string, sujet: string, corps: string) {
+  if (!KEY) { KEY = Deno.env.get("RESEND_QOAQ") || ""; if (!KEY) { const { data } = await sb.from("tm_cfg").select("v").eq("k", "resend_qoaq").maybeSingle(); KEY = data?.v || ""; } }
+  const html = `<div style="font-family:system-ui,sans-serif;max-width:520px;margin:0 auto;color:#14201c"><h1 style="font-size:22px;color:#123d34">Le Prix du jour</h1>${corps}<p style="color:#5b6b64;font-size:13px">Le Prix du jour, sur <a href="https://qui-offre-a-qui.fr/prix-du-jour/">qui-offre-a-qui.fr</a></p></div>`;
+  try { const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ from: "Le Prix du jour <tirage@qui-offre-a-qui.fr>", reply_to: "contact@cvlibre.com", to: [to], subject: sujet, html }) }); if (!r.ok) console.log("resend", (await r.text()).slice(0, 200)); return r.ok; } catch (e) { console.log("resend", String(e).slice(0, 200)); return false; }
+}
 const carte = (i: number, prix: boolean) => ({ n: P[i][0], e: P[i][1], p: prix ? P[i][2] : null });
 
 Deno.serve(async (req) => {
@@ -238,22 +246,44 @@ Deno.serve(async (req) => {
     }
     if (b.a === "pseudo") {
       const p = pseudoOk(b.pseudo); if (!p) return out({ err: "Pseudo refusé : 2 à 16 lettres ou chiffres, sans grossièreté." });
-      const { data: j } = await sb.from("pj_joueurs").select("code").eq("app", app).maybeSingle();
+      const { data: j } = await sb.from("pj_joueurs").select("app").eq("app", app).maybeSingle();
       if (j) await sb.from("pj_joueurs").update({ pseudo: p }).eq("app", app);
-      else for (let i = 0; i < 5; i++) { const { error } = await sb.from("pj_joueurs").insert({ app, pseudo: p, code: "PRIX-" + alea(6) }); if (!error) break; }
+      else await sb.from("pj_joueurs").insert({ app, pseudo: p });
       return out({ ok: true, pseudo: p });
     }
     if (b.a === "moi") {
-      const { data: j } = await sb.from("pj_joueurs").select("pseudo,code").eq("app", app).maybeSingle();
+      const { data: j } = await sb.from("pj_joueurs").select("pseudo,email").eq("app", app).maybeSingle();
       const { data: mb } = await sb.from("pj_membres").select("code").eq("app", app);
       const codes = (mb || []).map((r) => r.code);
       const { data: lg } = codes.length ? await sb.from("pj_ligues").select("code,nom").in("code", codes) : { data: [] };
-      return out({ pseudo: j?.pseudo || null, code: j?.code || null, ligues: lg || [] });
+      return out({ pseudo: j?.pseudo || null, email: j?.email ? j.email.replace(/^(.).*?(@.*)$/, "$1•••$2") : null, ligues: lg || [] });
     }
-    if (b.a === "recuperer") {
-      const c = String(b.code || "").toUpperCase().trim(); if (!/^PRIX-[A-Z0-9]{6}$/.test(c)) return out({ err: "code" });
-      const { data: j } = await sb.from("pj_joueurs").select("app").eq("code", c).maybeSingle();
-      return j ? out({ app: j.app }) : out({ err: "inconnu" });
+    if (b.a === "compte") {
+      const email = String(b.email || "").trim().toLowerCase();
+      if (!EMAIL.test(email)) return out({ err: "Adresse e-mail invalide." });
+      const h1 = new Date(Date.now() - 3600e3).toISOString();
+      const { count: c1 } = await sb.from("pj_liens").select("token", { count: "exact", head: true }).eq("app", app).gte("created_at", h1);
+      const { count: c2 } = await sb.from("pj_liens").select("token", { count: "exact", head: true }).eq("email", email).gte("created_at", h1);
+      if ((c1 || 0) >= 3 || (c2 || 0) >= 3) return out({ err: "Trop de demandes, réessaie dans une heure." });
+      const a8 = new Uint8Array(24); crypto.getRandomValues(a8); const token = [...a8].map((x) => x.toString(16).padStart(2, "0")).join("");
+      await sb.from("pj_liens").insert({ token, app, email, expire: new Date(Date.now() + 2 * 3600e3).toISOString() });
+      const { data: ex } = await sb.from("pj_joueurs").select("app").eq("email", email).maybeSingle();
+      const lien = "https://qui-offre-a-qui.fr/prix-du-jour/?connexion=" + token;
+      const ok = await mail(email, ex ? "Ton lien de connexion au Prix du jour" : "Confirme ton compte Le Prix du jour",
+        `<p>Bonjour,</p><p>${ex ? "Voici ton lien pour te connecter à ton compte Le Prix du jour sur cet appareil." : "Pour créer ton compte Le Prix du jour et garder tes scores et tes ligues sur tous tes appareils, confirme ton adresse :"}</p><p><a href="${lien}" style="display:inline-block;background:#123d34;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold">${ex ? "Me connecter" : "Confirmer mon compte"}</a></p><p style="color:#5b6b64;font-size:13px">Ce lien est valable 2 heures. Si tu n'as rien demandé, ignore cet e-mail : aucun compte ne sera créé.</p>`);
+      return ok ? out({ ok: true }) : out({ err: "L'e-mail n'a pas pu partir, réessaie plus tard." });
+    }
+    if (b.a === "connexion") {
+      const t = String(b.token || ""); if (!/^[a-f0-9]{48}$/.test(t)) return out({ err: "lien" });
+      const { data: l } = await sb.from("pj_liens").select("*").eq("token", t).maybeSingle();
+      if (!l || l.utilise || Date.parse(l.expire) < Date.now()) return out({ err: "Ce lien a expiré ou a déjà servi. Redemande un lien." });
+      await sb.from("pj_liens").update({ utilise: true }).eq("token", t);
+      const { data: ex } = await sb.from("pj_joueurs").select("app,pseudo").eq("email", l.email).maybeSingle();
+      if (ex) return out({ app: ex.app, pseudo: ex.pseudo });
+      const { data: j } = await sb.from("pj_joueurs").select("app,pseudo").eq("app", l.app).maybeSingle();
+      if (j) { await sb.from("pj_joueurs").update({ email: l.email }).eq("app", l.app); return out({ app: l.app, pseudo: j.pseudo }); }
+      const ps = "Joueur " + alea(4); await sb.from("pj_joueurs").insert({ app: l.app, pseudo: ps, email: l.email });
+      return out({ app: l.app, pseudo: ps });
     }
     if (b.a === "creer") {
       const nom = String(b.nom || "").replace(/[\r\n\t<>]+/g, " ").trim().slice(0, 30);
@@ -280,7 +310,7 @@ Deno.serve(async (req) => {
     }
     if (b.a === "effacer") {
       await sb.from("pj_membres").delete().eq("app", app); await sb.from("pj_ligues").update({ createur: "efface" }).eq("createur", app);
-      await sb.from("pj_scores").delete().eq("app", app); await sb.from("pj_parties").delete().eq("app", app); await sb.from("pj_joueurs").delete().eq("app", app);
+      await sb.from("pj_scores").delete().eq("app", app); await sb.from("pj_parties").delete().eq("app", app); await sb.from("pj_liens").delete().eq("app", app); await sb.from("pj_joueurs").delete().eq("app", app);
       return out({ ok: true });
     }
     return out({ err: "action" }, 400);

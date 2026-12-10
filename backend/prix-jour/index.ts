@@ -1,5 +1,5 @@
 // Le Prix du jour (qui-offre-a-qui.fr/prix-du-jour/) : mène la partie (prix cachés jusqu'à la réponse, 10 s par question),
-// classement national, ligues entre amis, code de récupération. Généré par src/build.py depuis src/prix_jour.py.
+// classement national, ligues entre amis, compte facultatif par e-mail (lien de connexion). Généré par src/build.py depuis src/prix_jour.py.
 import { createClient } from "npm:@supabase/supabase-js@2";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const ORIGINS = ["https://qui-offre-a-qui.fr", "https://www.qui-offre-a-qui.fr", "http://localhost:8000"];
@@ -28,6 +28,13 @@ function pseudoOk(s: string) {
 async function sha(s: string) { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)); return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("").slice(0, 24); }
 function alea(n: number) { const A = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", a = new Uint32Array(n); crypto.getRandomValues(a); return [...a].map((x) => A[x % A.length]).join(""); }
 async function pseudos(apps: string[]) { if (!apps.length) return {} as Record<string, string>; const { data } = await sb.from("pj_joueurs").select("app,pseudo").in("app", apps); const m: Record<string, string> = {}; (data || []).forEach((r) => (m[r.app] = r.pseudo)); return m; }
+const EMAIL = /^[^\s@<>"]{1,64}@[^\s@<>"]{1,190}\.[a-z]{2,24}$/i;
+let KEY = "";
+async function mail(to: string, sujet: string, corps: string) {
+  if (!KEY) { KEY = Deno.env.get("RESEND_QOAQ") || ""; if (!KEY) { const { data } = await sb.from("tm_cfg").select("v").eq("k", "resend_qoaq").maybeSingle(); KEY = data?.v || ""; } }
+  const html = `<div style="font-family:system-ui,sans-serif;max-width:520px;margin:0 auto;color:#14201c"><h1 style="font-size:22px;color:#123d34">Le Prix du jour</h1>${corps}<p style="color:#5b6b64;font-size:13px">Le Prix du jour, sur <a href="https://qui-offre-a-qui.fr/prix-du-jour/">qui-offre-a-qui.fr</a></p></div>`;
+  try { const r = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: `Bearer ${KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ from: "Le Prix du jour <tirage@qui-offre-a-qui.fr>", reply_to: "contact@cvlibre.com", to: [to], subject: sujet, html }) }); if (!r.ok) console.log("resend", (await r.text()).slice(0, 200)); return r.ok; } catch (e) { console.log("resend", String(e).slice(0, 200)); return false; }
+}
 const carte = (i: number, prix: boolean) => ({ n: P[i][0], e: P[i][1], p: prix ? P[i][2] : null });
 
 Deno.serve(async (req) => {
@@ -90,22 +97,44 @@ Deno.serve(async (req) => {
     }
     if (b.a === "pseudo") {
       const p = pseudoOk(b.pseudo); if (!p) return out({ err: "Pseudo refusé : 2 à 16 lettres ou chiffres, sans grossièreté." });
-      const { data: j } = await sb.from("pj_joueurs").select("code").eq("app", app).maybeSingle();
+      const { data: j } = await sb.from("pj_joueurs").select("app").eq("app", app).maybeSingle();
       if (j) await sb.from("pj_joueurs").update({ pseudo: p }).eq("app", app);
-      else for (let i = 0; i < 5; i++) { const { error } = await sb.from("pj_joueurs").insert({ app, pseudo: p, code: "PRIX-" + alea(6) }); if (!error) break; }
+      else await sb.from("pj_joueurs").insert({ app, pseudo: p });
       return out({ ok: true, pseudo: p });
     }
     if (b.a === "moi") {
-      const { data: j } = await sb.from("pj_joueurs").select("pseudo,code").eq("app", app).maybeSingle();
+      const { data: j } = await sb.from("pj_joueurs").select("pseudo,email").eq("app", app).maybeSingle();
       const { data: mb } = await sb.from("pj_membres").select("code").eq("app", app);
       const codes = (mb || []).map((r) => r.code);
       const { data: lg } = codes.length ? await sb.from("pj_ligues").select("code,nom").in("code", codes) : { data: [] };
-      return out({ pseudo: j?.pseudo || null, code: j?.code || null, ligues: lg || [] });
+      return out({ pseudo: j?.pseudo || null, email: j?.email ? j.email.replace(/^(.).*?(@.*)$/, "$1•••$2") : null, ligues: lg || [] });
     }
-    if (b.a === "recuperer") {
-      const c = String(b.code || "").toUpperCase().trim(); if (!/^PRIX-[A-Z0-9]{6}$/.test(c)) return out({ err: "code" });
-      const { data: j } = await sb.from("pj_joueurs").select("app").eq("code", c).maybeSingle();
-      return j ? out({ app: j.app }) : out({ err: "inconnu" });
+    if (b.a === "compte") {
+      const email = String(b.email || "").trim().toLowerCase();
+      if (!EMAIL.test(email)) return out({ err: "Adresse e-mail invalide." });
+      const h1 = new Date(Date.now() - 3600e3).toISOString();
+      const { count: c1 } = await sb.from("pj_liens").select("token", { count: "exact", head: true }).eq("app", app).gte("created_at", h1);
+      const { count: c2 } = await sb.from("pj_liens").select("token", { count: "exact", head: true }).eq("email", email).gte("created_at", h1);
+      if ((c1 || 0) >= 3 || (c2 || 0) >= 3) return out({ err: "Trop de demandes, réessaie dans une heure." });
+      const a8 = new Uint8Array(24); crypto.getRandomValues(a8); const token = [...a8].map((x) => x.toString(16).padStart(2, "0")).join("");
+      await sb.from("pj_liens").insert({ token, app, email, expire: new Date(Date.now() + 2 * 3600e3).toISOString() });
+      const { data: ex } = await sb.from("pj_joueurs").select("app").eq("email", email).maybeSingle();
+      const lien = "https://qui-offre-a-qui.fr/prix-du-jour/?connexion=" + token;
+      const ok = await mail(email, ex ? "Ton lien de connexion au Prix du jour" : "Confirme ton compte Le Prix du jour",
+        `<p>Bonjour,</p><p>${ex ? "Voici ton lien pour te connecter à ton compte Le Prix du jour sur cet appareil." : "Pour créer ton compte Le Prix du jour et garder tes scores et tes ligues sur tous tes appareils, confirme ton adresse :"}</p><p><a href="${lien}" style="display:inline-block;background:#123d34;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold">${ex ? "Me connecter" : "Confirmer mon compte"}</a></p><p style="color:#5b6b64;font-size:13px">Ce lien est valable 2 heures. Si tu n'as rien demandé, ignore cet e-mail : aucun compte ne sera créé.</p>`);
+      return ok ? out({ ok: true }) : out({ err: "L'e-mail n'a pas pu partir, réessaie plus tard." });
+    }
+    if (b.a === "connexion") {
+      const t = String(b.token || ""); if (!/^[a-f0-9]{48}$/.test(t)) return out({ err: "lien" });
+      const { data: l } = await sb.from("pj_liens").select("*").eq("token", t).maybeSingle();
+      if (!l || l.utilise || Date.parse(l.expire) < Date.now()) return out({ err: "Ce lien a expiré ou a déjà servi. Redemande un lien." });
+      await sb.from("pj_liens").update({ utilise: true }).eq("token", t);
+      const { data: ex } = await sb.from("pj_joueurs").select("app,pseudo").eq("email", l.email).maybeSingle();
+      if (ex) return out({ app: ex.app, pseudo: ex.pseudo });
+      const { data: j } = await sb.from("pj_joueurs").select("app,pseudo").eq("app", l.app).maybeSingle();
+      if (j) { await sb.from("pj_joueurs").update({ email: l.email }).eq("app", l.app); return out({ app: l.app, pseudo: j.pseudo }); }
+      const ps = "Joueur " + alea(4); await sb.from("pj_joueurs").insert({ app: l.app, pseudo: ps, email: l.email });
+      return out({ app: l.app, pseudo: ps });
     }
     if (b.a === "creer") {
       const nom = String(b.nom || "").replace(/[\r\n\t<>]+/g, " ").trim().slice(0, 30);
@@ -132,7 +161,7 @@ Deno.serve(async (req) => {
     }
     if (b.a === "effacer") {
       await sb.from("pj_membres").delete().eq("app", app); await sb.from("pj_ligues").update({ createur: "efface" }).eq("createur", app);
-      await sb.from("pj_scores").delete().eq("app", app); await sb.from("pj_parties").delete().eq("app", app); await sb.from("pj_joueurs").delete().eq("app", app);
+      await sb.from("pj_scores").delete().eq("app", app); await sb.from("pj_parties").delete().eq("app", app); await sb.from("pj_liens").delete().eq("app", app); await sb.from("pj_joueurs").delete().eq("app", app);
       return out({ ok: true });
     }
     return out({ err: "action" }, 400);
