@@ -269,6 +269,7 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 nav.top{background:var(--pin);border-bottom:1px solid rgba(255,255,255,.12)}
 nav.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
 nav.top a{color:#fff;text-decoration:none;font:800 19px "Bricolage Grotesque",sans-serif}
+nav.top .marque{display:inline-flex;align-items:center;gap:8px}nav.top .marque img{border-radius:7px;flex:none}
 nav.top a.cta{font:700 15px "Atkinson Hyperlegible",sans-serif;background:var(--baie);padding:8px 14px;border-radius:10px}
 article h1{font:800 clamp(30px,6vw,44px)/1.1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.01em}
 article h2{font:800 24px/1.25 "Bricolage Grotesque",sans-serif;margin:32px 0 10px}
@@ -313,7 +314,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
+<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
 <header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
 <h1>Tirage au sort de cadeaux en ligne, gratuit et sans compte</h1>
 <p>Organisez votre Père Noël secret en 2 minutes : entrez les prénoms et les e-mails, lancez le tirage, et chacun reçoit son résultat par e-mail. Pas de compte, 100 % gratuit. Personne ne sait qui offre à qui, pas même l'organisateur.</p>
@@ -664,7 +665,7 @@ function afficherRes(o){
   var g=$("grille");g.innerHTML="";
   (IDEES[o.b]||IDEES[Object.keys(IDEES).map(Number).sort(function(a,c){return a-c}).reduce(function(k,x){return x<=(parseInt(o.b,10)||20)?x:k},5)]).forEach(function(x){
     var a=document.createElement("div");a.className="idee";
-    a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les idées</a>';
+    a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir sur Amazon</a>';
     g.appendChild(a);
   });
   (function(){var nb0=parseInt(o.b,10)||20,L=PARTENAIRES.filter(function(x){return x.on&&x.lien&&nb0>=x.min});var pz=$("r-parts");if(!L.length||o.t==="ange"){if(pz)pz.remove();return}if(!pz){pz=document.createElement("div");pz.id="r-parts";g.parentNode.insertBefore(pz,g.nextSibling)}

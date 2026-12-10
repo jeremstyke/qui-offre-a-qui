@@ -158,6 +158,6 @@ $("rp-mail-ok").onclick=function(){var bt=this,v=$("rp-mail").value.trim(),m=$("
 document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&id)charger()});
 window.addEventListener("hashchange",route);
 var IDEES=[["Nappe de fête","Pour une jolie table","nappe noel"],["Bougies de table","L'ambiance en un instant","bougies de table"],["Crackers de Noël","Pour rire à table","crackers de noel"],["Vaisselle jetable chic","Moins de vaisselle à faire","vaisselle jetable elegante"]];
-$("rp-idees").innerHTML=IDEES.map(function(x){return '<div class="idee"><b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les modèles</a></div>'}).join("");
+$("rp-idees").innerHTML=IDEES.map(function(x){return '<div class="idee"><b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir sur Amazon</a></div>'}).join("");
 route();
 })();

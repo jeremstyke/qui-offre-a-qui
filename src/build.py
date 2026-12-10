@@ -37,6 +37,7 @@ EXTRA_CSS = """
 nav.top{background:var(--pin);border-bottom:1px solid rgba(255,255,255,.12)}
 nav.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
 nav.top a{color:#fff;text-decoration:none;font:800 19px "Bricolage Grotesque",sans-serif}
+nav.top .marque{display:inline-flex;align-items:center;gap:8px}nav.top .marque img{border-radius:7px;flex:none}
 nav.top a.cta{font:700 15px "Atkinson Hyperlegible",sans-serif;background:var(--baie);padding:8px 14px;border-radius:10px}
 article h1{font:800 clamp(30px,6vw,44px)/1.1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.01em}
 article h2{font:800 24px/1.25 "Bricolage Grotesque",sans-serif;margin:32px 0 10px}
@@ -165,7 +166,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <body>
 '''
 
-NAV = '<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
+NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
 
 def nlform(src, clair=False):
     return f'<form class="nlf" data-src="{src}" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m\'inscris</button></form><p class="nlm" role="status"></p>'

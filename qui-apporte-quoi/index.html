@@ -269,6 +269,7 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 nav.top{background:var(--pin);border-bottom:1px solid rgba(255,255,255,.12)}
 nav.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
 nav.top a{color:#fff;text-decoration:none;font:800 19px "Bricolage Grotesque",sans-serif}
+nav.top .marque{display:inline-flex;align-items:center;gap:8px}nav.top .marque img{border-radius:7px;flex:none}
 nav.top a.cta{font:700 15px "Atkinson Hyperlegible",sans-serif;background:var(--baie);padding:8px 14px;border-radius:10px}
 article h1{font:800 clamp(30px,6vw,44px)/1.1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.01em}
 article h2{font:800 24px/1.25 "Bricolage Grotesque",sans-serif;margin:32px 0 10px}
@@ -313,7 +314,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
+<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
 <h1 id="rp-h1">Qui apporte quoi ? Le tableau du repas à partager</h1>
 <p id="rp-intro">Un tableau en ligne que tout le monde remplit : ce qu'il faut, qui l'apporte, une note. Un lien à envoyer dans le groupe, et c'est réglé. Gratuit, sans compte.</p>
 <div class="chips"><span>Prêt en 1 clic</span><span>Sans compte</span><span>Un seul lien pour tous</span><span>Mis à jour en direct</span></div>
@@ -538,7 +539,7 @@ $("rp-mail-ok").onclick=function(){var bt=this,v=$("rp-mail").value.trim(),m=$("
 document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible"&&id)charger()});
 window.addEventListener("hashchange",route);
 var IDEES=[["Nappe de fête","Pour une jolie table","nappe noel"],["Bougies de table","L'ambiance en un instant","bougies de table"],["Crackers de Noël","Pour rire à table","crackers de noel"],["Vaisselle jetable chic","Moins de vaisselle à faire","vaisselle jetable elegante"]];
-$("rp-idees").innerHTML=IDEES.map(function(x){return '<div class="idee"><b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les modèles</a></div>'}).join("");
+$("rp-idees").innerHTML=IDEES.map(function(x){return '<div class="idee"><b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir sur Amazon</a></div>'}).join("");
 route();
 })();
 

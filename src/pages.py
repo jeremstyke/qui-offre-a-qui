@@ -3,7 +3,7 @@
 # Règles : vouvoiement, aucun tiret long ni demi-cadratin, aucun prix précis inventé, aucun avis inventé.
 
 def idee(titre, texte, kw):
-    return f'<div class="idee"><b>{titre}</b><span>{texte}</span><a class="btn s petit" href="{{AMZ:{kw}}}" rel="sponsored nofollow noopener" target="_blank">Voir les modèles</a></div>'
+    return f'<div class="idee"><b>{titre}</b><span>{texte}</span><a class="btn s petit" href="{{AMZ:{kw}}}" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>'
 
 
 def idee_awin(titre, texte, mid, marque, ued=""):

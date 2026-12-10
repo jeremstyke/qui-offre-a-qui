@@ -269,6 +269,7 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 nav.top{background:var(--pin);border-bottom:1px solid rgba(255,255,255,.12)}
 nav.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
 nav.top a{color:#fff;text-decoration:none;font:800 19px "Bricolage Grotesque",sans-serif}
+nav.top .marque{display:inline-flex;align-items:center;gap:8px}nav.top .marque img{border-radius:7px;flex:none}
 nav.top a.cta{font:700 15px "Atkinson Hyperlegible",sans-serif;background:var(--baie);padding:8px 14px;border-radius:10px}
 article h1{font:800 clamp(30px,6vw,44px)/1.1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.01em}
 article h2{font:800 24px/1.25 "Bricolage Grotesque",sans-serif;margin:32px 0 10px}
@@ -313,7 +314,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap"><h1>Retrouver mon tirage</h1><p>Vous ne trouvez plus l'e-mail de votre tirage ? Entrez votre adresse : nous vous renvoyons vos liens tout de suite.</p></div></header>
+<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap"><h1>Retrouver mon tirage</h1><p>Vous ne trouvez plus l'e-mail de votre tirage ? Entrez votre adresse : nous vous renvoyons vos liens tout de suite.</p></div></header>
 <main class="wrap"><section class="carte"><label for="rt-mail">Votre adresse e-mail</label><input id="rt-mail" type="email" inputmode="email" autocomplete="email" placeholder="vous@exemple.fr">
 <label class="rt-abo" style="display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;font-weight:400;font-size:15px;line-height:1.4;cursor:pointer"><input type="checkbox" id="rt-abo" style="width:20px;height:20px;margin-top:1px;flex:none"><span><b>Prévenez-moi l'an prochain</b> pour refaire le tirage, avec vos meilleures idées cadeaux. 2 e-mails par mois au plus, désinscription en un clic.</span></label>
 <button class="btn p" id="rt-go" style="margin-top:14px">Recevoir mes liens</button><p class="note" id="rt-msg" role="status" style="margin-top:12px"></p></section>

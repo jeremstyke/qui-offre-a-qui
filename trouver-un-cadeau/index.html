@@ -269,6 +269,7 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 nav.top{background:var(--pin);border-bottom:1px solid rgba(255,255,255,.12)}
 nav.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
 nav.top a{color:#fff;text-decoration:none;font:800 19px "Bricolage Grotesque",sans-serif}
+nav.top .marque{display:inline-flex;align-items:center;gap:8px}nav.top .marque img{border-radius:7px;flex:none}
 nav.top a.cta{font:700 15px "Atkinson Hyperlegible",sans-serif;background:var(--baie);padding:8px 14px;border-radius:10px}
 article h1{font:800 clamp(30px,6vw,44px)/1.1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.01em}
 article h2{font:800 24px/1.25 "Bricolage Grotesque",sans-serif;margin:32px 0 10px}
@@ -322,7 +323,7 @@ footer .amz{color:#b9cdc5}
 .tc-idee .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#fdf6e3;color:#b8344a;font-weight:800}
 .tc-idee b{font-size:17px;line-height:1.3}.tc-idee p{margin:0;color:var(--gris);font-size:15px;line-height:1.45;flex:1}.tc-idee a.btn{margin-top:4px;text-align:center}
 .tc-actions{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 10px}.tc-attente{display:inline-block;width:18px;height:18px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:tcr 1s linear infinite;vertical-align:-3px;margin-right:8px}@keyframes tcr{to{transform:rotate(360deg)}}
-@media (prefers-reduced-motion:reduce){.tc-attente{animation:none}}</style><nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap"><h1>Trouver une idée de cadeau avec l'IA</h1><p>Vous avez tiré un nom et vous séchez ? Décrivez la personne en quelques clics : l'assistant vous propose 6 idées qui tiennent dans votre budget.</p></div></header>
+@media (prefers-reduced-motion:reduce){.tc-attente{animation:none}}</style><nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap"><h1>Trouver une idée de cadeau avec l'IA</h1><p>Vous avez tiré un nom et vous séchez ? Décrivez la personne en quelques clics : l'assistant vous propose 6 idées qui tiennent dans votre budget.</p></div></header>
 <main class="wrap">
 <section class="carte tc-form" id="tc">
 <label for="tc-pour">Pour qui ? <span class="tc-opt">(prénom facultatif)</span></label><input id="tc-pour" maxlength="40" placeholder="Par exemple : Léa" autocomplete="off">

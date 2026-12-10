@@ -269,6 +269,7 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 nav.top{background:var(--pin);border-bottom:1px solid rgba(255,255,255,.12)}
 nav.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:12px;padding-bottom:12px}
 nav.top a{color:#fff;text-decoration:none;font:800 19px "Bricolage Grotesque",sans-serif}
+nav.top .marque{display:inline-flex;align-items:center;gap:8px}nav.top .marque img{border-radius:7px;flex:none}
 nav.top a.cta{font:700 15px "Atkinson Hyperlegible",sans-serif;background:var(--baie);padding:8px 14px;border-radius:10px}
 article h1{font:800 clamp(30px,6vw,44px)/1.1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.01em}
 article h2{font:800 24px/1.25 "Bricolage Grotesque",sans-serif;margin:32px 0 10px}
@@ -337,7 +338,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261207" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a href="/">🎁 Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><h1>Pile ou face en ligne</h1><p>Une décision à prendre à deux ? Lancez la pièce : pile ou face, une chance sur deux, en un clic. Le compteur garde la trace des lancers.</p><div class="oh"><div class="piece" id="pp" aria-hidden="true">?</div><button class="go" id="pgo" type="button">Lancer la pièce</button><p class="res" id="pres" aria-live="polite"></p><p class="hist" id="phist"></p></div><h2>Pile ou face, comment ça marche ?</h2>
+<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><main class="wrap"><article><h1>Pile ou face en ligne</h1><p>Une décision à prendre à deux ? Lancez la pièce : pile ou face, une chance sur deux, en un clic. Le compteur garde la trace des lancers.</p><div class="oh"><div class="piece" id="pp" aria-hidden="true">?</div><button class="go" id="pgo" type="button">Lancer la pièce</button><p class="res" id="pres" aria-live="polite"></p><p class="hist" id="phist"></p></div><h2>Pile ou face, comment ça marche ?</h2>
 <p>Cliquez sur « Lancer la pièce » : le résultat est tiré par le générateur aléatoire de votre navigateur, avec exactement une chance sur deux pour pile et pour face. Le compteur affiche le nombre de lancers depuis l'ouverture de la page.</p>
 <h2>Pourquoi le compteur n'est-il pas à 50/50 ?</h2>
 <p>Sur quelques lancers, il est normal d'avoir des séries : 4 piles de suite arrivent environ une fois sur 16. Plus vous lancez, plus la proportion se rapproche de la moitié. C'est la loi des grands nombres, et c'est justement le signe d'un vrai hasard.</p>

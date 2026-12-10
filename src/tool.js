@@ -205,7 +205,7 @@ function afficherRes(o){
   var g=$("grille");g.innerHTML="";
   (IDEES[o.b]||IDEES[Object.keys(IDEES).map(Number).sort(function(a,c){return a-c}).reduce(function(k,x){return x<=(parseInt(o.b,10)||20)?x:k},5)]).forEach(function(x){
     var a=document.createElement("div");a.className="idee";
-    a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir les idées</a>';
+    a.innerHTML='<b>'+x[0]+'</b><span>'+x[1]+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Voir sur Amazon</a>';
     g.appendChild(a);
   });
   (function(){var nb0=parseInt(o.b,10)||20,L=PARTENAIRES.filter(function(x){return x.on&&x.lien&&nb0>=x.min});var pz=$("r-parts");if(!L.length||o.t==="ange"){if(pz)pz.remove();return}if(!pz){pz=document.createElement("div");pz.id="r-parts";g.parentNode.insertBefore(pz,g.nextSibling)}
