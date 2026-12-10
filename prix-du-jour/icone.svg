@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="0" fill="#123d34"/>
+<g transform="rotate(-18 256 256)"><path d="M150 150h170l92 106-92 106H150a24 24 0 0 1-24-24V174a24 24 0 0 1 24-24z" fill="#e9b949"/>
+<circle cx="340" cy="256" r="20" fill="#123d34"/>
+<text x="218" y="318" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="190" fill="#123d34">?</text></g>
+<path d="M392 96l14 30 32 4-24 22 6 32-28-16-28 16 6-32-24-22 32-4z" fill="#fff"/></svg>

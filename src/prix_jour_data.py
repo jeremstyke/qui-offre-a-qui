@@ -1,0 +1,38 @@
+# Le Prix du jour (10 déc 2026) : produits et prix de référence, vérifiés sur des sources officielles ou des relevés publiés.
+# p = prix en centimes TTC ; s = source courte affichée au joueur ; a = mots-clés Amazon (objets seulement) ou None.
+# Quand un prix change, corriger ici ET redéployer la fonction prix-jour (build.py écrit backend/prix-jour/index.ts).
+RELEVE = "décembre 2026"
+PRODUITS = [
+    dict(n="Console PS5 (avec lecteur)", e="🎮", p=64999, s="prix conseillé Sony depuis avril 2026", a="PS5 console lecteur"),
+    dict(n="Console PS5 Digital Edition", e="🕹️", p=59999, s="prix conseillé Sony depuis avril 2026", a="PS5 digital edition"),
+    dict(n="Console PS5 Pro", e="🎮", p=89999, s="prix conseillé Sony depuis avril 2026", a="PS5 Pro"),
+    dict(n="PlayStation Portal", e="📺", p=24999, s="prix conseillé Sony depuis avril 2026", a="PlayStation Portal"),
+    dict(n="Nintendo Switch 2 (console seule)", e="🎮", p=49999, s="prix conseillé Nintendo depuis septembre 2026", a="Nintendo Switch 2"),
+    dict(n="Xbox Series X", e="🎮", p=79999, s="prix conseillé Microsoft depuis août 2026", a="Xbox Series X"),
+    dict(n="iPhone 17 (256 Go)", e="📱", p=96900, s="prix Apple France", a="iPhone 17 256 Go"),
+    dict(n="iPhone 17 Pro (256 Go)", e="📱", p=132900, s="prix Apple France", a="iPhone 17 Pro"),
+    dict(n="iPhone 17 Pro Max (2 To)", e="📱", p=247900, s="prix Apple France", a="iPhone 17 Pro Max"),
+    dict(n="AirPods Pro 3", e="🎧", p=24900, s="prix Apple France", a="AirPods Pro 3"),
+    dict(n="Robot Thermomix TM7", e="🍲", p=159900, s="prix Vorwerk France", a=None),
+    dict(n="LEGO Titanic (9 090 pièces)", e="🚢", p=67999, s="prix conseillé LEGO", a="LEGO Titanic 10294"),
+    dict(n="Timbre vert (lettre de 20 g)", e="✉️", p=152, s="tarif La Poste 2026", a=None),
+    dict(n="Lettre Services Plus (20 g)", e="📮", p=347, s="tarif La Poste 2026", a=None),
+    dict(n="Passeport adulte (timbre fiscal)", e="🛂", p=8600, s="service-public.gouv.fr", a=None),
+    dict(n="Passeport pour un ado de 15 à 17 ans", e="🛂", p=4200, s="service-public.gouv.fr", a=None),
+    dict(n="Netflix Standard avec pub (1 mois)", e="🍿", p=799, s="tarif Netflix France", a=None),
+    dict(n="Netflix Standard (1 mois)", e="🍿", p=1499, s="tarif Netflix France", a=None),
+    dict(n="Netflix Premium (1 mois)", e="🍿", p=2199, s="tarif Netflix France", a=None),
+    dict(n="Spotify Premium Personnel (1 mois)", e="🎵", p=1214, s="tarif Spotify France", a=None),
+    dict(n="Spotify Premium Étudiants (1 mois)", e="🎵", p=707, s="tarif Spotify France", a=None),
+    dict(n="Amazon Prime (1 an)", e="📦", p=6990, s="tarif Amazon France", a=None),
+    dict(n="Amazon Prime (1 mois)", e="📦", p=699, s="tarif Amazon France", a=None),
+    dict(n="Ticket de métro à Paris", e="🚇", p=255, s="tarif Île-de-France Mobilités 2026", a=None),
+    dict(n="Ticket bus-tram en Île-de-France", e="🚌", p=205, s="tarif Île-de-France Mobilités 2026", a=None),
+    dict(n="Passe Navigo Mois (toutes zones)", e="🚆", p=9080, s="tarif Île-de-France Mobilités 2026", a=None),
+    dict(n="Passe Navigo Semaine", e="🚆", p=3240, s="tarif Île-de-France Mobilités 2026", a=None),
+    dict(n="Forfait Navigo Jour", e="🚆", p=1230, s="tarif Île-de-France Mobilités 2026", a=None),
+    dict(n="Paris Visite 1 jour (adulte)", e="🗼", p=3060, s="tarif Île-de-France Mobilités 2026", a=None),
+    dict(n="Tour Eiffel, 2e étage par l'escalier (adulte)", e="🗼", p=1480, s="tarif officiel tour Eiffel 2026", a=None),
+    dict(n="Entrée au Louvre (résident européen)", e="🖼️", p=2200, s="tarif officiel du Louvre 2026", a=None),
+    dict(n="Entrée au Louvre (visiteur hors Europe)", e="🖼️", p=3200, s="tarif officiel du Louvre 2026", a=None),
+]
