@@ -766,4 +766,57 @@ PAGES = [
 <h3>Quelle idée de dernière minute pour ses 30 ans ?</h3>
 <p>Une carte cadeau dans sa boutique ou son activité préférée, accompagnée d'un mot personnel, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose aussi des idées immédiates.</p>
 """},
+{
+"slug": "secret-santa-avec-exclusions",
+"title": "Secret Santa avec exclusions : couples, familles, l'an dernier",
+"desc": "Secret Santa en ligne avec exclusions : exclure couples et foyers, éviter de retomber sur la même personne que l'an dernier. Gratuit et sans compte.",
+"date": "2026-12-13",
+"body": """
+<p>Dans un Secret Santa, tout le monde a déjà vécu la scène : deux conjoints qui se tirent l'un l'autre, une sœur qui retombe sur son frère pour la troisième année, ou un collègue qui offre à son propre chef de service. Les exclusions servent à éviter tout ça. Elles disent au tirage au sort quelles personnes ne doivent pas se tirer, sans que personne n'ait à tricher ni à refaire les papiers dans le chapeau.</p>
+<p>Voici comment s'en servir, quand elles sont utiles, et les pièges à éviter pour que le tirage reste possible.</p>
+<h2>À quoi sert une exclusion dans un Secret Santa ?</h2>
+<p>Une exclusion est une règle simple : « A et B ne se tirent pas ». Le tirage au sort cherche alors une répartition où chacun offre un cadeau à une seule personne, reçoit un seul cadeau, et où aucune paire exclue n'apparaît. Sur Qui offre à qui, une exclusion compte dans les deux sens : A ne peut pas tomber sur B, et B ne peut pas tomber sur A.</p>
+<p>Le grand avantage par rapport aux papiers dans un bol, c'est que le résultat reste secret. Avec des papiers, l'organisateur doit souvent regarder et recommencer en douce quand un couple se tire. En ligne, le tirage se fait sur le serveur et chaque participant ne voit que son propre nom, sur son lien privé ou dans son e-mail. L'organisateur peut donc jouer sans connaître le résultat.</p>
+<h2>Les cas où les exclusions sont vraiment utiles</h2>
+<h3>Les couples</h3>
+<p>C'est le cas le plus courant. Un couple s'offre déjà des cadeaux à Noël : s'il se tire au Secret Santa, il fait un cadeau de plus à la même personne et personne d'autre ne reçoit la surprise d'un membre de cette moitié de la famille. Ajoutez une exclusion par couple, et le jeu mélange vraiment les foyers.</p>
+<h3>Les personnes d'un même foyer</h3>
+<p>Dans une grande famille, on préfère souvent que les parents et les enfants qui vivent sous le même toit ne se tirent pas entre eux. Pour un foyer de trois personnes, il faut trois exclusions : parent 1 et parent 2, parent 1 et l'enfant, parent 2 et l'enfant.</p>
+<h3>Ceux qui se sont tirés l'an dernier</h3>
+<p>Retomber sur la même personne deux années de suite casse un peu le jeu. Vous pouvez ajouter une exclusion pour chaque paire de l'an dernier, mais c'est long et il faut se souvenir des résultats. Sur Qui offre à qui, le bouton pour refaire un tirage existant s'en charge tout seul : il reprend les mêmes personnes et évite les paires du tirage précédent, sans que personne ne les ait vues.</p>
+<h3>Entre collègues</h3>
+<p>Au travail, certains préfèrent éviter qu'un manager offre à quelqu'un de son équipe, ou que deux personnes très proches se tirent. Une ou deux exclusions suffisent, inutile d'en mettre partout.</p>
+<h2>Faire un Secret Santa avec exclusions en 2 minutes</h2>
+<ol>
+<li><strong>Choisissez l'occasion</strong>, le nom de l'échange, le budget et la date. Ces informations s'affichent pour chaque participant.</li>
+<li><strong>Ajoutez les prénoms</strong> de tous les participants, organisateur compris s'il joue. Une adresse e-mail est facultative : sans e-mail, vous recevez un lien privé à envoyer par WhatsApp ou SMS.</li>
+<li><strong>Ajoutez les exclusions</strong> : choisissez deux personnes qui ne doivent pas se tirer, puis recommencez pour chaque paire.</li>
+<li><strong>Lancez le tirage.</strong> Chacun reçoit le prénom de la personne à qui il offre, et personne d'autre ne le connaît.</li>
+</ol>
+<p>Tout se fait sur <a href="/">la page d'accueil de Qui offre à qui</a>, gratuitement et sans créer de compte.</p>
+<h2>Attention : trop d'exclusions rendent le tirage impossible</h2>
+<p>Chaque exclusion retire des possibilités. Si vous en ajoutez trop, il n'existe plus aucune répartition qui respecte toutes les règles. Quelques repères :</p>
+<ul>
+<li><strong>À 3 personnes, aucune exclusion n'est possible.</strong> Si A et B ne peuvent pas se tirer, ils devraient tous les deux offrir à C, ce qui est interdit. Ajoutez une 4e personne.</li>
+<li><strong>Un grand foyer dans un petit groupe pose problème.</strong> Si 4 personnes d'un même foyer s'excluent entre elles dans un groupe de 6, elles doivent toutes offrir aux 2 autres : impossible. Gardez chaque foyer plus petit que la moitié du groupe.</li>
+<li><strong>Une personne exclue de presque tout le monde</strong> n'a plus qu'une ou deux personnes possibles, ce qui rend le tirage très prévisible. Le secret en souffre.</li>
+</ul>
+<p>Si le tirage est impossible, le site vous le dit avant de lancer quoi que ce soit : retirez une exclusion ou ajoutez une personne.</p>
+<h2>Exclusions ou deux tirages séparés ?</h2>
+<p>Quand une famille compte deux branches qui se voient peu, ou un groupe d'enfants et un groupe d'adultes avec des budgets très différents, deux tirages séparés sont souvent plus simples que des dizaines d'exclusions. Un tirage pour les adultes avec un budget de 20 à 30 €, un autre pour les enfants avec un budget plus petit, et chacun s'y retrouve.</p>
+<p>À l'inverse, pour un seul groupe où quelques paires posent problème, les exclusions sont la bonne solution : un seul tirage, une seule date, et tout le monde reste mélangé.</p>
+<h2>Après le tirage : des idées pour chaque budget</h2>
+<p>Une fois le tirage fait, chacun peut noter ses envies depuis son lien privé : la personne qui lui offre un cadeau les verra. Pour trouver vite, voyez nos idées <a href="/idee-cadeau-20-euros/">à 20 €</a> ou <a href="/idee-cadeau-30-euros/">à 30 €</a>, ou décrivez la personne à notre <a href="/trouver-un-cadeau/">assistant cadeaux</a>, qui propose 6 idées sur mesure.</p>
+<div class="idees">
+""" + idee("Coffret de thés ou de cafés", "Un cadeau qui plaît à presque tout le monde, quel que soit le lien", "coffret the cafe cadeau") + idee("Jeu de cartes d'ambiance", "Parfait pour finir la soirée de Noël tous ensemble", "jeu de cartes ambiance famille") + idee("Plaid tout doux", "Le cadeau sûr pour un cousin qu'on connaît peu", "plaid doux") + """
+</div>
+<p>Pour une grande famille, notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a> donne aussi des idées de budget et de règles du jeu.</p>
+<h2>Questions fréquentes</h2>
+<h3>Une exclusion marche-t-elle dans les deux sens ?</h3>
+<p>Oui. Sur Qui offre à qui, si vous excluez A et B, A ne peut pas offrir à B et B ne peut pas offrir à A. Une seule exclusion suffit par paire.</p>
+<h3>Combien d'exclusions peut-on mettre ?</h3>
+<p>Autant que le groupe le permet. Plus le groupe est grand, plus vous pouvez en ajouter. Si une combinaison rend le tirage impossible, le site vous prévient avant le tirage.</p>
+<h3>Comment éviter de retomber sur la même personne que l'an dernier ?</h3>
+<p>Refaites votre tirage de l'an dernier depuis votre lien de suivi : le site reprend les mêmes participants et évite les paires précédentes, sans les montrer à personne. Sinon, ajoutez une exclusion pour chaque paire dont vous vous souvenez.</p>
+"""},
 ]

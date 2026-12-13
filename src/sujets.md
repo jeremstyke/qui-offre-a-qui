@@ -2,7 +2,7 @@
 # Format : - [ ] organiser-secret-santa-au-travail/ | secret santa entre collègues | organiser au bureau ou en télétravail : budget, date, tirage en ligne, règles, inclure les absents (PRIORITAIRE avant Noël, demande de Jeremy du 8 déc)
 - [ ] secret-santa-en-ligne-gratuit/ | secret santa en ligne | comment faire un Secret Santa en ligne gratuit en 2 minutes, pas à pas, avec captures du site, sans compte, par e-mail ou WhatsApp (PRIORITAIRE avant Noël)
 - [ ] tirage-au-sort-noel-famille/ | tirage au sort noel famille | grande famille, enfants, couples exclus, plusieurs foyers, budget unique (PRIORITAIRE avant Noël)
-- [ ] secret-santa-avec-exclusions/ | secret santa en ligne avec exclusion | exclure les couples, éviter de retomber sur la même personne que l'an dernier (PRIORITAIRE avant Noël)
+- [x] secret-santa-avec-exclusions/ (13 déc 2026) | secret santa en ligne avec exclusion | exclure les couples, éviter de retomber sur la même personne que l'an dernier (PRIORITAIRE avant Noël)
 - [ ] secret-santa-derniere-minute/ | secret santa dernière minute | organiser un tirage à quelques jours de Noël : délais, cadeaux livrés vite, bons et expériences (PRIORITAIRE avant Noël)
 - [ ] slug/ | requête visée | angle
 - [x] theme-secret-santa/ | idée thème secret santa | 20 thèmes (publié le 28 nov, mots-clés peu concurrentiels)
