@@ -51,5 +51,5 @@ idee-cadeau-femme-30-ans | =idee-cadeau-secret-santa-femme | 0
 secret-santa-avec-exclusions | christmas gifts | 0
 secret-santa-en-ligne-gratuit | =secret-santa-avec-exclusions | 0
 idee-cadeau-homme-30-ans | =idee-cadeau-secret-santa-homme | 0
-cadeau-fait-maison-secret-santa | homemade christmas cookies jar gift | 0
-secret-santa-classe | children classroom christmas | 0
+cadeau-fait-maison-secret-santa | christmas cookies | 0
+secret-santa-classe | colored pencils | 0
