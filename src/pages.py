@@ -1052,4 +1052,129 @@ PAGES = [
 <h3>Que faire si un élève oublie son cadeau ?</h3>
 <p>Prévoyez un ou deux petits cadeaux de réserve, gardés par l'enseignant ou un parent. Ainsi, aucun enfant ne repart sans rien le jour de l'échange.</p>
 """},
+{
+"slug": "idee-cadeau-femme-40-ans",
+"title": "Idée cadeau femme 40 ans : idées par budget et par profil",
+"desc": "Idées de cadeaux pour une femme de 40 à 49 ans : par budget (moins de 20 €, 50 €, 100 € et plus) et par profil, active, cocooning, gourmande ou curieuse.",
+"date": "2026-12-14",
+"body": """
+<p>À 40 ans, beaucoup de femmes ont un emploi du temps chargé entre le travail, la maison et parfois des enfants, et peu de temps pour elles. Le cadeau qui touche est souvent celui qui lui rend ce temps ou qui l'accompagne dans ce qu'elle aime vraiment : une passion mise de côté, un rituel du soir, une sortie qu'elle repousse. Voici nos idées classées par budget et par profil, pour un anniversaire comme pour Noël.</p>
+<p>Besoin d'aller vite ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez-la, indiquez le budget, c'est gratuit et sans compte.</p>
+<h2>Trois questions avant de choisir</h2>
+<ul>
+<li><strong>Qu'est-ce qu'elle ne s'offre jamais ?</strong> Un bon soin, un livre qu'elle note sans l'acheter, un moment seule. C'est souvent là que se cache le meilleur cadeau.</li>
+<li><strong>Quelle passion a-t-elle mise de côté ?</strong> La danse, la peinture, la course, la photo : un cadeau qui l'aide à s'y remettre a plus de sens qu'un objet de plus.</li>
+<li><strong>Objet ou moment ?</strong> À cet âge, beaucoup ont déjà l'essentiel. Une expérience à vivre, seule ou à deux, laisse souvent un meilleur souvenir.</li>
+</ul>
+<h2>Cadeaux à moins de 20 €</h2>
+<p>Pour une collègue, une amie dans un échange de cadeaux ou un petit plus à côté d'un cadeau commun.</p>
+<div class="idees">
+""" + idee("Coffret de thés ou d'infusions", "Pour une vraie pause dans la journée", "coffret the infusion cadeau") + idee("Carnet de notes élégant", "Pour ses listes, ses idées ou son journal", "carnet de notes cuir femme") + idee("Bougie parfumée", "Le rituel cocooning du soir", "bougie parfumee cire de soja") + idee("Livre de poche d'une autrice qu'elle aime", "Un roman pour les vacances ou le soir", "roman poche best seller") + """
+</div>
+<h2>Cadeaux entre 20 et 50 €</h2>
+<div class="idees">
+""" + idee("Coffret de soins pour le visage", "Pour celle qui prend soin d'elle sans y passer des heures", "coffret soin visage femme") + idee("Plaid doux", "Pour les soirées canapé", "plaid doux grande taille") + idee("Beau livre de cuisine", "Pour la gourmande qui aime recevoir", "livre de cuisine chef") + idee("Kit de peinture ou d'aquarelle", "Pour reprendre une passion créative", "kit aquarelle adulte") + """
+</div>
+<h2>Cadeaux entre 50 et 100 €</h2>
+<div class="idees">
+""" + idee("Liseuse", "Des centaines de livres dans un sac à main", "liseuse") + idee("Diffuseur d'huiles essentielles", "Pour une maison qui sent bon", "diffuseur huiles essentielles") + idee("Sac de voyage pour le week-end", "Pour les escapades à deux ou entre amies", "sac week end femme") + idee("Coffret de vins ou de champagne", "À partager pour fêter ses 40 ans", "coffret champagne") + """
+</div>
+<h2>Cadeaux à plus de 100 €</h2>
+<p>Pour un cadeau à plusieurs, pour une compagne ou pour marquer les 40 ans. À plusieurs, visez ce qu'elle ne s'achèterait jamais elle-même.</p>
+<div class="idees">
+""" + idee("Montre connectée", "Sommeil, pas, sport : un compagnon de tous les jours", "montre connectee femme") + idee("Machine à café avec broyeur", "Pour les amatrices de bon café", "machine a cafe broyeur") + idee("Appareil photo compact", "Pour garder de vrais souvenirs de famille et de voyage", "appareil photo compact") + idee("Casque à réduction de bruit", "Pour lire, travailler ou voyager au calme", "casque reduction de bruit") + """
+</div>
+<h2>Par profil</h2>
+<h3>L'active et sportive</h3>
+<p>Elle court, marche, nage ou fait du yoga. Un tapis de yoga de qualité, une gourde isotherme, des écouteurs de sport ou une séance avec un coach lui serviront vraiment. Évitez les vêtements de sport si vous ne connaissez pas ses tailles.</p>
+<div class="idees">
+""" + idee("Tapis de yoga épais", "Confortable pour les genoux et le dos", "tapis de yoga epais") + idee("Gourde isotherme", "Froid le jour, chaud le soir", "gourde isotherme inox") + """
+</div>
+<h3>La cocooning</h3>
+<p>Elle aime son chez-elle et ses soirées au calme. Plaid, bougie, belle tasse, coffret de thés ou pyjama doux : des objets qu'elle utilisera chaque soir de l'hiver.</p>
+<h3>La gourmande</h3>
+<p>Elle aime cuisiner ou découvrir de bonnes adresses. Un cours de cuisine, un coffret d'épicerie fine, un dîner dans un restaurant qu'elle repère depuis longtemps.</p>
+<h3>La curieuse</h3>
+<p>Expositions, livres, voyages, podcasts. Un abonnement à un magazine, des places pour un spectacle ou une liseuse avec quelques livres déjà choisis.</p>
+<h3>Celle qui a déjà tout</h3>
+<p>Offrez du temps : un massage, une journée au spa, un week-end organisé à votre charge, ou une soirée où vous gardez les enfants. C'est souvent le cadeau qui la touche le plus.</p>
+<h2>Anniversaire des 40 ans ou Noël : ce qui change</h2>
+<p>Pour ses 40 ans, le cadeau peut être plus marquant : c'est un anniversaire rond, on le fête souvent avec les proches, et un cadeau commun a toute sa place. Un week-end surprise, une expérience qu'elle évoque depuis des années, un bijou simple qu'elle portera longtemps ou un album photo qui retrace ses dix dernières années fonctionnent très bien. Pensez aussi à faire écrire un mot à chacun des invités : c'est gratuit et c'est souvent ce qu'on garde.</p>
+<p>À Noël, le cadeau est plus léger, surtout dans un échange de cadeaux où le budget est fixé. Restez dans le budget prévu, misez sur l'utile ou le plaisir immédiat (un livre, un soin, une gourmandise), et gardez les grandes idées pour son anniversaire. Si vous ne la connaissez pas bien, un cadeau cocooning ou gourmand est le choix le plus sûr.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Les cadeaux qui rappellent l'âge</strong> de façon moqueuse : l'humour sur la quarantaine fait rarement rire la personne concernée.</li>
+<li><strong>Les produits « anti-âge »</strong> offerts sans qu'elle les demande : le message peut blesser.</li>
+<li><strong>L'appareil ménager</strong> pour un anniversaire, sauf s'il vous l'a demandé expressément.</li>
+</ul>
+<h2>Un cadeau commun pour ses 40 ans</h2>
+<p>Pour un gros cadeau, organisez une cagnotte entre amis ou en famille. Et si à Noël chacun ne doit offrir qu'un cadeau, un tirage au sort sur <a href="/">Qui offre à qui</a> désigne qui offre à qui en 2 minutes, gratuitement et sans compte. Nos idées <a href="/idee-cadeau-femme-30-ans/">pour une femme de 30 ans</a>, <a href="/idee-cadeau-secret-santa-femme/">Secret Santa pour une femme</a> et notre sélection <a href="/idee-cadeau-50-euros/">à 50 €</a> complètent cette liste.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau offrir à une femme de 40 ans qui a déjà tout ?</h3>
+<p>Du temps et des moments : un massage, une journée au spa, un week-end, un spectacle. Ou un consommable de qualité qu'elle ne s'achète pas : bon champagne, coffret de thés rares, chocolat fin.</p>
+<h3>Quel budget pour les 40 ans d'une amie ?</h3>
+<p>Entre amies, 20 à 50 € par personne est courant. À plusieurs, une cagnotte permet de viser un cadeau marquant, souvent autour de 100 à 200 € pour un anniversaire rond.</p>
+<h3>Quelle idée de dernière minute pour une femme de 40 ans ?</h3>
+<p>Une carte cadeau pour un soin ou une boutique qu'elle aime, avec un mot écrit à la main, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose aussi des idées immédiates.</p>
+"""},
+{
+"slug": "idee-cadeau-homme-40-ans",
+"title": "Idée cadeau homme 40 ans : idées par budget et par profil",
+"desc": "Idées de cadeaux pour un homme de 40 à 49 ans : par budget (moins de 20 €, 50 €, 100 € et plus) et par profil, sportif, épicurien, bricoleur ou passionné.",
+"date": "2026-12-14",
+"body": """
+<p>Un homme de 40 ans a souvent déjà ce qu'il lui faut, et il achète vite ce qui lui manque. Le cadeau qui marque est donc rarement un objet de base : c'est la version haut de gamme d'un objet qu'il utilise tous les jours, un moment pour sa passion, ou une expérience qu'il n'aurait jamais réservée seul. Voici nos idées par budget et par profil, pour un anniversaire comme pour Noël.</p>
+<p>Pas d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez-le, indiquez le budget, c'est gratuit et sans compte.</p>
+<h2>La bonne méthode à 40 ans : monter en gamme</h2>
+<p>Regardez ce qu'il utilise chaque jour : son portefeuille, ses couteaux de cuisine, son sac, son casque, sa cafetière. Remplacer un objet fatigué par un très bon modèle est presque toujours apprécié, parce qu'il ne se l'offre pas lui-même. Pour le reste, misez sur ses passions plutôt que sur les rayons « cadeau homme ».</p>
+<h2>Cadeaux à moins de 20 €</h2>
+<div class="idees">
+""" + idee("Coffret de cafés de spécialité", "Pour découvrir d'autres origines", "coffret cafe grain degustation") + idee("Jeu de société entre amis", "Pour les soirées qui s'éternisent", "jeu de societe adulte") + idee("Couteau de poche", "Pique-nique, randonnée, bricolage", "couteau de poche") + idee("Livre sur son sujet favori", "Histoire, sport, voyage, cuisine", "livre histoire passion") + """
+</div>
+<h2>Cadeaux entre 20 et 50 €</h2>
+<div class="idees">
+""" + idee("Thermomètre de cuisson connecté", "Pour réussir les viandes au barbecue comme au four", "thermometre cuisson sans fil") + idee("Coffret de whisky ou de rhum en mignonnettes", "Une dégustation à partager", "coffret degustation whisky") + idee("Portefeuille en cuir de qualité", "L'objet du quotidien qu'il ne change jamais", "portefeuille cuir homme") + idee("Lampe torche rechargeable puissante", "Pour la maison, la voiture et le camping", "lampe torche rechargeable") + """
+</div>
+<h2>Cadeaux entre 50 et 100 €</h2>
+<div class="idees">
+""" + idee("Couteau de chef de bonne marque", "Pour celui qui cuisine le week-end", "couteau de chef japonais") + idee("Enceinte Bluetooth", "Pour le salon, le jardin et les apéros", "enceinte bluetooth") + idee("Sac en cuir pour ordinateur", "Pour le travail, plus élégant qu'un sac à dos", "sacoche cuir ordinateur homme") + idee("Perceuse-visseuse sans fil", "Pour le bricoleur qui en a assez d'emprunter celle du voisin", "perceuse visseuse sans fil") + """
+</div>
+<h2>Cadeaux à plus de 100 €</h2>
+<p>Pour un cadeau à plusieurs, pour un compagnon ou pour les 40 ans. À plusieurs, chacun donne un peu et on vise l'objet ou l'expérience qu'il n'aurait jamais offert à lui-même.</p>
+<div class="idees">
+""" + idee("Montre connectée sport", "Course, vélo, sommeil : portée tous les jours", "montre connectee sport homme") + idee("Casque à réduction de bruit", "Pour les trajets, le télétravail et les voyages", "casque reduction de bruit") + idee("Barbecue ou plancha de qualité", "Pour celui qui aime recevoir", "plancha gaz") + idee("Drone avec caméra", "Pour filmer les vacances et les balades", "drone camera") + """
+</div>
+<h2>Par profil</h2>
+<h3>Le sportif</h3>
+<p>Vélo, course, foot entre amis, salle : un pistolet de massage, une montre de sport, un bon sac ou des places pour un match de son équipe lui feront plaisir. Pour le matériel technique, demandez discrètement à un proche ce qu'il utilise déjà.</p>
+<div class="idees">
+""" + idee("Pistolet de massage", "Pour récupérer après l'effort", "pistolet de massage") + idee("Sac de sport", "Chaussures et affaires séparées", "sac de sport homme") + """
+</div>
+<h3>L'épicurien</h3>
+<p>Il aime bien manger, bien boire et recevoir. Un cours de cuisine, une dégustation de vins, un coffret d'épicerie fine ou un dîner dans un bon restaurant.</p>
+<h3>Le bricoleur</h3>
+<p>Maison, jardin, voiture : un coffret d'outils de qualité, un niveau laser, une lampe de travail ou un établi pliable. Vérifiez qu'il n'a pas déjà le même outil.</p>
+<h3>Le passionné</h3>
+<p>Musique, photo, jeux vidéo, modélisme, histoire. Un accessoire pour son loisir, un beau livre sur son sujet ou des places pour un concert du groupe de ses 20 ans.</p>
+<h3>Celui qui a déjà tout</h3>
+<p>Une expérience : stage de pilotage, baptême de l'air, week-end entre amis, saut en parachute s'il en rêve. Ou un objet de très bonne qualité qui remplace un vieux qu'il garde par habitude.</p>
+<h2>Anniversaire des 40 ans ou Noël : ce qui change</h2>
+<p>Pour ses 40 ans, on peut viser plus grand : c'est un cap, on le fête souvent avec les amis et la famille, et un cadeau commun permet d'offrir une vraie expérience. Une journée de pilotage, un week-end dans une ville qu'il rêve de voir, des places pour l'équipe ou le groupe de sa jeunesse, ou une montre qu'il gardera longtemps. Une vidéo de messages de ses proches ou un livre de souvenirs ajoute une touche personnelle qui ne coûte presque rien.</p>
+<p>À Noël, surtout dans un échange de cadeaux entre collègues ou en famille, restez dans le budget fixé et visez l'utile ou le plaisir simple : un bon café, un jeu à partager, un outil de qualité, un livre. Gardez les idées ambitieuses pour son anniversaire. S'il est difficile à cerner, un consommable haut de gamme reste la valeur sûre.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Les blagues sur la « crise de la quarantaine »</strong> : drôles pour le groupe, beaucoup moins pour lui.</li>
+<li><strong>Le gadget « spécial homme »</strong> sans lien avec ses goûts.</li>
+<li><strong>Les vêtements et le parfum</strong> choisis au hasard : trop personnels sans connaître ses goûts exacts.</li>
+</ul>
+<h2>Un cadeau commun pour ses 40 ans</h2>
+<p>Pour un gros cadeau, la cagnotte entre amis reste la solution la plus simple. Et pour l'échange de cadeaux de Noël, le tirage au sort sur <a href="/">Qui offre à qui</a> désigne qui offre à qui en 2 minutes, gratuitement et sans compte. Voir aussi nos idées <a href="/idee-cadeau-homme-30-ans/">pour un homme de 30 ans</a>, <a href="/idee-cadeau-secret-santa-homme/">Secret Santa pour un homme</a> et notre sélection <a href="/idee-cadeau-100-euros/">à 100 €</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau offrir à un homme de 40 ans qui a déjà tout ?</h3>
+<p>Une expérience (stage de pilotage, dégustation, week-end) ou la version haut de gamme d'un objet qu'il utilise chaque jour : couteau, portefeuille, casque, sac.</p>
+<h3>Quel budget pour les 40 ans d'un ami ?</h3>
+<p>Entre amis, 20 à 50 € par personne est courant. Pour un anniversaire rond, une cagnotte permet de viser un cadeau de 100 à 200 € ou une expérience.</p>
+<h3>Quelle idée de dernière minute pour un homme de 40 ans ?</h3>
+<p>Une expérience réservable en ligne, une carte cadeau dans son magasin préféré avec un mot personnel, ou des places de spectacle. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> donne aussi des idées immédiates.</p>
+"""},
 ]

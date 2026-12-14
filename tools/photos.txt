@@ -53,3 +53,5 @@ secret-santa-en-ligne-gratuit | =secret-santa-avec-exclusions | 0
 idee-cadeau-homme-30-ans | =idee-cadeau-secret-santa-homme | 0
 cadeau-fait-maison-secret-santa | christmas cookies | 0
 secret-santa-classe | colored pencils | 0
+idee-cadeau-femme-40-ans | =idee-cadeau-secret-santa-femme | 0
+idee-cadeau-homme-40-ans | =idee-cadeau-homme-30-ans | 0
