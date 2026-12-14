@@ -819,4 +819,126 @@ PAGES = [
 <h3>Comment éviter de retomber sur la même personne que l'an dernier ?</h3>
 <p>Refaites votre tirage de l'an dernier depuis votre lien de suivi : le site reprend les mêmes participants et évite les paires précédentes, sans les montrer à personne. Sinon, ajoutez une exclusion pour chaque paire dont vous vous souvenez.</p>
 """},
+{
+"slug": "secret-santa-en-ligne-gratuit",
+"title": "Secret Santa en ligne gratuit : le faire en 2 minutes",
+"desc": "Faire un Secret Santa en ligne gratuit, pas à pas : prénoms, budget, exclusions, puis chacun reçoit son résultat par e-mail ou par lien WhatsApp. Sans compte.",
+"date": "2026-12-14",
+"body": """
+<p>Un Secret Santa en ligne se fait en deux minutes : vous tapez les prénoms, vous lancez le tirage, et chaque participant découvre seul le prénom de la personne à qui il offre un cadeau. Personne d'autre ne voit le résultat, pas même l'organisateur. Sur Qui offre à qui, c'est gratuit, sans compte et sans application à installer.</p>
+<p>Voici la marche à suivre pas à pas, puis les petits réglages qui évitent les ratés : exclusions, budget, date et liste d'envies.</p>
+<h2>Pourquoi faire le tirage en ligne plutôt qu'avec des papiers ?</h2>
+<p>Les papiers dans un bol marchent bien quand tout le monde est dans la même pièce. Dès qu'un cousin habite loin, qu'une collègue est en télétravail ou que deux conjoints se tirent l'un l'autre, ça se complique. Il faut recommencer, souvent sous les yeux de tout le monde, et le secret en prend un coup.</p>
+<p>En ligne, le tirage se fait sur le serveur. Chacun reçoit son propre résultat, à distance, au moment où il le souhaite. Vous pouvez interdire certaines paires à l'avance, et l'organisateur participe comme les autres sans rien savoir.</p>
+<h2>Faire un Secret Santa en ligne, étape par étape</h2>
+<ol>
+<li><strong>Ouvrez <a href="/">la page d'accueil</a></strong> et choisissez l'occasion : Noël en famille, entre amis, entre collègues, Nouvel An ou autre.</li>
+<li><strong>Donnez un nom à l'échange</strong> (« Noël chez mamie », « Secret Santa du service compta ») : il s'affiche pour chaque participant, ce qui évite les confusions si quelqu'un joue dans deux groupes.</li>
+<li><strong>Indiquez le budget et la date</strong> de l'échange. Ce sont les deux informations que tout le monde oublie, autant les afficher dès le départ.</li>
+<li><strong>Ajoutez les prénoms</strong> de tous les participants, le vôtre compris si vous jouez. L'adresse e-mail est facultative.</li>
+<li><strong>Ajoutez les exclusions</strong> si besoin : deux personnes qui ne doivent pas se tirer, par exemple un couple.</li>
+<li><strong>Lancez le tirage.</strong> Les participants qui ont une adresse e-mail reçoivent leur résultat tout de suite. Pour les autres, vous obtenez un lien privé par personne, à envoyer par WhatsApp, SMS ou Messenger.</li>
+</ol>
+<p>C'est tout. Il n'y a ni compte à créer, ni mot de passe, ni application à télécharger.</p>
+<h2>E-mail ou lien WhatsApp : que choisir ?</h2>
+<p>Les deux gardent le secret. La différence tient surtout à votre groupe :</p>
+<table>
+<tr><th>Situation</th><th>Le plus simple</th></tr>
+<tr><td>Collègues, adresses professionnelles connues</td><td>E-mail : chacun reçoit son résultat sans rien faire</td></tr>
+<tr><td>Famille sur un groupe WhatsApp</td><td>Lien privé envoyé en message individuel à chacun</td></tr>
+<tr><td>Grands-parents sans e-mail</td><td>Lien envoyé par SMS, ou ouvert sur le téléphone d'un proche au moment voulu</td></tr>
+<tr><td>Groupe mélangé</td><td>E-mail pour ceux qui en ont un, lien pour les autres</td></tr>
+</table>
+<p>Une précaution avec les liens : envoyez chaque lien dans une conversation privée, jamais dans le groupe. Sinon, n'importe qui peut ouvrir le résultat d'un autre. Notre guide du <a href="/tirage-au-sort-secret-santa-whatsapp/">Secret Santa sur WhatsApp</a> détaille la méthode.</p>
+<h2>Les réglages qui évitent les ratés</h2>
+<h3>Les exclusions</h3>
+<p>Un couple qui se tire, c'est un cadeau de plus à la même personne et une surprise de moins pour le reste du groupe. Une exclusion par paire suffit, elle compte dans les deux sens. Attention à ne pas en mettre trop dans un petit groupe : à 3 participants, aucune exclusion n'est possible. Tout est expliqué dans notre page sur le <a href="/secret-santa-avec-exclusions/">Secret Santa avec exclusions</a>.</p>
+<h3>Le budget</h3>
+<p>Un montant clair évite le malaise du cadeau à 5 € face à celui à 50 €. Entre collègues, on voit souvent 10 à 20 €. En famille, 20 à 30 € est courant. Le plus important est que tout le monde soit d'accord avant le tirage.</p>
+<h3>La liste d'envies</h3>
+<p>Depuis son lien privé, chaque participant peut écrire quelques envies : la personne qui lui offre un cadeau les voit, sans savoir qui les a écrites autrement que par le prénom tiré. C'est le meilleur moyen d'éviter le troisième mug de l'année. Nos conseils pour la remplir sont sur la page <a href="/liste-envies-secret-santa/">liste d'envies Secret Santa</a>.</p>
+<h3>Le suivi de l'organisateur</h3>
+<p>L'organisateur voit qui a déjà ouvert son résultat, sans voir le résultat lui-même. Pratique pour relancer le cousin qui n'a pas regardé ses messages. Chaque participant peut aussi demander un rappel par e-mail quelques jours avant l'échange.</p>
+<h2>Les erreurs fréquentes</h2>
+<ul>
+<li><strong>Oublier de s'ajouter soi-même.</strong> Si vous jouez, votre prénom doit être dans la liste comme les autres.</li>
+<li><strong>Coller tous les liens dans le groupe.</strong> Le secret ne tient plus. Un lien, une conversation privée.</li>
+<li><strong>Fixer la date trop tard.</strong> À quelques jours de Noël, les livraisons ralentissent. Prévoyez le tirage au moins une à deux semaines avant l'échange.</li>
+<li><strong>Refaire le tirage en douce.</strong> Si quelqu'un se retire, mieux vaut relancer un tirage pour tout le monde que bricoler deux échanges à la main.</li>
+</ul>
+<h2>Une fois le tirage fait : trouver le cadeau</h2>
+<p>Le prénom en main, reste à trouver l'idée. Nos sélections par budget vont <a href="/idee-cadeau-10-euros/">de 10 €</a> à <a href="/idee-cadeau-50-euros/">50 €</a>, et notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure quand vous décrivez la personne.</p>
+<div class="idees">
+""" + idee("Coffret de chocolats fins", "Le cadeau qui plaît à presque tout le monde, quel que soit le budget", "coffret chocolat cadeau") + idee("Jeu de société d'ambiance", "Pour finir la soirée tous ensemble", "jeu de societe ambiance") + idee("Mug isotherme", "Utile au bureau comme à la maison", "mug isotherme") + """
+</div>
+<h2>Questions fréquentes</h2>
+<h3>Le Secret Santa en ligne est-il vraiment gratuit ?</h3>
+<p>Oui. Sur Qui offre à qui, le tirage, les e-mails, les liens privés, les exclusions et la liste d'envies sont gratuits, sans compte et sans limite de participants raisonnable pour une famille ou une équipe.</p>
+<h3>L'organisateur peut-il participer sans connaître le résultat ?</h3>
+<p>Oui. Le tirage se fait sur le serveur et l'organisateur ne voit que son propre résultat, comme tout le monde. Il voit seulement qui a ouvert le sien.</p>
+<h3>Faut-il l'adresse e-mail de tout le monde ?</h3>
+<p>Non. L'e-mail est facultatif : sans adresse, vous recevez un lien privé par personne, à envoyer par WhatsApp, SMS ou tout autre messagerie.</p>
+"""},
+{
+"slug": "idee-cadeau-homme-30-ans",
+"title": "Idée cadeau homme 30 ans : idées par budget et par profil",
+"desc": "Idées de cadeaux pour un homme de 30 à 39 ans : par budget (moins de 20 €, 50 €, 100 € et plus) et par profil, sportif, cuisinier, geek ou bricoleur. Sans cliché.",
+"date": "2026-12-14",
+"body": """
+<p>Pour un homme de 30 ans, le cadeau qui marche est celui qui sert à ce qu'il fait vraiment : sa passion du week-end, son nouveau logement, son trajet du matin. Partez de ses habitudes plutôt que des rayons « cadeau homme », qui alignent souvent les mêmes gadgets. Voici nos idées classées par budget et par profil, pour un anniversaire comme pour Noël.</p>
+<p>Pas le temps de chercher ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez-le, indiquez le budget, c'est gratuit et sans compte.</p>
+<h2>Avant de choisir : trois questions à vous poser</h2>
+<ul>
+<li><strong>Qu'est-ce qu'il fait le week-end ?</strong> Sport, cuisine, jeux vidéo, bricolage, sorties : un cadeau lié à une vraie activité sera utilisé.</li>
+<li><strong>Qu'est-ce qu'il repousse d'acheter ?</strong> À 30 ans, beaucoup d'hommes gardent un vieux casque, un sac abîmé ou des couteaux émoussés faute d'y penser. Remplacer l'objet fatigué par un bon modèle fait souvent mouche.</li>
+<li><strong>Un objet ou un moment ?</strong> S'il a déjà tout, une expérience (stage de pilotage, cours de cuisine, concert, escape game entre amis) laisse un meilleur souvenir qu'un objet de plus.</li>
+</ul>
+<h2>Cadeaux à moins de 20 €</h2>
+<p>Pour un collègue, un ami dans un échange de cadeaux ou un petit plus à côté d'un cadeau commun.</p>
+<div class="idees">
+""" + idee("Jeu de cartes ou petit jeu de société", "Pour les soirées entre amis", "jeu de cartes adulte soiree") + idee("Mug ou gourde isotherme", "Le café chaud jusqu'au bureau", "mug isotherme inox") + idee("Coffret d'épices ou de sauces piquantes", "Pour celui qui aime relever ses plats", "coffret sauces piquantes") + idee("Portefeuille porte-cartes fin", "Plus pratique qu'un gros portefeuille", "porte cartes homme cuir") + """
+</div>
+<h2>Cadeaux entre 20 et 50 €</h2>
+<div class="idees">
+""" + idee("Couteau de chef", "Pour celui qui cuisine plus qu'il ne le dit", "couteau de chef") + idee("Lampe frontale rechargeable", "Course du soir, camping, bricolage", "lampe frontale rechargeable") + idee("Coffret de bières ou de cafés de spécialité", "Une découverte à partager", "coffret biere artisanale") + idee("Livre sur sa passion", "Histoire du foot, cuisine, voyage, jeux vidéo", "beau livre passion homme") + """
+</div>
+<h2>Cadeaux entre 50 et 100 €</h2>
+<div class="idees">
+""" + idee("Écouteurs sans fil", "Pour les transports, le sport et les appels", "ecouteurs sans fil") + idee("Enceinte Bluetooth étanche", "De la douche au barbecue", "enceinte bluetooth etanche") + idee("Sac à dos de ville", "Ordinateur, gourde et affaires de sport au même endroit", "sac a dos ordinateur homme") + idee("Coffret d'outils de qualité", "Pour son premier vrai chez-lui", "coffret outils bricolage") + """
+</div>
+<h2>Cadeaux à plus de 100 €</h2>
+<p>Pour un cadeau à plusieurs, pour un compagnon ou pour marquer les 30 ans. À plusieurs, chacun participe un peu et on vise l'objet qu'il n'aurait jamais acheté seul.</p>
+<div class="idees">
+""" + idee("Montre connectée sport", "Course, vélo, sommeil : un objet porté tous les jours", "montre connectee sport homme") + idee("Machine à café avec broyeur", "Pour les amateurs de café en grain", "machine a cafe broyeur") + idee("Casque à réduction de bruit", "Pour le télétravail et les longs trajets", "casque reduction de bruit") + idee("Console de jeux portable", "Pour celui qui jouait plus avant d'avoir moins de temps", "console de jeux portable") + """
+</div>
+<h2>Par profil</h2>
+<h3>Le sportif</h3>
+<p>Il court, roule, nage ou va à la salle. Visez le matériel qui améliore sa pratique : ceinture porte-téléphone pour courir, sac de sport, pistolet de massage pour la récupération, rouleau de massage. Évitez les vêtements si vous ne connaissez pas ses tailles exactes.</p>
+<div class="idees">
+""" + idee("Pistolet de massage", "Pour la récupération après l'effort", "pistolet de massage") + idee("Ceinture de running", "Téléphone et clés sans rebond", "ceinture running telephone") + """
+</div>
+<h3>Le cuisinier</h3>
+<p>Il passe du temps aux fourneaux ou derrière le barbecue. Un bon couteau, une planche à découper épaisse, un thermomètre de cuisson ou un livre d'un chef qu'il admire lui serviront chaque semaine.</p>
+<h3>Le geek</h3>
+<p>Jeux vidéo, informatique, séries. Une manette, un clavier mécanique, un support pour son matériel, ou un abonnement à un service qu'il utilise déjà. Vérifiez la compatibilité avec sa console ou son ordinateur avant d'acheter.</p>
+<h3>Le bricoleur et jeune propriétaire</h3>
+<p>Premier appartement, première maison, premières étagères à monter. Une perceuse-visseuse sans fil, un coffret d'embouts ou un niveau laser l'accompagneront longtemps.</p>
+<h3>Celui qui a déjà tout</h3>
+<p>Misez sur le moment : une expérience à vivre, un dîner dans un restaurant qu'il ne s'offrirait pas, des places pour voir son équipe ou son groupe préféré. Ou un consommable haut de gamme : café de spécialité, bon whisky, chocolat fin.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le gadget « spécial homme »</strong> sans rapport avec ses goûts : il finit au fond d'un tiroir.</li>
+<li><strong>Le parfum choisi au hasard</strong> : c'est très personnel. Offrez plutôt une carte cadeau en parfumerie s'il aime ça.</li>
+<li><strong>Les vêtements à taille précise</strong>, sauf si vous êtes sûr de la taille et du style.</li>
+</ul>
+<h2>Un cadeau commun pour ses 30 ans</h2>
+<p>Pour un gros cadeau, organisez une cagnotte entre amis ou en famille. Et pour Noël, si chacun ne doit offrir qu'un cadeau, un tirage au sort sur <a href="/">Qui offre à qui</a> désigne qui offre à qui en 2 minutes, gratuitement et sans compte. Nos idées <a href="/idee-cadeau-secret-santa-homme/">Secret Santa pour un homme</a> et notre sélection <a href="/idee-cadeau-50-euros/">à 50 €</a> complètent cette liste.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau offrir à un homme de 30 ans qui a déjà tout ?</h3>
+<p>Une expérience plutôt qu'un objet : stage de pilotage, cours de cuisine, concert, escape game ou week-end. Ou un consommable de qualité qu'il n'achète pas pour lui : café de spécialité, bon alcool, chocolat fin.</p>
+<h3>Quel budget pour les 30 ans d'un ami ?</h3>
+<p>Il n'y a pas de règle. Entre amis, 20 à 50 € par personne est courant ; à plusieurs, une cagnotte permet de viser un cadeau plus important, autour de 100 € ou plus.</p>
+<h3>Quelle idée de dernière minute pour un homme de 30 ans ?</h3>
+<p>Une carte cadeau dans sa boutique ou son activité préférée, avec un mot personnel, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose aussi des idées immédiates.</p>
+"""},
 ]
