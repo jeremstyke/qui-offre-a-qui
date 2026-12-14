@@ -941,4 +941,115 @@ PAGES = [
 <h3>Quelle idée de dernière minute pour un homme de 30 ans ?</h3>
 <p>Une carte cadeau dans sa boutique ou son activité préférée, avec un mot personnel, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose aussi des idées immédiates.</p>
 """},
+{
+"slug": "cadeau-fait-maison-secret-santa",
+"title": "Cadeau fait maison pour Noël : 15 idées simples et pas chères",
+"desc": "Idées de cadeaux faits maison pour Noël et le Secret Santa : gourmandises en bocal, DIY faciles, emballage soigné. Simples, petit budget, prêts en une soirée.",
+"date": "2026-12-14",
+"body": """
+<p>Un cadeau fait maison réussi tient en trois choses : une idée qui se fait en une soirée, un contenant joli et une étiquette écrite à la main. Pas besoin d'être doué en cuisine ni en bricolage. Les idées ci-dessous coûtent quelques euros de matières premières, et elles font souvent plus plaisir qu'un objet acheté à la hâte, surtout dans un Secret Santa à petit budget.</p>
+<p>Vous organisez l'échange ? Le tirage au sort sur <a href="/">Qui offre à qui</a> prend 2 minutes, sans compte et gratuitement : chacun reçoit le nom de la personne à gâter, et peut même noter ses envies.</p>
+<h2>Les gourmandises en bocal, le plus sûr</h2>
+<p>C'est le cadeau fait maison qui plaît à presque tout le monde : il se mange, il ne prend pas de place, et un bocal bien fermé avec un ruban suffit à le rendre beau.</p>
+<ul>
+<li><strong>Le mélange à cookies en bocal</strong> : farine, sucre, pépites de chocolat et levure posés en couches visibles. Sur l'étiquette, notez ce qu'il reste à ajouter (beurre, œuf) et la cuisson. La personne fait ses cookies quand elle veut.</li>
+<li><strong>Les sablés de Noël</strong> à la cannelle ou au citron, emportés dans une boîte en fer. Une pâte à sablés se prépare en vingt minutes et donne de quoi remplir trois ou quatre boîtes.</li>
+<li><strong>Les truffes au chocolat</strong> roulées dans le cacao : chocolat noir, crème et beurre, rien de plus. À garder au frais et à offrir dans les jours qui suivent.</li>
+<li><strong>Le sel ou le sucre aromatisé</strong> : gros sel aux herbes et zestes de citron, sucre à la vanille ou à la cannelle. Très rapide, et la personne s'en sert pendant des semaines.</li>
+<li><strong>Les mendiants</strong> : des disques de chocolat fondu garnis de fruits secs. Joli, simple, et faisable avec des enfants.</li>
+</ul>
+<p>Notre conseil : écrivez la liste des ingrédients sur l'étiquette. Ça évite toute mauvaise surprise pour quelqu'un qui a une allergie, et ça montre que vous y avez pensé.</p>
+<div class="idees">
+""" + idee("Bocaux en verre à couvercle", "Le contenant de base pour toutes les gourmandises", "bocaux en verre couvercle") + idee("Boîtes en fer pour biscuits", "Pour offrir sablés et truffes proprement", "boite metal biscuits noel") + idee("Emporte-pièces de Noël", "Étoiles, sapins et bonshommes pour les sablés", "emporte piece noel") + """
+</div>
+<h2>Les créations à faire en une soirée</h2>
+<p>Pas besoin d'atelier ni d'outils compliqués. Ces idées se réalisent sur la table de la cuisine.</p>
+<ul>
+<li><strong>La bougie maison</strong> : de la cire de soja fondue au bain-marie, une mèche, quelques gouttes de parfum, le tout coulé dans un pot ou une tasse chinée. Laissez-la durcir une nuit.</li>
+<li><strong>Le sachet parfumé</strong> à glisser dans une armoire : lavande séchée dans un petit sac en tissu fermé d'un ruban.</li>
+<li><strong>La carte de bons</strong> : un carnet de « bons pour » (un dîner cuisiné, un baby-sitting, une balade) qui coûte zéro euro et vaut beaucoup.</li>
+<li><strong>Le pot de plante bouturée</strong> : une bouture de pothos ou de plante grasse dans un pot peint à la main.</li>
+<li><strong>Le calendrier photo</strong> ou le petit album de souvenirs communs, imprimé ou monté à la main. Idéal entre amis proches ou en famille.</li>
+</ul>
+<div class="idees">
+""" + idee("Kit pour fabriquer des bougies", "Cire, mèches et parfums réunis", "kit fabrication bougie") + idee("Sachets en tissu à cordon", "Pour la lavande ou les petites douceurs", "sachet tissu cordon") + idee("Peinture pour pots en terre cuite", "Pour décorer un pot de plante", "peinture acrylique pot terre cuite") + """
+</div>
+<h2>Fait maison ou acheté : comment choisir pour un Secret Santa ?</h2>
+<table>
+<thead><tr><th>Situation</th><th>Fait maison ?</th><th>Pourquoi</th></tr></thead>
+<tbody>
+<tr><td>Entre amis proches ou en famille</td><td>Oui, sans hésiter</td><td>Le temps passé compte plus que le prix</td></tr>
+<tr><td>Au bureau, avec une personne peu connue</td><td>Oui, si c'est gourmand et soigné</td><td>Des biscuits bien présentés plaisent à presque tout le monde</td></tr>
+<tr><td>Budget imposé assez élevé (30 € et plus)</td><td>En complément</td><td>Ajoutez un petit objet acheté pour atteindre le budget</td></tr>
+<tr><td>Personne au régime strict ou allergique</td><td>Plutôt un objet</td><td>Une bougie ou une plante plutôt qu'un aliment</td></tr>
+</tbody>
+</table>
+<h2>L'emballage qui change tout</h2>
+<p>Un cadeau fait maison mal emballé ressemble à un reste. Bien emballé, il a l'air d'un cadeau de boutique. Trois détails suffisent : un contenant propre et assorti (bocal, boîte, sachet kraft), un ruban ou une ficelle naturelle, et une étiquette écrite à la main avec le nom du cadeau. Une branche de sapin, un bâton de cannelle ou une rondelle d'orange séchée accrochée au ruban finissent le travail.</p>
+<p>Pour aller plus loin, nos idées d'<a href="/cadeau-secret-santa-dernier-moment/">cadeaux de dernière minute</a> et notre sélection <a href="/idee-cadeau-10-euros/">à moins de 10 €</a> complètent bien un cadeau maison.</p>
+<div class="idees">
+""" + idee("Étiquettes kraft avec ficelle", "Pour écrire le nom du cadeau à la main", "etiquette kraft ficelle") + idee("Ruban et ficelle de Noël", "La touche finale sur un bocal ou une boîte", "ruban noel bobine") + """
+</div>
+<h2>Les erreurs à éviter</h2>
+<ul>
+<li><strong>Commencer la veille</strong> : une bougie a besoin d'une nuit, des biscuits doivent refroidir. Gardez un soir de marge.</li>
+<li><strong>Offrir un aliment qui se garde mal</strong> à quelqu'un que vous ne verrez que dans une semaine : choisissez des biscuits secs ou un mélange en bocal plutôt que des truffes.</li>
+<li><strong>Oublier le budget du groupe</strong> : si chacun dépense 20 €, un sachet de lavande seul peut sembler léger. Ajoutez une deuxième petite attention.</li>
+</ul>
+<h2>Questions fréquentes</h2>
+<h3>Un cadeau fait maison, ça passe dans un Secret Santa ?</h3>
+<p>Oui, si c'est soigné. Un bocal de gourmandises bien présenté est souvent l'un des cadeaux les plus appréciés d'un échange, car il montre qu'on a pris du temps. Vérifiez juste que le groupe n'a pas fixé une règle « cadeau acheté ».</p>
+<h3>Quel cadeau fait maison préparer à la dernière minute ?</h3>
+<p>Le sel ou le sucre aromatisé, les mendiants au chocolat ou une carte de bons : tous se préparent en moins d'une heure avec ce qu'on a souvent déjà à la maison.</p>
+<h3>Comment rendre un cadeau fait maison plus personnel ?</h3>
+<p>Adaptez-le à la personne : ses épices préférées dans le sel, son parfum favori dans la bougie, une photo de vous deux sur l'étiquette. Un petit mot écrit à la main fait le reste.</p>
+"""},
+{
+"slug": "secret-santa-classe",
+"title": "Secret Santa en classe : règles, budget et organisation",
+"desc": "Organiser un Secret Santa dans une classe d'école ou de collège : petit budget, règles simples, rôle des parents, tirage au sort et idées de cadeaux à 5 €.",
+"date": "2026-12-14",
+"body": """
+<p>Un Secret Santa en classe marche bien si les règles sont fixées dès le départ : un petit budget identique pour tous (souvent 5 €), un tirage que personne ne peut voir, des parents prévenus et une date d'échange avant les vacances. En 2026, les vacances de Noël commencent le samedi 19 décembre pour toutes les zones : prévoyez l'échange au plus tard le dernier jour de classe.</p>
+<p>Pour le tirage, <a href="/">Qui offre à qui</a> désigne qui offre à qui en 2 minutes, gratuitement et sans compte, avec un lien privé pour chaque participant ou un envoi par e-mail. Personne, même l'organisateur, ne voit les résultats.</p>
+<h2>Qui organise et qui décide ?</h2>
+<p>Dans une classe, l'échange se fait avec l'accord de l'enseignant. C'est lui ou elle qui choisit le moment, le lieu et les règles. Les parents délégués peuvent proposer l'idée et se charger du tirage et des messages, mais rien ne doit se faire sans l'école. Un mot dans le cahier de liaison ou un message sur l'application de l'école prévient toutes les familles en même temps.</p>
+<h2>Les règles simples qui évitent les déçus</h2>
+<ul>
+<li><strong>Un budget unique et bas</strong> : 5 € en primaire, 5 à 10 € au collège. Tout le monde doit pouvoir suivre, et l'égalité évite les comparaisons.</li>
+<li><strong>Participation libre</strong> : aucun élève ne doit se sentir obligé. Ceux qui ne participent pas ne sont pas mis à l'écart pendant l'échange (un petit bonbon ou une carte de la classe pour tous peut suffire).</li>
+<li><strong>Le secret jusqu'au bout</strong> : chaque enfant reçoit le nom de son camarade de façon privée, et ne le dit à personne.</li>
+<li><strong>Un cadeau neutre</strong> : rien de dangereux, de coupant, ni de nourriture maison si l'école ne l'autorise pas (allergies). Un objet pour jouer, dessiner ou lire est le plus sûr.</li>
+<li><strong>Un plan B</strong> : l'enseignant ou un parent garde un ou deux petits cadeaux de réserve au cas où un enfant oublie le sien le jour J.</li>
+</ul>
+<h2>Comment faire le tirage pour une classe</h2>
+<table>
+<thead><tr><th>Méthode</th><th>Pour qui</th><th>Avantage</th><th>Limite</th></tr></thead>
+<tbody>
+<tr><td>Papiers dans un chapeau</td><td>Maternelle et primaire</td><td>Les enfants adorent tirer</td><td>Un enfant peut tirer son propre nom, il faut recommencer</td></tr>
+<tr><td>Tirage en ligne par e-mail aux parents</td><td>Primaire</td><td>Les parents savent pour qui acheter, sans erreur</td><td>Il faut l'e-mail de chaque famille</td></tr>
+<tr><td>Tirage en ligne avec liens privés</td><td>Collège</td><td>Chaque élève ouvre son lien, le secret est gardé</td><td>Il faut envoyer chaque lien à la bonne personne</td></tr>
+</tbody>
+</table>
+<p>Avec un tirage en ligne, personne ne tombe sur lui-même et vous pouvez ajouter des exclusions (des frères et sœurs dans la même classe, par exemple). Notre guide du <a href="/tirage-au-sort-secret-santa-sans-email/">tirage sans e-mail</a> explique comment envoyer les liens par SMS ou WhatsApp.</p>
+<h2>Idées de cadeaux à 5 € pour un élève</h2>
+<p>À ce budget, on vise un petit objet qui sert vraiment ou qui fait rire. Mieux vaut un cadeau unique bien choisi qu'un sachet de babioles.</p>
+<div class="idees">
+""" + idee("Petit jeu de cartes", "Uno, jeu des 7 familles ou jeu d'observation", "jeu de cartes enfant") + idee("Feutres ou crayons de couleur", "Toujours utile, de la maternelle au collège", "feutres de coloriage enfant") + idee("Carnet secret ou cahier de dessin", "Pour écrire ou dessiner", "carnet enfant cadenas") + idee("Pâte à modeler ou slime", "Pour les plus jeunes", "pate a modeler enfant") + idee("Livre de poche ou BD courte", "Pour les lecteurs", "livre enfant poche") + idee("Balle anti-stress ou casse-tête", "Pour les collégiens", "casse tete enfant") + """
+</div>
+<p>Pour des idées selon l'âge, notre page <a href="/cadeau-secret-santa-ado/">Secret Santa pour un ado</a> aide au collège, et notre sélection <a href="/idee-cadeau-5-euros/">à 5 €</a> donne d'autres pistes.</p>
+<h2>Le calendrier à suivre</h2>
+<ol>
+<li><strong>Deux semaines avant les vacances</strong> : accord de l'enseignant, budget fixé, message aux familles.</li>
+<li><strong>Dix jours avant</strong> : tirage au sort et envoi des noms.</li>
+<li><strong>Le dernier jour de classe ou la veille</strong> : échange des cadeaux, de préférence en début d'après-midi pour éviter les oublis du matin.</li>
+</ol>
+<h2>Questions fréquentes</h2>
+<h3>Quel budget pour un Secret Santa en classe ?</h3>
+<p>5 € est le montant le plus courant en primaire, parfois jusqu'à 10 € au collège. L'important est que toutes les familles puissent suivre : un budget bas et identique pour tous évite que certains enfants se sentent mis à l'écart.</p>
+<h3>Faut-il l'accord de l'enseignant ?</h3>
+<p>Oui. L'échange a lieu pendant le temps scolaire, c'est donc l'enseignant qui décide s'il est possible, quand et comment. Les parents délégués peuvent proposer de s'occuper du tirage et de prévenir les familles.</p>
+<h3>Que faire si un élève oublie son cadeau ?</h3>
+<p>Prévoyez un ou deux petits cadeaux de réserve, gardés par l'enseignant ou un parent. Ainsi, aucun enfant ne repart sans rien le jour de l'échange.</p>
+"""},
 ]

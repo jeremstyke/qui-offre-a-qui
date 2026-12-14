@@ -23,9 +23,9 @@
 - [x] idee-cadeau-secret-santa-femme/ | idée cadeau secret santa femme | idées par budget, sans cliché
 - [x] cadeau-secret-santa-ado/ | cadeau secret santa ado | 12 à 17 ans, par budget
 - [x] idee-cadeau-humour-secret-santa/ | cadeau rigolo secret santa | drôle sans blesser, ce qu'il faut éviter
-- [ ] cadeau-fait-maison-secret-santa/ | cadeau fait maison noël | recettes et DIY simples, emballage
+- [x] cadeau-fait-maison-secret-santa/ (14 déc 2026) | cadeau fait maison noël | recettes et DIY simples, emballage
 - [x] tirage-au-sort-secret-santa-whatsapp/ | secret santa whatsapp | organiser le tirage dans un groupe WhatsApp avec les liens privés
-- [ ] secret-santa-classe/ | secret santa classe école | règles pour une classe, budget 5 €, parents
+- [x] secret-santa-classe/ (14 déc 2026) | secret santa classe école | règles pour une classe, budget 5 €, parents
 - [x] cadeau-secret-santa-dernier-moment/ | cadeau dernière minute | idées livrées vite, cartes cadeaux, fait maison
 - [x] jeux-echange-cadeaux-noel/ | jeu échange cadeaux noël | variantes : cadeau volé, dés, Yankee swap
 - [x] liste-envies-secret-santa/ | liste d'envies secret santa | comment faire une bonne liste, exemples
