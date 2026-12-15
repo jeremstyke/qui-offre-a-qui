@@ -1,4 +1,4 @@
-ok idee-cadeau-ado-12-14-ans Goose game (cc0) 1024x683
+ECHEC cadeau-ami-qui-divorce aucune photo utilisable pour « cozy blanket tea candle »
 ok pere-noel-secret-famille copie de idee-cadeau-60-euros
 ok secret-santa-a-distance copie de tirage-au-sort-secret-santa-sans-email
 ok cadeau-secret-santa-collegue copie de idee-cadeau-85-euros
@@ -15,3 +15,4 @@ ok idee-cadeau-homme-30-ans copie de idee-cadeau-secret-santa-homme
 ok idee-cadeau-femme-40-ans copie de idee-cadeau-secret-santa-femme
 ok idee-cadeau-homme-40-ans copie de idee-cadeau-homme-30-ans
 ok idee-cadeau-ado-15-17-ans copie de cadeau-secret-santa-ado
+ok cadeau-secret-santa-geek copie de cadeau-secret-santa-collegue
