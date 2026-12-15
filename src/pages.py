@@ -1378,4 +1378,99 @@ PAGES = [
 <p>Vérifiez la compatibilité avec son téléphone ou son ordinateur, ou choisissez un accessoire universel. Pour les batteries et chargeurs, préférez une marque connue.</p>
 """},
 
+{
+"slug": "cadeau-secret-santa-cuisine",
+"title": "Cadeau Secret Santa cuisine : idées gourmandes par budget",
+"desc": "Idées de cadeaux cuisine pour un Secret Santa : ustensiles malins, épicerie fine et coffrets gourmands à moins de 10, 20 et 30 €, pour collègues ou famille.",
+"date": "2026-12-15",
+"body": """
+<p>Vous avez tiré au sort quelqu'un qui adore cuisiner, ou simplement bien manger ? C'est l'un des profils les plus faciles à gâter dans un Secret Santa : un bon ustensile ou un produit gourmand fait plaisir à presque tout le monde, et il sera utilisé. Le secret, c'est de viser l'objet pratique ou le petit luxe qu'on ne s'achète pas soi-même.</p>
+<p>Besoin d'une piste plus précise ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose 6 idées en 30 secondes à partir de ce que vous savez de la personne, gratuitement et sans compte.</p>
+<h2>À moins de 10 €</h2>
+<p>Dans ce budget, misez sur les petits outils qu'on remplace rarement alors qu'ils changent la vie en cuisine.</p>
+<div class="idees">
+""" + idee("Zesteur râpe fine", "Agrumes, parmesan, gingembre : il sert tous les jours", "zesteur rape") + idee("Spatule en silicone de qualité", "Celle qui racle le bol jusqu'au bout", "spatule silicone") + idee("Moules à muffins en silicone", "Pour les gourmands qui aiment pâtisser", "moules muffins silicone") + idee("Sel aromatisé ou fleur de sel", "Un petit plaisir qui relève les plats", "fleur de sel aromatisee") + """
+</div>
+<h2>Entre 10 et 20 €</h2>
+<p>On passe aux objets qui montent en gamme ou aux coffrets d'épicerie fine, parfaits pour un échange entre collègues.</p>
+<div class="idees">
+""" + idee("Thermomètre de cuisson digital", "Fini la viande trop cuite ou le caramel brûlé", "thermometre cuisine digital") + idee("Coffret d'épices du monde", "Pour voyager sans quitter la cuisine", "coffret epices du monde") + idee("Mandoline compacte", "Des légumes en fines tranches en un rien de temps", "mandoline cuisine") + idee("Livre de recettes rapides", "Pour cuisiner bien en semaine", "livre recettes rapides") + """
+</div>
+<h2>Entre 20 et 30 €</h2>
+<p>Avec un budget plus confortable, offrez un objet durable qui trouvera sa place sur le plan de travail.</p>
+<div class="idees">
+""" + idee("Couteau d'office de bonne qualité", "Le couteau qu'on utilise le plus souvent", "couteau office") + idee("Balance de cuisine précise", "Indispensable pour la pâtisserie", "balance de cuisine") + idee("Coffret huiles d'olive", "Trois saveurs à goûter et comparer", "coffret huile olive") + idee("Kit pour faire son pain ou ses pâtes", "Une activité autant qu'un cadeau", "kit pates fraiches") + """
+</div>
+<h2>Gourmand ou cuisinier : faites la différence</h2>
+<p>Avant de choisir, demandez-vous si la personne aime <strong>cuisiner</strong> ou surtout <strong>manger</strong>. Le cuisinier appréciera un ustensile bien pensé, un thermomètre ou un livre de recettes. Le gourmand préférera un produit à déguster : épicerie fine, chocolat de qualité, thés ou cafés. Un cuisinier passionné a souvent déjà ses outils favoris : dans le doute, un produit d'exception ou un coffret d'épices est plus sûr qu'un gadget.</p>
+<h2>L'idée maison qui fait toujours son effet</h2>
+<p>Un bocal de cookies maison, une confiture, un sel aux herbes ou un pot de granola avec une jolie étiquette : pour un Secret Santa à petit budget, le fait maison gourmand marque souvent plus les esprits qu'un objet acheté. Pensez seulement aux allergies et aux régimes (sans gluten, végétarien) si vous ne connaissez pas bien la personne. Nos <a href="/cadeau-fait-maison-secret-santa/">idées de cadeaux faits maison</a> vous donnent d'autres pistes.</p>
+<h2>Comment présenter un cadeau gourmand</h2>
+<p>En cuisine, la présentation compte presque autant que le contenu. Un ustensile glissé dans un torchon noué avec de la ficelle, un coffret d'épices accompagné d'une recette écrite à la main, un pot de confiture avec une étiquette à son prénom : ces petits détails transforment un cadeau à 10 € en attention vraiment personnelle. Vous pouvez aussi composer un mini panier sur un thème, par exemple « soirée pâtes » avec un paquet de pâtes artisanales, une huile d'olive et une râpe à parmesan, ou « petit-déjeuner » avec une confiture, un miel et un joli bol. C'est souvent plus marquant qu'un seul objet, et vous restez facilement dans le budget fixé lors du tirage.</p>
+<h2>Pensez aux goûts et aux contraintes</h2>
+<p>Un cadeau gourmand se mange, donc il touche aux habitudes de chacun. Si vous ne connaissez pas bien la personne, renseignez-vous discrètement : est-elle végétarienne, intolérante au gluten, fait-elle attention au sucre ? Au bureau, les collègues sont souvent de bons informateurs. Dans le doute, un ustensile ou un livre de cuisine est un choix sans risque, alors qu'un produit alimentaire peut tomber à plat. Et pour les produits frais, offrez-les le jour même de l'échange.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le gadget à fonction unique</strong> : le coupe-avocat ou l'appareil à hot-dog finissent souvent au fond d'un placard.</li>
+<li><strong>Les ustensiles trop bas de gamme</strong> : un couteau qui coupe mal ou une poêle qui accroche agacent plus qu'ils ne servent.</li>
+<li><strong>L'alcool sans connaître ses habitudes</strong> : au bureau surtout, préférez une épicerie fine sans alcool.</li>
+</ul>
+<h2>Organiser le tirage au sort</h2>
+<p>Vous préparez un Secret Santa en famille ou au travail ? Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte : chacun reçoit son lien privé, avec le budget et la date de l'échange. Pour d'autres idées, voyez nos pages <a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a> et <a href="/idee-cadeau-20-euros/">idées cadeaux à 20 €</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau cuisine offrir pour un Secret Santa à 10 € ?</h3>
+<p>Un zesteur, une spatule en silicone de qualité, des moules à muffins ou une fleur de sel aromatisée : des petits objets utiles qu'on utilise vraiment.</p>
+<h3>Quoi offrir à quelqu'un qui aime cuisiner et a déjà tout ?</h3>
+<p>Misez sur un produit à déguster (épices rares, huiles d'olive, chocolat de qualité) ou sur un livre de recettes d'une cuisine qu'il connaît moins.</p>
+<h3>Un cadeau gourmand fait maison, c'est une bonne idée ?</h3>
+<p>Oui, surtout pour un petit budget : cookies, confiture ou granola dans un joli bocal font plaisir. Vérifiez simplement les allergies et les régimes alimentaires.</p>
+"""},
+{
+"slug": "cadeau-secret-santa-sport",
+"title": "Cadeau Secret Santa sport : idées pour sportifs par budget",
+"desc": "Idées de cadeaux pour un sportif dans un Secret Santa : course, fitness, vélo, randonnée, à moins de 10, 20 et 30 €. Utiles et faciles à trouver.",
+"date": "2026-12-15",
+"body": """
+<p>Vous devez trouver un cadeau pour la personne la plus sportive du groupe ? Bonne nouvelle, les sportifs utilisent beaucoup de petit matériel qui s'use ou se perd, et ils apprécient presque toujours un accessoire pratique. Le tout est de savoir quel sport elle pratique, pour offrir quelque chose qui servira vraiment.</p>
+<p>Pas sûr de son sport ou de ses goûts ? Décrivez-la à notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> : il propose 6 idées adaptées en 30 secondes, gratuitement et sans compte.</p>
+<h2>À moins de 10 €</h2>
+<p>Les petits accessoires qu'on oublie toujours d'acheter, et dont on a toujours besoin.</p>
+<div class="idees">
+""" + idee("Bandeau ou tour de cou", "Contre le froid ou la transpiration", "tour de cou sport") + idee("Élastiques de musculation", "Pour s'entraîner partout, même à la maison", "elastiques musculation") + idee("Serviette microfibre", "Légère, elle sèche en un rien de temps", "serviette microfibre sport") + idee("Chaussettes techniques", "Le détail qui évite les ampoules", "chaussettes running") + """
+</div>
+<h2>Entre 10 et 20 €</h2>
+<p>Un budget idéal pour un objet qui accompagne chaque séance.</p>
+<div class="idees">
+""" + idee("Gourde isotherme", "Eau fraîche toute la séance", "gourde isotherme sport") + idee("Brassard téléphone pour courir", "Les mains libres pendant le footing", "brassard telephone running") + idee("Corde à sauter lestée", "Un cardio efficace en dix minutes", "corde a sauter") + idee("Rouleau de massage", "Pour récupérer après l'effort", "rouleau massage") + """
+</div>
+<h2>Entre 20 et 30 €</h2>
+<p>De quoi offrir un accessoire plus technique, adapté à son sport.</p>
+<div class="idees">
+""" + idee("Lampe frontale pour courir de nuit", "Indispensable l'hiver, quand il fait nuit tôt", "lampe frontale running") + idee("Pistolet de massage compact", "La récupération à la maison", "pistolet de massage mini") + idee("Sac de sport compact", "Pour la salle ou la piscine", "sac de sport") + idee("Tapis de yoga épais", "Confort pour le yoga, le gainage et les étirements", "tapis de yoga") + """
+</div>
+<h2>Adaptez le cadeau à son sport</h2>
+<p>Un même budget ne donne pas les mêmes idées selon la discipline. Pour un <strong>coureur</strong>, pensez lampe frontale, brassard ou chaussettes techniques. Pour un <strong>cycliste</strong>, un éclairage, un bidon ou une petite pompe. Pour un amateur de <strong>randonnée</strong>, une gourde, une lampe ou une serviette microfibre. Pour la <strong>salle de sport</strong> ou le <strong>fitness à la maison</strong>, des élastiques, une corde à sauter ou un tapis. Si vous ne savez pas, choisissez un accessoire de récupération comme le rouleau de massage : il convient à presque tout le monde.</p>
+<h2>Attention aux tailles et à la technique</h2>
+<p>Évitez les vêtements et les chaussures si vous ne connaissez pas sa taille et ses habitudes : un sportif a souvent ses marques et ses modèles préférés. Pour le matériel technique (montre, capteur, raquette), le risque de se tromper est grand dans un petit budget. Mieux vaut un accessoire simple et bien choisi qu'un équipement qu'il faudra échanger.</p>
+<h2>Un cadeau qui motive, sans faire la leçon</h2>
+<p>Le bon cadeau sportif encourage une passion qui existe déjà. Pour quelqu'un qui débute, un accessoire simple et agréable (une jolie gourde, un tapis confortable, une serviette légère) donne envie de continuer sans mettre la pression. Pour un sportif confirmé, misez plutôt sur la récupération ou le confort : rouleau de massage, chaussettes techniques, lampe pour courir l'hiver. Vous pouvez aussi glisser un petit mot sur son prochain objectif, un semi-marathon, une randonnée ou une compétition : ça montre que vous avez fait attention à ce qui compte pour lui ou pour elle.</p>
+<h2>Et si vous offriez une expérience ?</h2>
+<p>Dans certains budgets, une séance de sport découverte peut remplacer un objet : un cours d'escalade, une séance de yoga ou une entrée dans un centre aquatique. Vérifiez seulement que l'activité est facile à réserver près de chez la personne, et qu'elle a envie d'essayer. C'est une bonne idée pour un Secret Santa entre amis, un peu moins au bureau où l'on connaît moins les envies de chacun.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le message sous-entendu</strong> : offrir du matériel de sport à quelqu'un qui n'en fait pas peut vexer.</li>
+<li><strong>Les compléments alimentaires</strong> : chacun a ses habitudes, et ce n'est pas un cadeau à faire au hasard.</li>
+<li><strong>Le gadget connecté bas de gamme</strong> : souvent imprécis et vite abandonné.</li>
+</ul>
+<h2>Organiser le tirage au sort</h2>
+<p>Votre club, votre équipe ou vos collègues font un Secret Santa ? Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte : chacun reçoit son lien privé, avec le budget et la date. Pour d'autres idées, voyez nos pages <a href="/idee-cadeau-secret-santa-homme/">cadeau Secret Santa pour un homme</a> et <a href="/idee-cadeau-secret-santa-femme/">cadeau Secret Santa pour une femme</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau pour un sportif à moins de 10 € ?</h3>
+<p>Un tour de cou, des élastiques de musculation, une serviette microfibre ou des chaussettes techniques : utiles quel que soit son niveau.</p>
+<h3>Quel cadeau pour un coureur dans un Secret Santa ?</h3>
+<p>Une lampe frontale pour courir de nuit, un brassard pour le téléphone, des chaussettes techniques ou un rouleau de massage pour la récupération.</p>
+<h3>Quoi offrir si je ne connais pas son sport ?</h3>
+<p>Choisissez un accessoire universel : gourde isotherme, serviette microfibre ou rouleau de massage. Évitez les vêtements et le matériel technique.</p>
+"""},
+
 ]

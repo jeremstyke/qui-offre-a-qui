@@ -161,7 +161,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 {FONTS}
 <style>{CSS}{EXTRA_CSS}</style>
 {sch}
-<script src="/assets/track.js?v=20261207" defer></script>
+<script src="/assets/track.js?v=20261215" defer></script>
 </head>
 <body>
 '''
@@ -176,14 +176,14 @@ def nlencart(src):
 
 def foot():
     bud = ''.join(f'<a href="/{p["slug"]}/">{p["slug"].split("-")[-2]} €</a>' for p in PAGES if groupe(p) == 'budget')
-    cles = ["regles-pere-noel-secret", "pere-noel-secret-famille", "cadeau-secret-santa-collegue", "tirage-au-sort-secret-santa-whatsapp", "idee-cadeau-secret-santa-homme", "idee-cadeau-secret-santa-femme"]
+    cles = ["regles-pere-noel-secret", "cadeau-secret-santa-collegue"]
     gd = ''.join(f'<li><a href="/{p["slug"]}/">{esc(court_titre(p))}</a></li>' for c in cles for p in PAGES if p["slug"] == c)
     return f'''<footer><div class="wrap">
-<div class="nlpied"><h2>Ne ratez pas le tirage de l'an prochain</h2><p>{NLTXT}</p>{nlform("pied")}</div>
+
 <div class="pied">
-<div><h2>Idées cadeaux par budget</h2><div class="pastilles">{bud}</div>
+<div><h2>Idées cadeaux</h2><div class="pastilles"><a href="/idee-cadeau-10-euros/">10 €</a><a href="/idee-cadeau-20-euros/">20 €</a><a href="/idee-cadeau-30-euros/">30 €</a><a href="/idee-cadeau-50-euros/">50 €</a><a href="/guides/">Tous</a></div>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
-<div><h2>Guides</h2><ul>{gd}<li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/recommander-qui-offre-a-qui/">Recommander le site</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
+<div><h2>Guides</h2><ul>{gd}<li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
 </div>
 <div class="bas">
 <p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
@@ -231,7 +231,7 @@ tool = tool.replace('<main class="wrap">', '<main class="wrap" id="outil">', 1)
 _pills = ''.join(f'<a href="/{p["slug"]}/">{p["slug"].split("-")[-2]} €</a>' for p in PAGES if groupe(p) == 'budget')
 _top = [p for c in ["idee-cadeau-secret-santa-homme", "idee-cadeau-secret-santa-femme", "regles-pere-noel-secret", "cadeau-secret-santa-collegue"] for p in PAGES if p["slug"] == c]
 guides = f'<p class="sous">Des idées par budget :</p><div class="pastilles clair">{_pills}</div><h3 style="margin-top:18px">Les guides les plus lus</h3>' + cartes(_top)
-tool = tool.replace('</main>\n</div>\n\n<div id="vue-res"', f'{promos_html()}<section class="carte"><h2>Idées et conseils</h2>{guides}<p style="margin-top:14px"><a href="/guides/">Voir tous les guides</a></p></section>\n</main>\n</div>\n\n<div id="vue-res"', 1)
+tool = tool.replace('</main>\n</div>\n\n<div id="vue-res"', f'<section class="carte"><h2>Idées et conseils</h2><p style="margin:0"><a href="/guides/">Voir nos idées cadeaux et nos guides</a></p></section>\n</main>\n</div>\n\n<div id="vue-res"', 1)
 faq = [("Le tirage au sort est-il vraiment gratuit ?", "Oui, entièrement gratuit, sans abonnement et sans option payante cachée."),
        ("Faut-il créer un compte ?", "Non. Vous entrez les prénoms et les e-mails des participants, et c'est tout : aucun compte, aucun mot de passe. Le tirage est prêt en 2 minutes."),
        ("Comment chaque participant reçoit-il son résultat ?", "Par e-mail, dès que le tirage est lancé. Il clique sur le bouton, ouvre son paquet et découvre à qui il offre un cadeau, avec des idées selon le budget."),
@@ -249,7 +249,7 @@ sch_home = [howto, {"@context": "https://schema.org", "@type": "WebApplication",
             {"@context": "https://schema.org", "@type": "Organization", "name": SITE, "url": BASE + "/", "logo": BASE + "/assets/icon-512.png", "sameAs": ["https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w", "https://www.facebook.com/122096271843567125", "https://www.pinterest.fr/quioffreaqui/"]},
             {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
 faq_html = '<section class="carte faq"><h2>Questions fréquentes</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq) + '</section>'
-tool = tool.replace('<section class="carte"><h2>Idées et conseils</h2>', SEO_HOME + faq_html + '<section class="carte"><h2>Idées et conseils</h2>', 1)
+tool = tool.replace('<section class="carte"><h2>Idées et conseils</h2><p style="margin:0"><a href="/guides/">Voir nos idées cadeaux et nos guides</a></p></section>', '<details class="carte plus"><summary><b>Comment ça marche ? Questions fréquentes</b></summary>' + SEO_HOME + faq_html + '</details>', 1)  # 15 déc 2026 (Jeremy) : accueil lisible
 js = open(os.path.join(HERE, 'tool.js')).read()
 home = head("Tirage au sort cadeau gratuit sans compte : Père Noël secret",
             "Tirage au sort Père Noël secret en ligne en 2 minutes : gratuit, sans compte, chacun reçoit son résultat par e-mail, même l'organisateur ne sait rien.",
@@ -270,7 +270,6 @@ for p in PAGES:
     mois = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"][d.month-1]
     cta = '<div class="encart"><b>Faites votre tirage au sort en 2 minutes</b><p>Sans compte et 100 % gratuit : entrez les prénoms et les e-mails, chacun reçoit son résultat en secret.</p><a class="btn" href="' + p.get("outil", "/#outil") + '">' + p.get("outil_txt", "Faire mon tirage gratuit") + '</a></div>'
     promo = '<p class="encart" style="padding:14px 18px;margin:18px 0">🎁 <b>Pas encore fait le tirage ?</b> Sur <a href="/" style="color:#fff">Qui offre à qui</a>, il se fait en 2 minutes, sans compte et gratuitement.</p>'
-    body = re.sub(r'(</p>)', r'\1' + promo, body, count=1)
     # 7 déc 2026 (Jeremy) : mettre en avant l'assistant IA, juste avant la première liste d'idées
     _bq = ('?b=' + p["slug"].split('-')[-2]) if 'euros' in p["slug"] else ''
     _ia = '<a class="ia-pub" href="/trouver-un-cadeau/' + _bq + '"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Des idées sur mesure en 30 secondes</b><small>Décrivez la personne : l\'assistant cadeaux IA vous propose 6 idées dans votre budget. Gratuit.</small></span><span class="ia-go">Essayer</span></a>'
@@ -282,9 +281,9 @@ for p in PAGES:
     oth = [q for q in PAGES if q['slug'] != p['slug']]
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
-    rel = (_g[_i % len(_g):] + _g[:_i % len(_g)])[:3] + (_b[_i % len(_b):] + _b[:_i % len(_b)])[:2]
-    related = '<div style="margin:22px 0;padding:16px 18px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px"><b>✨ Toujours pas d\'idée ?</b><p style="margin:4px 0 10px">Décrivez la personne : l\'assistant cadeaux vous propose 6 idées sur mesure dans votre budget, en 30 secondes.</p><a class="btn p" style="width:auto;display:inline-block" href="/trouver-un-cadeau/' + (('?b=' + p["slug"].split('-')[-2]) if 'euros' in p["slug"] else '') + '">Trouver une idée avec l\'IA</a></div><h2>À lire aussi</h2>' + cartes(rel)
-    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{promos_html()}{cta}{nlencart('guide')}{related}</article></main>' + foot()
+    rel = (_g[_i % len(_g):] + _g[:_i % len(_g)])[:2] + (_b[_i % len(_b):] + _b[:_i % len(_b)])[:1]
+    related = '<h2>À lire aussi</h2>' + cartes(rel)
+    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{cta}{related}</article></main>' + foot()
     w(f'{p["slug"]}/index.html', html_)
 
 # Page hub des guides

@@ -126,7 +126,7 @@ document.addEventListener('click', function(e){
           ["lien", "Copier le lien", "#123d34", "#"]
         ].filter(Boolean);
         // 7 déc 2026 (Jeremy) : encart de partage en forme d'étiquette (aperçu de l'image de partage + boutons).
-        var og = (document.querySelector('meta[property="og:image"]') || {}).content || "";
+        var og = ""; /* 15 déc 2026 (Jeremy) : encart de partage compact, sans image */
         var dom = location.hostname.replace(/^www\./, "");
         var d = document.createElement("div"); d.id = "qq-partage";
         d.style.cssText = "margin:30px 0 10px;border:1px solid #dfe3ea;border-radius:18px;background:#fff;box-shadow:0 6px 24px rgba(16,32,74,.08);overflow:hidden;display:flex;flex-wrap:wrap";

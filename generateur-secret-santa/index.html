@@ -56,9 +56,9 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .paquet:after{content:"";position:absolute;left:0;right:0;top:58px;height:24px;background:var(--or)}
 .paquet.ouvert{transform:scale(.6) rotate(-8deg);opacity:.25}
 @media (prefers-reduced-motion:reduce){.paquet{transition:none}}
-.idees{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
-.idee{border:1px solid var(--ligne);border-radius:12px;padding:14px;background:#fff}
-.idee b{display:block;margin-bottom:4px}.idee span{display:block;color:var(--gris);font-size:14px;margin-bottom:10px}
+.idees{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}
+.idee{border:1px solid var(--ligne);border-radius:12px;padding:10px;background:#fff;font-size:15px}
+.idee b{display:block;margin-bottom:4px}.idee span{display:block;color:var(--gris);font-size:13px;line-height:1.35;margin-bottom:8px}
 .cache{display:none}
 footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
 @media (max-width:600px){.ruban{width:56px;right:-34px}.hero .wrap{padding-right:40px}}
@@ -242,6 +242,7 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 
 .envies{list-style:none;padding:0;margin:8px 0 0}.envies li{background:#f3f6f4;border-radius:10px;padding:10px 12px;margin:0 0 8px}.envies li a{display:inline-block;margin-left:6px;font-size:14px;color:#1f6b4f;font-weight:700}
 .tenv{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:15px}.tenv th,.tenv td{border-bottom:1px solid #dfe7e3;padding:9px 8px;text-align:left;vertical-align:top}.tenv thead th{background:#f3f6f4}.tenv tbody th{white-space:nowrap;width:30%}.tenv a{font-size:13px;color:#1f6b4f;font-weight:700;margin-left:4px}
+details.plus>summary{cursor:pointer;list-style:none;padding:4px 0;color:var(--vert,#1f6b4f)}details.plus>summary::-webkit-details-marker{display:none}details.plus>summary::after{content:" +";font-weight:700}details.plus[open]>summary::after{content:" −"}details.plus>.carte{box-shadow:none;border:0;padding:12px 0 0;margin:0}
 
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
@@ -311,7 +312,7 @@ footer .amz{color:#b9cdc5}
 .amz{font-size:13px;color:var(--gris)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Qui offre à qui", "item": "https://qui-offre-a-qui.fr/"}, {"@type": "ListItem", "position": 2, "name": "Générateur de Secret Santa", "item": "https://qui-offre-a-qui.fr/generateur-secret-santa/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Générateur de Secret Santa", "url": "https://qui-offre-a-qui.fr/generateur-secret-santa/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu'est-ce qu'un générateur de Secret Santa ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est un outil qui fait le tirage au sort à votre place : il associe chaque participant à une autre personne à qui il offrira un cadeau, sans que personne ne tombe sur lui-même, puis il prévient chacun en secret."}}, {"@type": "Question", "name": "Le générateur de Secret Santa est-il gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, entièrement gratuit, sans compte et sans limite pour une famille, un groupe d'amis ou une équipe jusqu'à 40 personnes."}}, {"@type": "Question", "name": "Faut-il les e-mails de tout le monde ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Avec un e-mail, la personne reçoit son résultat directement. Sans e-mail, vous recevez un lien privé à lui envoyer sur WhatsApp ou par SMS, et vous ne voyez pas le résultat."}}, {"@type": "Question", "name": "Peut-on exclure des couples ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Dans la partie Exclusions, indiquez les personnes qui ne doivent pas se tirer entre elles, par exemple deux conjoints."}}, {"@type": "Question", "name": "Le générateur marche-t-il sur téléphone ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, il est pensé pour le téléphone : les participants ouvrent leur résultat d'un clic, sans application à installer."}}]}</script>
-<script src="/assets/track.js?v=20261207" defer></script>
+<script src="/assets/track.js?v=20261215" defer></script>
 </head>
 <body>
 <nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
@@ -365,7 +366,7 @@ footer .amz{color:#b9cdc5}
 <p class="sous">Recevez une confirmation et un lien de suivi pour renvoyer un e-mail si quelqu'un ne le trouve pas. Vous ne verrez aucun résultat.</p>
 <label for="m-orga">Votre e-mail pour le suivi</label>
 <input id="m-orga" type="email" inputmode="email" autocomplete="email" placeholder="vous@exemple.fr">
-<label class="coche nlcoche"><input type="checkbox" id="m-rappel"> <span><b>Oui, prévenez-moi l'an prochain</b> pour refaire le tirage en 2 minutes, et envoyez-moi vos meilleures idées cadeaux avant les fêtes. Pas plus de 2 e-mails par mois, désinscription en un clic.</span></label>
+<label class="coche nlcoche"><input type="checkbox" id="m-rappel"> <span><b>🎄 Me prévenir pour le tirage de Noël 2027</b>, pour le refaire en 2 minutes, et recevoir vos meilleures idées cadeaux avant les fêtes. Pas plus de 2 e-mails par mois, désinscription en un clic.</span></label>
 </section>
 
 <button class="btn p" id="tirer">Lancer le tirage</button>
@@ -401,6 +402,12 @@ footer .amz{color:#b9cdc5}
 <div class="paquet" id="paquet" role="button" tabindex="0" aria-label="Ouvrir le paquet"></div>
 <div id="nom" class="cache"><p id="r-qui">Vous offrez un cadeau à</p><div class="pour" id="r-pour"></div><p id="r-budget"></p></div>
 </section>
+<section class="carte cache nlbox" id="nl">
+<h2>🎄 On vous prévient pour Noël 2027 ?</h2>
+<p class="sous">Un rappel l'an prochain pour refaire le tirage en 2 minutes, et nos meilleures idées cadeaux avant les fêtes. Avec l'adresse où vous avez reçu ce tirage. Pas plus de 2 e-mails par mois, désinscription en un clic.</p>
+<button class="btn p" id="nl-ok" style="width:auto;font-size:16px;padding:12px 20px">Oui, prévenez-moi</button>
+<p class="note" id="nl-msg" role="status"></p>
+</section>
 <section class="carte cache" id="r-idees">
 <h2>Des idées à moins de <span id="r-b"></span> €</h2>
 <p class="sous">Une sélection simple pour ne pas chercher pendant des heures. <a id="r-guide" href="/idee-cadeau-20-euros/">Plus d'idées</a></p>
@@ -418,12 +425,7 @@ footer .amz{color:#b9cdc5}
 <textarea id="r-mes" rows="5" maxlength="1600" style="width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d6d0;border-radius:10px" placeholder="Un livre de cuisine italienne&#10;Des chaussettes rigolotes&#10;Un jeu de société pour deux"></textarea>
 <p class="act"><button class="btn p" id="r-mes-ok" style="width:auto">Enregistrer ma liste</button></p><p class="note" id="r-mes-msg" role="status"></p>
 </section>
-<section class="carte cache nlbox" id="nl">
-<h2>Gardez une longueur d'avance 🎁</h2>
-<p class="sous">Recevez nos meilleures idées cadeaux avant les fêtes et un rappel pour le tirage de l'an prochain. Pas plus de 2 e-mails par mois, désinscription en un clic.</p>
-<button class="btn p" id="nl-ok" style="width:auto;font-size:16px;padding:12px 20px">Oui, je veux les idées</button>
-<p class="note" id="nl-msg" role="status"></p>
-</section>
+
 <section class="carte cache" id="r-repas">
 <h2>Qui apporte quoi au repas ?</h2>
 <p class="sous">Un tableau commun à tous les participants du tirage : écrivez directement dedans ce que vous apportez, tout le monde le voit.</p>
@@ -667,7 +669,7 @@ function afficherRes(o){
   var pm=location.hash.match(/[&#]p=(\d+\.\d+\.[a-f0-9]{16})/);
   if(pm){var dejaNl=false;try{dejaNl=localStorage.getItem("qoaq_nl")==="1"}catch(e){}
     if(!dejaNl){$("nl-ok").onclick=function(){var bt=this;bt.disabled=true;bt.textContent="Inscription...";
-      post({action:"abo",p:pm[1]}).then(function(x){if(x.ok){bt.textContent="C'est noté, merci !";$("nl-msg").textContent="Vous recevrez nos idées cadeaux et le rappel de l'an prochain.";setTimeout(function(){$("nl").classList.add("cache")},4000);try{localStorage.setItem("qoaq_nl","1");window.qoaqHit&&window.qoaqHit("lead","newsletter")}catch(e){}}else{bt.disabled=false;bt.textContent="Réessayer"}}).catch(function(){bt.disabled=false;bt.textContent="Réessayer"})};}
+      post({action:"abo",p:pm[1]}).then(function(x){if(x.ok){bt.textContent="C'est noté, merci !";$("nl-msg").textContent="C'est noté : on vous prévient pour Noël 2027, avec nos meilleures idées cadeaux.";setTimeout(function(){$("nl").classList.add("cache")},4000);try{localStorage.setItem("qoaq_nl","1");window.qoaqHit&&window.qoaqHit("lead","newsletter")}catch(e){}}else{bt.disabled=false;bt.textContent="Réessayer"}}).catch(function(){bt.disabled=false;bt.textContent="Réessayer"})};}
   }
   if(o.l&&/^[a-z0-9]{10}$/.test(o.l)){
     var lien="/qui-apporte-quoi/#l="+o.l+"&n="+encodeURIComponent(o.de);$("r-repas-lien").href=lien;
@@ -722,11 +724,11 @@ brancherPartage();
 
 </script>
 <footer><div class="wrap">
-<div class="nlpied"><h2>Ne ratez pas le tirage de l'an prochain</h2><p>Nos meilleures idées cadeaux avant les fêtes et un rappel pour le tirage de l'an prochain. Pas plus de 2 e-mails par mois, désinscription en un clic.</p><form class="nlf" data-src="pied" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m'inscris</button></form><p class="nlm" role="status"></p></div>
+
 <div class="pied">
-<div><h2>Idées cadeaux par budget</h2><div class="pastilles"><a href="/idee-cadeau-5-euros/">5 €</a><a href="/idee-cadeau-10-euros/">10 €</a><a href="/idee-cadeau-15-euros/">15 €</a><a href="/idee-cadeau-20-euros/">20 €</a><a href="/idee-cadeau-25-euros/">25 €</a><a href="/idee-cadeau-30-euros/">30 €</a><a href="/idee-cadeau-35-euros/">35 €</a><a href="/idee-cadeau-40-euros/">40 €</a><a href="/idee-cadeau-45-euros/">45 €</a><a href="/idee-cadeau-50-euros/">50 €</a><a href="/idee-cadeau-55-euros/">55 €</a><a href="/idee-cadeau-60-euros/">60 €</a><a href="/idee-cadeau-65-euros/">65 €</a><a href="/idee-cadeau-70-euros/">70 €</a><a href="/idee-cadeau-75-euros/">75 €</a><a href="/idee-cadeau-80-euros/">80 €</a><a href="/idee-cadeau-85-euros/">85 €</a><a href="/idee-cadeau-90-euros/">90 €</a><a href="/idee-cadeau-95-euros/">95 €</a><a href="/idee-cadeau-100-euros/">100 €</a></div>
+<div><h2>Idées cadeaux</h2><div class="pastilles"><a href="/idee-cadeau-10-euros/">10 €</a><a href="/idee-cadeau-20-euros/">20 €</a><a href="/idee-cadeau-30-euros/">30 €</a><a href="/idee-cadeau-50-euros/">50 €</a><a href="/guides/">Tous</a></div>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
-<div><h2>Guides</h2><ul><li><a href="/regles-pere-noel-secret/">Père Noël secret</a></li><li><a href="/pere-noel-secret-famille/">Père Noël secret en famille</a></li><li><a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a></li><li><a href="/tirage-au-sort-secret-santa-whatsapp/">Secret Santa sur WhatsApp</a></li><li><a href="/idee-cadeau-secret-santa-homme/">Idée cadeau Secret Santa homme</a></li><li><a href="/idee-cadeau-secret-santa-femme/">Idée cadeau Secret Santa femme</a></li><li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/recommander-qui-offre-a-qui/">Recommander le site</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
+<div><h2>Guides</h2><ul><li><a href="/regles-pere-noel-secret/">Père Noël secret</a></li><li><a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
 </div>
 <div class="bas">
 <p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>

@@ -41,9 +41,9 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid 
 .paquet:after{content:"";position:absolute;left:0;right:0;top:58px;height:24px;background:var(--or)}
 .paquet.ouvert{transform:scale(.6) rotate(-8deg);opacity:.25}
 @media (prefers-reduced-motion:reduce){.paquet{transition:none}}
-.idees{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
-.idee{border:1px solid var(--ligne);border-radius:12px;padding:14px;background:#fff}
-.idee b{display:block;margin-bottom:4px}.idee span{display:block;color:var(--gris);font-size:14px;margin-bottom:10px}
+.idees{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}
+.idee{border:1px solid var(--ligne);border-radius:12px;padding:10px;background:#fff;font-size:15px}
+.idee b{display:block;margin-bottom:4px}.idee span{display:block;color:var(--gris);font-size:13px;line-height:1.35;margin-bottom:8px}
 .cache{display:none}
 footer{color:var(--gris);font-size:14px;text-align:center;padding:24px 0 40px}
 @media (max-width:600px){.ruban{width:56px;right:-34px}.hero .wrap{padding-right:40px}}
@@ -227,3 +227,4 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 
 .envies{list-style:none;padding:0;margin:8px 0 0}.envies li{background:#f3f6f4;border-radius:10px;padding:10px 12px;margin:0 0 8px}.envies li a{display:inline-block;margin-left:6px;font-size:14px;color:#1f6b4f;font-weight:700}
 .tenv{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:15px}.tenv th,.tenv td{border-bottom:1px solid #dfe7e3;padding:9px 8px;text-align:left;vertical-align:top}.tenv thead th{background:#f3f6f4}.tenv tbody th{white-space:nowrap;width:30%}.tenv a{font-size:13px;color:#1f6b4f;font-weight:700;margin-left:4px}
+details.plus>summary{cursor:pointer;list-style:none;padding:4px 0;color:var(--vert,#1f6b4f)}details.plus>summary::-webkit-details-marker{display:none}details.plus>summary::after{content:" +";font-weight:700}details.plus[open]>summary::after{content:" −"}details.plus>.carte{box-shadow:none;border:0;padding:12px 0 0;margin:0}

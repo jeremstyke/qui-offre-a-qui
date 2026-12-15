@@ -49,7 +49,7 @@
 <p class="sous">Recevez une confirmation et un lien de suivi pour renvoyer un e-mail si quelqu'un ne le trouve pas. Vous ne verrez aucun résultat.</p>
 <label for="m-orga">Votre e-mail pour le suivi</label>
 <input id="m-orga" type="email" inputmode="email" autocomplete="email" placeholder="vous@exemple.fr">
-<label class="coche nlcoche"><input type="checkbox" id="m-rappel"> <span><b>Oui, prévenez-moi l'an prochain</b> pour refaire le tirage en 2 minutes, et envoyez-moi vos meilleures idées cadeaux avant les fêtes. Pas plus de 2 e-mails par mois, désinscription en un clic.</span></label>
+<label class="coche nlcoche"><input type="checkbox" id="m-rappel"> <span><b>🎄 Me prévenir pour le tirage de Noël 2027</b>, pour le refaire en 2 minutes, et recevoir vos meilleures idées cadeaux avant les fêtes. Pas plus de 2 e-mails par mois, désinscription en un clic.</span></label>
 </section>
 
 <button class="btn p" id="tirer">Lancer le tirage</button>
@@ -77,6 +77,12 @@
 <div class="paquet" id="paquet" role="button" tabindex="0" aria-label="Ouvrir le paquet"></div>
 <div id="nom" class="cache"><p id="r-qui">Vous offrez un cadeau à</p><div class="pour" id="r-pour"></div><p id="r-budget"></p></div>
 </section>
+<section class="carte cache nlbox" id="nl">
+<h2>🎄 On vous prévient pour Noël 2027 ?</h2>
+<p class="sous">Un rappel l'an prochain pour refaire le tirage en 2 minutes, et nos meilleures idées cadeaux avant les fêtes. Avec l'adresse où vous avez reçu ce tirage. Pas plus de 2 e-mails par mois, désinscription en un clic.</p>
+<button class="btn p" id="nl-ok" style="width:auto;font-size:16px;padding:12px 20px">Oui, prévenez-moi</button>
+<p class="note" id="nl-msg" role="status"></p>
+</section>
 <section class="carte cache" id="r-idees">
 <h2>Des idées à moins de <span id="r-b"></span> €</h2>
 <p class="sous">Une sélection simple pour ne pas chercher pendant des heures. <a id="r-guide" href="/idee-cadeau-20-euros/">Plus d'idées</a></p>
@@ -94,12 +100,7 @@
 <textarea id="r-mes" rows="5" maxlength="1600" style="width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d6d0;border-radius:10px" placeholder="Un livre de cuisine italienne&#10;Des chaussettes rigolotes&#10;Un jeu de société pour deux"></textarea>
 <p class="act"><button class="btn p" id="r-mes-ok" style="width:auto">Enregistrer ma liste</button></p><p class="note" id="r-mes-msg" role="status"></p>
 </section>
-<section class="carte cache nlbox" id="nl">
-<h2>Gardez une longueur d'avance 🎁</h2>
-<p class="sous">Recevez nos meilleures idées cadeaux avant les fêtes et un rappel pour le tirage de l'an prochain. Pas plus de 2 e-mails par mois, désinscription en un clic.</p>
-<button class="btn p" id="nl-ok" style="width:auto;font-size:16px;padding:12px 20px">Oui, je veux les idées</button>
-<p class="note" id="nl-msg" role="status"></p>
-</section>
+
 <section class="carte cache" id="r-repas">
 <h2>Qui apporte quoi au repas ?</h2>
 <p class="sous">Un tableau commun à tous les participants du tirage : écrivez directement dedans ce que vous apportez, tout le monde le voit.</p>
