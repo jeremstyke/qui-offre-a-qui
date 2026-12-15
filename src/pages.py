@@ -1177,4 +1177,117 @@ PAGES = [
 <h3>Quelle idée de dernière minute pour un homme de 40 ans ?</h3>
 <p>Une expérience réservable en ligne, une carte cadeau dans son magasin préféré avec un mot personnel, ou des places de spectacle. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> donne aussi des idées immédiates.</p>
 """},
+{
+"slug": "idee-cadeau-ado-15-17-ans",
+"title": "Idée cadeau ado 15 à 17 ans : fille et garçon, par budget",
+"desc": "Idées de cadeaux pour un ado de 15, 16 ou 17 ans, fille ou garçon : par budget (moins de 20 €, 50 €, 100 € et plus) et par passion, sans tomber à côté.",
+"date": "2026-12-15",
+"body": """
+<p>Entre 15 et 17 ans, un ado sait exactement ce qu'il aime, et il le dit rarement aux adultes. Le bon cadeau est donc celui qui colle à sa vie de lycéen : son téléphone, sa musique, ses sorties, sa chambre, ses premiers projets (permis, job d'été, voyage). Voici nos idées par budget et par passion, pour une fille comme pour un garçon, pour Noël comme pour un anniversaire.</p>
+<p>Pas d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez l'ado, indiquez le budget, c'est gratuit et sans compte.</p>
+<h2>La bonne méthode à cet âge : demander sans demander</h2>
+<p>Regardez ce qu'il ou elle utilise tous les jours, ce qui est cassé ou fatigué, et ce dont il parle avec ses amis. Un frère, une sœur ou un parent sait souvent ce qui manque. Et si vous hésitez vraiment, laissez-le choisir : à 16 ans, une carte cadeau bien choisie n'est pas un manque d'effort, c'est souvent ce qui fait le plus plaisir.</p>
+<h2>Cadeaux à moins de 20 €</h2>
+<div class="idees">
+""" + idee("Jeu de société d'ambiance", "Pour les soirées entre amis, sans écran", "jeu de societe ambiance ado") + idee("Carnet ou agenda de lycée design", "Utile tous les jours en cours", "agenda scolaire lycee") + idee("Coque ou PopSocket à son style", "Le petit objet qu'on change souvent", "coque telephone") + idee("Kit de manucure ou de soins", "Pour se faire plaisir à la maison", "coffret soin ado") + """
+</div>
+<h2>Cadeaux entre 20 et 50 €</h2>
+<div class="idees">
+""" + idee("Lampe de bureau LED réglable", "Pour réviser le soir sans s'abîmer les yeux", "lampe de bureau led") + idee("Sac à dos pour le lycée", "Celui qu'il ou elle aura choisi, pas celui de la rentrée de 6e", "sac a dos lycee") + idee("Montre ou bracelet tendance", "Un premier bel accessoire", "montre ado") + idee("Code de la route en ligne ou livre de code", "Pour préparer la conduite accompagnée", "livre code de la route") + """
+</div>
+<h2>Cadeaux entre 50 et 100 €</h2>
+<div class="idees">
+""" + idee("Manette de jeu sans fil", "Pour la console ou le PC", "manette sans fil") + idee("Lisseur ou boucleur de qualité", "Pour celles et ceux qui soignent leur coiffure", "lisseur cheveux") + idee("Clavier et souris gaming", "Pour le joueur sur PC", "clavier souris gaming") + idee("Platine vinyle d'entrée de gamme", "Pour l'ado qui découvre la musique de ses parents", "platine vinyle") + """
+</div>
+<h2>Cadeaux à plus de 100 €</h2>
+<p>Pour un cadeau à plusieurs, pour les 16 ou 18 ans, ou de la part des grands-parents. À cet âge, un gros cadeau utile pour les années qui viennent vaut souvent plus qu'un objet à la mode.</p>
+<div class="idees">
+""" + idee("Tablette pour les cours et les loisirs", "Pour prendre des notes, lire et regarder des séries", "tablette") + idee("Trottinette électrique", "Pour aller au lycée ou au job d'été, avec casque", "trottinette electrique") + idee("Appareil photo hybride d'entrée de gamme", "Pour l'ado passionné d'image", "appareil photo hybride debutant") + idee("Montre connectée", "Sport, sommeil et notifications", "montre connectee") + """
+</div>
+<h2>Par passion</h2>
+<h3>Le joueur</h3>
+<p>Jeu vidéo, console, PC : demandez discrètement le nom de ses jeux et de sa plateforme. Un jeu attendu, un abonnement en ligne ou un accessoire de confort (casque, siège, support) fait mouche. Pour les cartes cadeaux, vérifiez bien la console.</p>
+<h3>Le sportif</h3>
+<p>Une paire de chaussures de son sport, un maillot de son club, une séance d'escalade ou de karting avec ses amis. Pour le matériel, la taille et la marque comptent : demandez à un proche.</p>
+<h3>Le créatif</h3>
+<p>Dessin, musique, couture, vidéo : du bon matériel change tout. Une tablette graphique, un micro pour enregistrer, un carnet de croquis de qualité ou un cours en ligne dans sa discipline.</p>
+<h3>Le futur conducteur</h3>
+<p>Entre 15 et 17 ans, beaucoup commencent la conduite accompagnée. Participer au code, aux premières heures de conduite ou au permis moto (si l'ado en rêve et que vous êtes d'accord) est un cadeau qu'il n'oubliera pas.</p>
+<h3>Celui ou celle qui veut sortir</h3>
+<p>Des places de concert, une entrée au parc d'attractions avec un ami, un bon pour un restaurant entre copains. À cet âge, le moment partagé compte souvent plus que l'objet.</p>
+<h2>Fille ou garçon : faut-il choisir des cadeaux différents ?</h2>
+<p>Moins qu'on ne le croit. Les ados de cet âge partagent les mêmes envies : musique, jeux, sorties, téléphone, style. Partez de ses passions, pas des rayons « fille » ou « garçon ». Un kit de soins plaît à beaucoup de garçons, un jeu vidéo à beaucoup de filles.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Les vêtements choisis sans lui</strong> : le style d'un ado change vite, et un vêtement raté finit au fond du placard.</li>
+<li><strong>Le cadeau « éducatif » déguisé</strong> : un livre de révision n'est pas un cadeau de Noël.</li>
+<li><strong>Le gadget pour enfant</strong> : à 16 ans, on veut être traité comme un grand.</li>
+</ul>
+<h2>Un tirage au sort pour les cousins</h2>
+<p>Dans une grande famille, un échange de cadeaux entre ados évite que chacun achète pour tout le monde. Le tirage au sort sur <a href="/">Qui offre à qui</a> désigne qui offre à qui en 2 minutes, gratuitement et sans compte, chacun reçoit son lien privé. Pour un petit budget de Secret Santa, voyez aussi notre page <a href="/cadeau-secret-santa-ado/">Secret Santa pour un ado</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau pour un ado de 16 ans qui a déjà tout ?</h3>
+<p>Un moment plutôt qu'un objet : places de concert, sortie avec un ami, participation au code ou au permis. Ou une carte cadeau dans sa boutique préférée, avec un mot.</p>
+<h3>Quel budget pour un cadeau d'ado de 15 à 17 ans ?</h3>
+<p>Dans la famille proche, 30 à 80 € est courant à Noël. Pour un anniversaire marquant ou un cadeau à plusieurs, on peut viser plus haut, comme une tablette ou une trottinette.</p>
+<h3>Une carte cadeau, est-ce une bonne idée pour un ado ?</h3>
+<p>Oui, à cet âge c'est souvent très apprécié, à condition de choisir une enseigne qu'il fréquente vraiment. Ajoutez un petit mot pour que ça reste un vrai cadeau.</p>
+"""},
+{
+"slug": "idee-cadeau-ado-12-14-ans",
+"title": "Idée cadeau ado 12 à 14 ans : fille et garçon, par budget",
+"desc": "Idées de cadeaux pour un ado de 12, 13 ou 14 ans, fille ou garçon : par budget (moins de 20 €, 50 €, 100 € et plus) et par passion, pour le collège.",
+"date": "2026-12-15",
+"body": """
+<p>Entre 12 et 14 ans, on n'est plus un enfant, mais pas encore un grand. C'est l'âge du collège, du premier téléphone, des copains qui comptent plus que tout, et des goûts qui changent d'une année à l'autre. Le bon cadeau suit cette envie de grandir, sans viser trop haut. Voici nos idées par budget et par passion, pour une fille comme pour un garçon.</p>
+<p>Pas d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez l'ado, indiquez le budget, c'est gratuit et sans compte.</p>
+<h2>À cet âge, ce qui fait plaisir</h2>
+<p>Trois pistes marchent presque toujours : ce qui l'aide à se sentir plus grand (premier vrai objet à soi, déco de chambre), ce qu'il partage avec ses amis (jeux, sorties, musique), et ce qui nourrit sa passion du moment. Demandez aux parents quelle est cette passion cette année : elle a peut-être changé depuis l'an dernier.</p>
+<h2>Cadeaux à moins de 20 €</h2>
+<div class="idees">
+""" + idee("Jeu de cartes ou de dés rapide", "À sortir à la récré ou en famille", "jeu de cartes famille") + idee("Kit de bracelets ou de perles", "Pour créer et offrir à ses amis", "kit bracelet perles ado") + idee("Casse-tête ou Rubik's Cube", "Pour les esprits curieux", "casse tete cube") + idee("Bande dessinée ou roman jeunesse", "Une série à commencer", "bd ado 12 ans") + """
+</div>
+<h2>Cadeaux entre 20 et 50 €</h2>
+<div class="idees">
+""" + idee("Réveil lumineux", "Pour se lever seul pour le collège", "reveil lumineux") + idee("Ruban LED pour la chambre", "Une chambre à son goût", "ruban led chambre") + idee("Jeu de construction technique", "Pour les bâtisseurs", "jeu construction technique ado") + idee("Kit de science ou d'expériences", "Chimie, robotique, cristaux", "kit science ado") + """
+</div>
+<h2>Cadeaux entre 50 et 100 €</h2>
+<div class="idees">
+""" + idee("Liseuse pour les grands lecteurs", "Des centaines de livres dans le sac de cours", "liseuse") + idee("Robot à programmer", "Pour apprendre à coder en s'amusant", "robot programmable enfant") + idee("Talkies-walkies longue portée", "Pour les jeux dehors entre copains", "talkie walkie longue portee") + idee("Casque de vélo ou de trottinette stylé", "Celui qu'il acceptera vraiment de porter", "casque trottinette ado") + """
+</div>
+<h2>Cadeaux à plus de 100 €</h2>
+<p>Pour un cadeau commun, de la part des grands-parents, ou pour une grande occasion comme l'entrée au collège.</p>
+<div class="idees">
+""" + idee("Console portable", "Pour jouer seul ou avec les copains", "console portable") + idee("Vélo pour aller au collège", "Plus d'autonomie, à condition d'avoir un antivol", "velo ado") + idee("Télescope pour débuter", "Pour les passionnés d'étoiles", "telescope debutant") + idee("Instrument de musique", "Guitare, clavier ou ukulélé, avec quelques cours", "guitare debutant") + """
+</div>
+<h2>Par passion</h2>
+<h3>Le lecteur</h3>
+<p>Mangas, romans d'aventure, BD : demandez la série en cours et offrez les tomes suivants. Une liseuse fait aussi plaisir aux grands lecteurs, surtout pour les vacances.</p>
+<h3>Le bricoleur et le curieux</h3>
+<p>Maquettes, kits de robotique, électronique, expériences : à cet âge, on aime comprendre comment ça marche. Choisissez un niveau adapté pour éviter la frustration.</p>
+<h3>Le sportif</h3>
+<p>Un ballon de son sport, un maillot de son équipe, des protections pour le skate ou le roller, ou une sortie accrobranche, escalade ou trampoline avec un ami.</p>
+<h3>L'artiste</h3>
+<p>Feutres à alcool, carnet de croquis, kit de peinture, appareil photo instantané : du matériel de qualité donne envie de continuer.</p>
+<h3>Le joueur</h3>
+<p>Vérifiez l'âge conseillé (classification PEGI) avant d'offrir un jeu vidéo, et la console utilisée. Un jeu de société moderne est aussi une très bonne alternative aux écrans.</p>
+<h2>Premier téléphone : un cadeau à part</h2>
+<p>Beaucoup de jeunes reçoivent leur premier téléphone à l'entrée au collège ou dans les années qui suivent. C'est une décision de parents : si vous n'êtes pas l'un d'eux, ne l'offrez jamais sans leur accord. Un accessoire (coque, écouteurs, chargeur) est en revanche toujours bienvenu une fois le téléphone là.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le jouet trop enfantin</strong> : à 13 ans, être traité comme un petit vexe vite.</li>
+<li><strong>Le jeu vidéo pour plus grands</strong> : respectez la classification PEGI et l'avis des parents.</li>
+<li><strong>Les vêtements choisis au hasard</strong> : les goûts changent très vite à cet âge.</li>
+</ul>
+<h2>Un échange de cadeaux entre cousins</h2>
+<p>En famille, un tirage au sort entre ados évite les montagnes de cadeaux et fixe un budget juste pour tous. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte, chacun reçoit son lien privé. Pour les plus grands, voyez aussi nos idées <a href="/idee-cadeau-ado-15-17-ans/">pour un ado de 15 à 17 ans</a>, et pour un Secret Santa <a href="/cadeau-secret-santa-ado/">entre ados</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau pour un ado de 13 ans ?</h3>
+<p>Ce qui suit sa passion du moment : un livre ou un manga de sa série, un jeu de société, un kit de science, de la déco pour sa chambre. Demandez aux parents ce qui l'occupe cette année.</p>
+<h3>Quel budget pour un cadeau d'ado de 12 à 14 ans ?</h3>
+<p>Dans la famille proche, 20 à 60 € est courant. Pour un cadeau commun ou une grande occasion, on peut viser une console portable, un vélo ou un instrument.</p>
+<h3>Quel cadeau fille ou garçon de 12 ans ?</h3>
+<p>Partez de ses goûts plutôt que des rayons fille ou garçon : lecture, sport, création, sciences ou jeux plaisent aux deux.</p>
+"""},
+
 ]
