@@ -18,7 +18,7 @@
 - [x] idee-cadeau-femme-40-ans/ (14 déc 2026) | idée cadeau femme 40 ans | 40 à 49 ans, par budget et par profil (demande de Jeremy du 3 déc)
 - [x] idee-cadeau-homme-40-ans/ (14 déc 2026) | idée cadeau homme 40 ans | 40 à 49 ans, par budget et par profil (demande de Jeremy du 3 déc)
 - [x] (15 déc 2026) idee-cadeau-ado-12-14-ans/ | idée cadeau ado 13 ans | 12 à 14 ans, fille et garçon, par budget (demande de Jeremy du 3 déc)
-- [ ] cadeau-ami-qui-divorce/ | cadeau divorce | cadeau pour un ami ou une amie qui divorce et fête de divorce, ton délicat et bienveillant, attentions utiles pour repartir (demande de Jeremy du 3 déc)
+- [x] (15 déc 2026) cadeau-ami-qui-divorce/ | cadeau divorce | cadeau pour un ami ou une amie qui divorce et fête de divorce, ton délicat et bienveillant, attentions utiles pour repartir (demande de Jeremy du 3 déc)
 - [x] idee-cadeau-secret-santa-homme/ | idée cadeau secret santa homme | idées par budget, sans cliché
 - [x] idee-cadeau-secret-santa-femme/ | idée cadeau secret santa femme | idées par budget, sans cliché
 - [x] cadeau-secret-santa-ado/ | cadeau secret santa ado | 12 à 17 ans, par budget
@@ -29,7 +29,7 @@
 - [x] cadeau-secret-santa-dernier-moment/ | cadeau dernière minute | idées livrées vite, cartes cadeaux, fait maison
 - [x] jeux-echange-cadeaux-noel/ | jeu échange cadeaux noël | variantes : cadeau volé, dés, Yankee swap
 - [x] liste-envies-secret-santa/ | liste d'envies secret santa | comment faire une bonne liste, exemples
-- [ ] cadeau-secret-santa-geek/ | cadeau geek secret santa | idées high-tech par budget
+- [x] (15 déc 2026) cadeau-secret-santa-geek/ | cadeau geek secret santa | idées high-tech par budget
 - [ ] cadeau-secret-santa-cuisine/ | cadeau secret santa cuisine | pour les gourmands par budget
 - [ ] cadeau-secret-santa-sport/ | cadeau sportif secret santa | idées par budget
 - [ ] cadeau-secret-santa-lecteur/ | cadeau pour quelqu'un qui aime lire | livres et accessoires

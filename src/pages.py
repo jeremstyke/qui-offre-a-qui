@@ -1290,4 +1290,92 @@ PAGES = [
 <p>Partez de ses goûts plutôt que des rayons fille ou garçon : lecture, sport, création, sciences ou jeux plaisent aux deux.</p>
 """},
 
+{
+"slug": "cadeau-ami-qui-divorce",
+"title": "Cadeau pour un ami qui divorce : idées délicates et utiles",
+"desc": "Quel cadeau pour un ami ou une amie qui divorce ? Attentions délicates, cadeaux utiles pour repartir, fête de divorce : nos idées par budget, avec tact.",
+"date": "2026-12-15",
+"body": """
+<p>Un divorce n'est pas une fête, même quand il est voulu. Votre ami ou votre amie traverse une période où tout bouge : le logement, l'argent, les enfants, les habitudes. Un cadeau à ce moment-là ne sert pas à célébrer, mais à dire « je suis là ». Le bon cadeau est donc discret, utile ou réconfortant, et il colle à ce que vit la personne.</p>
+<p>Besoin d'une idée sur mesure ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes : décrivez la personne, indiquez le budget, c'est gratuit et sans compte.</p>
+<h2>Avant d'offrir : trois questions à se poser</h2>
+<ul>
+<li><strong>Comment le vit-il ou le vit-elle ?</strong> Soulagement, tristesse, colère : le ton du cadeau doit suivre son humeur, pas la vôtre.</li>
+<li><strong>Où en est-il ?</strong> Juste après la séparation, on a besoin de soutien. Quelques mois plus tard, une envie de nouveau départ peut apparaître.</li>
+<li><strong>Y a-t-il des enfants ?</strong> Évitez tout ce qui pourrait blesser l'autre parent si les enfants le voient : pas d'humour sur l'ex.</li>
+</ul>
+<h2>Les attentions qui font du bien</h2>
+<p>Souvent, le plus beau cadeau n'en est pas un : un repas déposé un soir de déménagement, une journée pour l'aider à monter des meubles, une soirée tranquille à deux. Si vous voulez offrir un objet, accompagnez-le d'un mot simple et sincère.</p>
+<div class="idees">
+""" + idee("Coffret de thés ou de tisanes", "Pour les soirées où l'on a besoin de douceur", "coffret the tisane") + idee("Plaid très doux", "Un cocon pour le canapé du nouveau chez-soi", "plaid doux") + idee("Bougie parfumée de qualité", "Une petite attention qui change l'ambiance", "bougie parfumee") + idee("Carnet pour écrire", "Pour poser ses idées et ses projets", "carnet notes") + """
+</div>
+<h2>Des cadeaux utiles pour repartir</h2>
+<p>Après un divorce, beaucoup recommencent avec un logement à équiper, parfois presque vide. Un cadeau pratique, pensé pour ce nouveau départ, est souvent très apprécié, à condition de demander d'abord ce qui manque.</p>
+<div class="idees">
+""" + idee("Petite batterie de cuisine", "Pour cuisiner dès le premier soir", "batterie de cuisine") + idee("Boîte à outils de base", "Pour les meubles et les petits travaux", "boite a outils") + idee("Linge de lit neuf", "Un lit à soi, avec des draps à soi", "parure de lit") + idee("Cafetière ou bouilloire", "Le premier objet qu'on cherche le matin", "cafetiere") + """
+</div>
+<h2>Prendre soin de soi</h2>
+<p>Ces cadeaux disent « pense un peu à toi ». Ils conviennent quand la personne est épuisée, ou qu'elle s'est oubliée pendant la séparation.</p>
+<div class="idees">
+""" + idee("Bon pour un massage ou un spa", "Un vrai moment de pause", "coffret spa massage") + idee("Livre qui aide à tourner la page", "Choisissez un récit positif plutôt qu'un manuel", "livre developpement personnel") + idee("Cours ou atelier", "Poterie, cuisine, danse : une nouvelle activité", "coffret atelier") + idee("Coffret week-end", "Pour souffler loin de chez soi", "coffret week end") + """
+</div>
+<h2>Et une fête de divorce ?</h2>
+<p>Certaines personnes ont envie de marquer le coup, avec un repas entre amis ou une soirée pour tourner la page. Si c'est elle ou lui qui le propose, suivez le mouvement. Si ce n'est pas le cas, ne l'organisez pas pour elle : une fête surprise peut tomber à un très mauvais moment. Et même dans une soirée joyeuse, évitez les cadeaux qui moquent l'ex : ce qui fait rire sur le moment peut laisser un goût amer, surtout s'il y a des enfants.</p>
+<h2>Combien dépenser ?</h2>
+<p>Il n'y a pas de règle. Une attention à 15 ou 20 € avec un mot sincère vaut autant qu'un gros cadeau. Si plusieurs amis veulent participer, un cadeau commun utile (électroménager pour le nouveau logement, bon pour un week-end) fait souvent plus de sens que plusieurs petits objets.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>L'humour sur l'ex ou sur le mariage</strong> : drôle pour vous, pas forcément pour la personne.</li>
+<li><strong>Les objets qui rappellent la vie de couple</strong> : un service pour douze, un cadre photo double.</li>
+<li><strong>L'appli de rencontre ou le « tu vas retrouver quelqu'un »</strong> : laissez-lui choisir son rythme.</li>
+</ul>
+<h2>Questions fréquentes</h2>
+<h3>Faut-il offrir un cadeau à un ami qui divorce ?</h3>
+<p>Ce n'est pas obligatoire. Une présence, un repas ou un coup de main valent souvent plus qu'un objet. Si vous offrez, choisissez quelque chose de doux ou d'utile, avec un mot sincère.</p>
+<h3>Quel cadeau pour une amie qui vient de divorcer ?</h3>
+<p>Un moment pour elle (massage, atelier, week-end), un objet réconfortant (plaid, bougie, thé) ou un cadeau utile pour son nouveau logement, selon ce qu'elle vit.</p>
+<h3>Peut-on organiser une fête de divorce ?</h3>
+<p>Oui si c'est la personne concernée qui le souhaite. Évitez de l'organiser en surprise, et gardez un ton bienveillant, sans moquerie envers l'ex.</p>
+"""},
+{
+"slug": "cadeau-secret-santa-geek",
+"title": "Cadeau Secret Santa geek : idées high-tech par budget",
+"desc": "Idées de cadeaux geek et high-tech pour un Secret Santa : à moins de 10 €, 20 € et 30 €, pour collègues, amis ou famille. Utiles, drôles et pas gadgets.",
+"date": "2026-12-15",
+"body": """
+<p>Vous avez tiré au sort le geek de la bande ? Bonne nouvelle : il y a plein de petits cadeaux high-tech utiles dans les budgets d'un Secret Santa. L'idée n'est pas de lui offrir un gadget qui finira dans un tiroir, mais un accessoire qu'il utilisera tous les jours, ou un clin d'œil à ses passions.</p>
+<p>Pas inspiré ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées adaptées en 30 secondes : décrivez la personne et le budget, c'est gratuit et sans compte.</p>
+<h2>À moins de 10 €</h2>
+<div class="idees">
+""" + idee("Câble de charge tressé", "Celui qu'on n'a jamais en trop", "cable usb c tresse") + idee("Support de téléphone pour le bureau", "Pratique pour les visios", "support telephone bureau") + idee("Organisateur de câbles", "Pour un bureau enfin rangé", "organisateur cable") + idee("Mini casse-tête en métal", "Pour occuper les mains pendant les réunions", "casse tete metal") + """
+</div>
+<h2>Entre 10 et 20 €</h2>
+<div class="idees">
+""" + idee("Tapis de souris XXL", "Le confort du clavier et de la souris", "tapis de souris xxl") + idee("Lampe LED USB pour l'écran", "Pour travailler tard sans fatiguer ses yeux", "lampe ecran usb") + idee("Hub USB compact", "Plus de ports pour l'ordinateur portable", "hub usb c") + idee("Jeu de société geek", "Pour les soirées entre amis", "jeu de societe geek") + """
+</div>
+<h2>Entre 20 et 30 €</h2>
+<div class="idees">
+""" + idee("Batterie externe", "Le téléphone ne tombe plus à plat", "batterie externe") + idee("Support d'ordinateur portable", "Pour garder le dos droit", "support ordinateur portable") + idee("Traceur Bluetooth pour les clés", "Pour celui qui perd tout", "traceur bluetooth cles") + idee("Kit de nettoyage pour écran et clavier", "Simple, mais tout le monde en a besoin", "kit nettoyage ecran clavier") + """
+</div>
+<h2>Le bon réflexe : vérifier son matériel</h2>
+<p>Un câble USB-C pour un iPhone ancien en Lightning, un support trop petit pour son portable : un cadeau tech raté vient souvent d'une incompatibilité. Si vous pouvez, jetez un œil discret à son bureau ou à son téléphone. Sinon, choisissez des accessoires universels, comme une lampe USB, un organisateur de câbles ou un tapis de souris.</p>
+<h2>Geek ne veut pas toujours dire high-tech</h2>
+<p>Certains geeks aiment surtout un univers : jeux vidéo rétro, science-fiction, mangas, jeux de rôle. Un mug ou un objet qui fait référence à sa série ou à son jeu préféré fait souvent plus plaisir qu'un énième chargeur. Repérez ce qui traîne sur son bureau ou son fond d'écran.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le gadget lumineux qui ne sert à rien</strong> : amusant cinq minutes, encombrant ensuite.</li>
+<li><strong>L'accessoire bas de gamme qui chauffe</strong> : pour les chargeurs et batteries, choisissez une marque connue.</li>
+<li><strong>Le jeu vidéo au hasard</strong> : sans connaître sa console et ses goûts, c'est un pari risqué.</li>
+</ul>
+<h2>Organiser le tirage au sort</h2>
+<p>Vous préparez un Secret Santa au bureau ou entre amis ? Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte : chacun reçoit son lien privé, avec le budget et la date. Pour d'autres idées, voyez nos pages <a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a> et <a href="/cadeau-secret-santa-dernier-moment/">cadeau de dernière minute</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau geek à moins de 10 € ?</h3>
+<p>Un câble de charge tressé, un support de téléphone, un organisateur de câbles ou un petit casse-tête en métal : utiles et faciles à trouver.</p>
+<h3>Quel cadeau high-tech pour un Secret Santa à 20 € ?</h3>
+<p>Un tapis de souris XXL, une lampe USB pour l'écran, un hub USB ou un jeu de société geek tiennent dans ce budget.</p>
+<h3>Comment ne pas se tromper avec un cadeau tech ?</h3>
+<p>Vérifiez la compatibilité avec son téléphone ou son ordinateur, ou choisissez un accessoire universel. Pour les batteries et chargeurs, préférez une marque connue.</p>
+"""},
+
 ]
