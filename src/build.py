@@ -102,7 +102,7 @@ def sous(t):
     return x[:1].upper() + x[1:]
 def cartes(liste):
     def _img(q):
-        return f'<img src="/img/{q["slug"]}.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">' if os.path.exists(os.path.join(OUT, 'img', q["slug"] + '.webp')) else ''
+        return ''  # 15 déc 2026 (Jeremy) : cartes sans images
     return '<div class="voir">' + ''.join(f'<a href="/{q["slug"]}/">{_img(q)}<b>{esc(court_titre(q))}</b><span>{esc(sous(q["title"]))}</span></a>' for q in liste) + '</div>'
 
 def amz(s):
