@@ -30,8 +30,8 @@
 - [x] jeux-echange-cadeaux-noel/ | jeu échange cadeaux noël | variantes : cadeau volé, dés, Yankee swap
 - [x] liste-envies-secret-santa/ | liste d'envies secret santa | comment faire une bonne liste, exemples
 - [x] (15 déc 2026) cadeau-secret-santa-geek/ | cadeau geek secret santa | idées high-tech par budget
-- [ ] cadeau-secret-santa-cuisine/ | cadeau secret santa cuisine | pour les gourmands par budget
-- [ ] cadeau-secret-santa-sport/ | cadeau sportif secret santa | idées par budget
+- [x] cadeau-secret-santa-cuisine/ | cadeau secret santa cuisine | pour les gourmands par budget
+- [x] cadeau-secret-santa-sport/ | cadeau sportif secret santa | idées par budget
 - [ ] cadeau-secret-santa-lecteur/ | cadeau pour quelqu'un qui aime lire | livres et accessoires
 - [ ] tirage-au-sort-cadeau-anniversaire/ | échange de cadeaux anniversaire | organiser un échange pour un anniversaire de groupe
 - [ ] saint-nicolas-cadeaux/ | cadeaux saint nicolas | tradition, date, idées pour enfants

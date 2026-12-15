@@ -59,3 +59,5 @@ idee-cadeau-ado-15-17-ans | =cadeau-secret-santa-ado | 0
 idee-cadeau-ado-12-14-ans | board game family | 0
 cadeau-ami-qui-divorce | cozy blanket tea candle | 0
 cadeau-secret-santa-geek | =cadeau-secret-santa-collegue | 0
+cadeau-secret-santa-cuisine | kitchen utensils wooden spoon spices | 0
+cadeau-secret-santa-sport | running shoes water bottle | 0
