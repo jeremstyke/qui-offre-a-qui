@@ -244,6 +244,9 @@ html.rp-embed .rp-grille td.qui input{padding-right:40px}
 .tenv{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:15px}.tenv th,.tenv td{border-bottom:1px solid #dfe7e3;padding:9px 8px;text-align:left;vertical-align:top}.tenv thead th{background:#f3f6f4}.tenv tbody th{white-space:nowrap;width:30%}.tenv a{font-size:13px;color:#1f6b4f;font-weight:700;margin-left:4px}
 details.plus>summary{cursor:pointer;list-style:none;padding:4px 0;color:var(--vert,#1f6b4f)}details.plus>summary::-webkit-details-marker{display:none}details.plus>summary::after{content:" +";font-weight:700}details.plus[open]>summary::after{content:" −"}details.plus>.carte{box-shadow:none;border:0;padding:12px 0 0;margin:0}
 
+.mesenv{margin:20px 0 6px;padding:16px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px}.mesenv h2{margin:0 0 4px;font-size:19px}.mesenv textarea{width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d6d0;border-radius:10px;margin-top:8px}
+ul.envies{list-style:none;padding:0;margin:8px 0}ul.envies li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #dfe7e3}ul.envies li b{flex:1}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -416,6 +419,20 @@ footer .amz{color:#b9cdc5}
 <div class="paquet" id="paquet" role="button" tabindex="0" aria-label="Ouvrir le paquet"></div>
 <div id="nom" class="cache"><p id="r-qui">Vous offrez un cadeau à</p><div class="pour" id="r-pour"></div><p id="r-budget"></p></div>
 </section>
+<section class="carte cache" id="r-envies">
+<h2>Ses envies</h2>
+<div id="r-siennes"><p class="sous">Pas encore de liste d'envies. On vous prévient par e-mail dès qu'elle en écrit une. En attendant, <a id="r-cherche" href="/recherche-cadeaux/">trouvez une idée avec nos filtres</a>.</p></div>
+<div class="mesenv">
+<h2>🎁 Et vous, qu'aimeriez-vous recevoir ?</h2>
+<p class="sous">Une idée par ligne. La personne qui a tiré votre nom la voit et elle est prévenue par e-mail. Vous évitez un cadeau à côté.</p>
+<textarea id="r-mes" rows="4" maxlength="1600" placeholder="Un livre de cuisine italienne&#10;Des chaussettes rigolotes&#10;Un jeu de société"></textarea>
+<p class="act"><button class="btn p" id="r-mes-ok" style="width:auto">Enregistrer ma liste</button></p><p class="note" id="r-mes-msg" role="status"></p>
+</div>
+<details class="plus"><summary><b>Les envies de tout le groupe</b></summary>
+<div id="r-tous"><p class="sous">Personne n'a encore écrit sa liste.</p></div>
+<p class="sous">Le tableau ne dit pas qui offre à qui.</p>
+</details>
+</section>
 <section class="carte cache nlbox" id="nl">
 <h2>🎄 On vous prévient pour Noël 2027 ?</h2>
 <p class="sous">Un rappel l'an prochain pour refaire le tirage en 2 minutes, et nos meilleures idées cadeaux avant les fêtes. Avec l'adresse où vous avez reçu ce tirage. Pas plus de 2 e-mails par mois, désinscription en un clic.</p>
@@ -424,22 +441,11 @@ footer .amz{color:#b9cdc5}
 </section>
 <section class="carte cache" id="r-idees">
 <h2>Des idées à moins de <span id="r-b"></span> €</h2>
-<p class="sous">Une sélection simple pour ne pas chercher pendant des heures. <a id="r-guide" href="/idee-cadeau-20-euros/">Plus d'idées</a></p>
+<p class="sous">Une sélection simple pour ne pas chercher pendant des heures. <a id="r-guide" href="/idee-cadeau-20-euros/">Plus d'idées</a> ou <a href="/recherche-cadeaux/">recherche par passion</a></p>
 <div class="idees" id="grille"></div>
 <div id="r-rappel" class="cache" style="margin:16px 0 0;padding:14px 16px;background:#eef5f1;border:1px solid #cfe3d8;border-radius:14px"><b>📅 Pas le temps d'acheter maintenant ?</b><p style="margin:4px 0 10px">Recevez un seul e-mail 7 jours avant l'échange, avec ses envies et des idées dans votre budget.</p><button type="button" class="btn s petit" id="r-rappel-ok" style="width:auto">Me le rappeler par e-mail</button></div>
 <p style="margin-top:16px"><a class="btn p" id="r-guide2" href="/idee-cadeau-20-euros/">Voir 15 idées à <span id="r-b2"></span> €</a></p>
 </section>
-<section class="carte cache" id="r-envies">
-<h2>Ses envies</h2>
-<div id="r-siennes"><p class="sous">Pas encore de liste d'envies. On vous prévient par e-mail dès qu'elle en écrit une.</p></div>
-<h2 style="margin-top:22px">Les envies de tout le groupe</h2>
-<div id="r-tous"><p class="sous">Personne n'a encore écrit sa liste.</p></div>
-<h2 style="margin-top:22px">Ma liste d'envies</h2>
-<p class="sous">Écrivez ce qui vous ferait plaisir, une idée par ligne. Elle apparaît dans le tableau du groupe, et la personne qui a tiré votre nom est prévenue par e-mail. Le tableau ne dit pas qui offre à qui.</p>
-<textarea id="r-mes" rows="5" maxlength="1600" style="width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d6d0;border-radius:10px" placeholder="Un livre de cuisine italienne&#10;Des chaussettes rigolotes&#10;Un jeu de société pour deux"></textarea>
-<p class="act"><button class="btn p" id="r-mes-ok" style="width:auto">Enregistrer ma liste</button></p><p class="note" id="r-mes-msg" role="status"></p>
-</section>
-
 <section class="carte cache" id="r-repas">
 <h2>Qui apporte quoi au repas ?</h2>
 <p class="sous">Un tableau commun à tous les participants du tirage : écrivez directement dedans ce que vous apportez, tout le monde le voit.</p>
@@ -690,8 +696,8 @@ function afficherRes(o){
     try{var M=JSON.parse(localStorage.getItem("qoaq_listes")||"[]").filter(function(x){return x.id!==o.l});M.unshift({id:o.l,t:o.e,ts:Date.now()});localStorage.setItem("qoaq_listes",JSON.stringify(M.slice(0,12)));localStorage.setItem("qoaq_prenom",o.de)}catch(e){}
   }
   function ouvrir(){if(!$("paquet").classList.contains("ouvert")){if(pm){var d0=false;try{d0=localStorage.getItem("qoaq_nl")==="1"}catch(e){}if(!d0)$("nl").classList.remove("cache")}try{window.qoaqHit&&window.qoaqHit("reveal",o.b)}catch(e){}if(pm){try{post({action:"vu",p:pm[1]}).catch(function(){})}catch(e){}}}$("paquet").classList.add("ouvert");$("nom").classList.remove("cache");$("r-idees").classList.remove("cache");$("r-autre").classList.remove("cache");if($("r-repas").dataset.ok)$("r-repas").classList.remove("cache");envies()}
-  function envies(){if(!pm||o.t==="ange"||$("r-envies").dataset.ok)return;$("r-envies").dataset.ok="1";$("r-envies").classList.remove("cache");
-    function aff(l){var d=$("r-siennes");if(!l||!l.length)return;d.innerHTML='<p class="sous">'+escH(o.a)+' aimerait :</p><ul class="envies">'+l.map(function(x){return'<li><b>'+escH(x)+'</b> <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x)+'&tag=quioffreaqui-21">Chercher sur Amazon</a></li>'}).join("")+"</ul>"}
+  function envies(){if(!pm||o.t==="ange"||$("r-envies").dataset.ok)return;$("r-envies").dataset.ok="1";$("r-envies").classList.remove("cache");try{if(o.b)$("r-cherche").href="/recherche-cadeaux/?b="+o.b}catch(e){}$("r-siennes").addEventListener("click",function(e){var a=e.target.closest("a[data-k]");if(a)try{window.qoaqHit&&window.qoaqHit("amz","envie:"+a.dataset.k)}catch(x){}});
+    function aff(l){var d=$("r-siennes");if(!l||!l.length)return;d.innerHTML='<p class="sous">'+escH(o.a)+' aimerait :</p><ul class="envies">'+l.map(function(x){return'<li><b>'+escH(x)+'</b> <a class="btn s petit" style="width:auto" target="_blank" rel="sponsored nofollow noopener" data-k="'+escH(x)+'" href="https://www.amazon.fr/s?k='+encodeURIComponent(x)+'&tag=quioffreaqui-21">Voir sur Amazon</a></li>'}).join("")+"</ul>"}
     function tab(l){if(!l||!l.length)return;var r=l.map(function(x){var c=(x.items&&x.items.length)?x.items.map(function(i){return escH(i)+' <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(i)+'&tag=quioffreaqui-21">Amazon</a>'}).join("<br>"):'<span class="sous">Pas encore de liste</span>';return"<tr><th>"+escH(x.nom)+"</th><td>"+c+"</td></tr>"}).join("");$("r-tous").innerHTML='<table class="tenv"><thead><tr><th>Qui</th><th>Veut quoi</th></tr></thead><tbody>'+r+"</tbody></table>"}
     function lire(){return post({action:"envies_lire",p:pm[1]}).then(function(j){if(!j.ok)return;aff(j.siennes);tab(j.tous);if(j.mes&&j.mes.length&&!$("r-mes").value)$("r-mes").value=j.mes.join("\n")}).catch(function(){})}
     lire();
@@ -735,7 +741,7 @@ brancherPartage();
 <div class="pied">
 <div><h2>Idées cadeaux</h2><div class="pastilles"><a href="/idee-cadeau-10-euros/">10 €</a><a href="/idee-cadeau-20-euros/">20 €</a><a href="/idee-cadeau-30-euros/">30 €</a><a href="/idee-cadeau-50-euros/">50 €</a><a href="/guides/">Tous</a></div>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
-<div><h2>Guides</h2><ul><li><a href="/regles-pere-noel-secret/">Père Noël secret</a></li><li><a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
+<div><h2>Guides</h2><ul><li><a href="/regles-pere-noel-secret/">Père Noël secret</a></li><li><a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/recherche-cadeaux/">Recherche de cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
 </div>
 <div class="bas">
 <p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>

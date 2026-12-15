@@ -183,7 +183,7 @@ def foot():
 <div class="pied">
 <div><h2>Idées cadeaux</h2><div class="pastilles"><a href="/idee-cadeau-10-euros/">10 €</a><a href="/idee-cadeau-20-euros/">20 €</a><a href="/idee-cadeau-30-euros/">30 €</a><a href="/idee-cadeau-50-euros/">50 €</a><a href="/guides/">Tous</a></div>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
-<div><h2>Guides</h2><ul>{gd}<li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
+<div><h2>Guides</h2><ul>{gd}<li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/recherche-cadeaux/">Recherche de cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
 </div>
 <div class="bas">
 <p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
@@ -289,7 +289,7 @@ for p in PAGES:
 # Page hub des guides
 hub = head("Tous les guides : idées cadeaux et Père Noël secret", "Tous nos guides : idées cadeaux par budget de 5 à 100 €, selon la personne, et conseils pour organiser un Père Noël secret ou un échange de cadeaux.", "/guides/", [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides Qui offre à qui", "url": BASE + "/guides/"}]) + NAV + '<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › Guides</p><h1>Tous les guides</h1><p>Des idées de cadeaux pour chaque budget et chaque personne, et des conseils pour organiser votre échange. Le tirage au sort, lui, se fait en 2 minutes sur <a href="/">la page d\'accueil</a>, sans compte et gratuitement.</p>' + promos_html() + ''.join(f'<h2>{t}</h2>' + cartes([p for p in PAGES if groupe(p) == g]) for g, t in GROUPES) + '</article></main>' + foot()
 _i1 = hub.find('</p>', hub.find('<h1>Tous les guides</h1>')) + 4
-hub = hub[:_i1] + '<a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Vous cherchez pour quelqu\'un en particulier ?</b><small>L\'assistant cadeaux IA vous propose 6 idées sur mesure, dans votre budget, en 30 secondes.</small></span><span class="ia-go">Essayer</span></a>' + hub[_i1:]
+hub = hub[:_i1] + '<p><a class="btn p" style="width:auto;display:inline-block" href="/recherche-cadeaux/">🔎 Rechercher un cadeau par budget et passion</a></p><a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Vous cherchez pour quelqu\'un en particulier ?</b><small>L\'assistant cadeaux IA vous propose 6 idées sur mesure, dans votre budget, en 30 secondes.</small></span><span class="ia-go">Essayer</span></a>' + hub[_i1:]
 w('guides/index.html', hub)
 
 # Liste partagée « qui apporte quoi »
@@ -324,6 +324,12 @@ import idees_page as IP
 _isch = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Assistant cadeaux Qui offre à qui", "url": BASE + "/trouver-un-cadeau/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in IP.FAQ]}]
 w('trouver-un-cadeau/index.html', head(IP.TITRE, IP.DESC, "/trouver-un-cadeau/", _isch) + IP.CSS + NAV + IP.CORPS + IP.JS + foot())
+
+# Recherche de cadeaux avec filtres (15 déc 2026, Jeremy : « comme Drawnames »)
+import recherche_page as RP
+_ritems = RP.collecter(PAGES)
+w('recherche-cadeaux/index.html', head(RP.TITRE, RP.DESC, "/recherche-cadeaux/", [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Recherche de cadeaux Qui offre à qui", "url": BASE + "/recherche-cadeaux/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}]) + RP.CSS + NAV + RP.corps(_ritems, TAG) + foot())
+print("recherche-cadeaux :", len(_ritems), "idées")
 
 # Page de retour newsletter (inscription, désinscription)
 nl = head("Newsletter", "Inscription et désinscription à la newsletter de Qui offre à qui.", "/newsletter/", robots='noindex,follow') + NAV + '''<main class="wrap"><article><h1 id="t">Newsletter</h1><p id="m"></p><p><a class="btn p" style="width:auto;display:inline-block" href="/">Faire un tirage au sort</a></p><p><a href="/guides/">Voir les idées cadeaux</a></p></article></main>
@@ -435,7 +441,7 @@ _kit = f"""<main class="wrap"><article>
 w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-de-noel-en-ligne/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-de-noel-en-ligne/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
@@ -472,6 +478,7 @@ llms = f"""# {SITE}
 ## Outils
 - [Faire un tirage au sort de cadeaux]({BASE}/): l'outil, avec la méthode et la FAQ.
 - [Assistant cadeaux IA]({BASE}/trouver-un-cadeau/): décrivez la personne et le budget, 6 idées de cadeaux sur mesure, gratuit.
+- [Recherche de cadeaux]({BASE}/recherche-cadeaux/): des centaines d'idées de cadeaux filtrées par personne (femme, homme, ado, enfant, collègue), budget et passion, avec un lien vers les prix.
 - [Qui apporte quoi]({BASE}/qui-apporte-quoi/): liste de repas partagée par lien, chacun coche ce qu'il apporte, sans compte.
 
 ## Idées cadeaux par budget

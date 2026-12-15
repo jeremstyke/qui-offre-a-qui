@@ -77,6 +77,20 @@
 <div class="paquet" id="paquet" role="button" tabindex="0" aria-label="Ouvrir le paquet"></div>
 <div id="nom" class="cache"><p id="r-qui">Vous offrez un cadeau à</p><div class="pour" id="r-pour"></div><p id="r-budget"></p></div>
 </section>
+<section class="carte cache" id="r-envies">
+<h2>Ses envies</h2>
+<div id="r-siennes"><p class="sous">Pas encore de liste d'envies. On vous prévient par e-mail dès qu'elle en écrit une. En attendant, <a id="r-cherche" href="/recherche-cadeaux/">trouvez une idée avec nos filtres</a>.</p></div>
+<div class="mesenv">
+<h2>🎁 Et vous, qu'aimeriez-vous recevoir ?</h2>
+<p class="sous">Une idée par ligne. La personne qui a tiré votre nom la voit et elle est prévenue par e-mail. Vous évitez un cadeau à côté.</p>
+<textarea id="r-mes" rows="4" maxlength="1600" placeholder="Un livre de cuisine italienne&#10;Des chaussettes rigolotes&#10;Un jeu de société"></textarea>
+<p class="act"><button class="btn p" id="r-mes-ok" style="width:auto">Enregistrer ma liste</button></p><p class="note" id="r-mes-msg" role="status"></p>
+</div>
+<details class="plus"><summary><b>Les envies de tout le groupe</b></summary>
+<div id="r-tous"><p class="sous">Personne n'a encore écrit sa liste.</p></div>
+<p class="sous">Le tableau ne dit pas qui offre à qui.</p>
+</details>
+</section>
 <section class="carte cache nlbox" id="nl">
 <h2>🎄 On vous prévient pour Noël 2027 ?</h2>
 <p class="sous">Un rappel l'an prochain pour refaire le tirage en 2 minutes, et nos meilleures idées cadeaux avant les fêtes. Avec l'adresse où vous avez reçu ce tirage. Pas plus de 2 e-mails par mois, désinscription en un clic.</p>
@@ -85,22 +99,11 @@
 </section>
 <section class="carte cache" id="r-idees">
 <h2>Des idées à moins de <span id="r-b"></span> €</h2>
-<p class="sous">Une sélection simple pour ne pas chercher pendant des heures. <a id="r-guide" href="/idee-cadeau-20-euros/">Plus d'idées</a></p>
+<p class="sous">Une sélection simple pour ne pas chercher pendant des heures. <a id="r-guide" href="/idee-cadeau-20-euros/">Plus d'idées</a> ou <a href="/recherche-cadeaux/">recherche par passion</a></p>
 <div class="idees" id="grille"></div>
 <div id="r-rappel" class="cache" style="margin:16px 0 0;padding:14px 16px;background:#eef5f1;border:1px solid #cfe3d8;border-radius:14px"><b>📅 Pas le temps d'acheter maintenant ?</b><p style="margin:4px 0 10px">Recevez un seul e-mail 7 jours avant l'échange, avec ses envies et des idées dans votre budget.</p><button type="button" class="btn s petit" id="r-rappel-ok" style="width:auto">Me le rappeler par e-mail</button></div>
 <p style="margin-top:16px"><a class="btn p" id="r-guide2" href="/idee-cadeau-20-euros/">Voir 15 idées à <span id="r-b2"></span> €</a></p>
 </section>
-<section class="carte cache" id="r-envies">
-<h2>Ses envies</h2>
-<div id="r-siennes"><p class="sous">Pas encore de liste d'envies. On vous prévient par e-mail dès qu'elle en écrit une.</p></div>
-<h2 style="margin-top:22px">Les envies de tout le groupe</h2>
-<div id="r-tous"><p class="sous">Personne n'a encore écrit sa liste.</p></div>
-<h2 style="margin-top:22px">Ma liste d'envies</h2>
-<p class="sous">Écrivez ce qui vous ferait plaisir, une idée par ligne. Elle apparaît dans le tableau du groupe, et la personne qui a tiré votre nom est prévenue par e-mail. Le tableau ne dit pas qui offre à qui.</p>
-<textarea id="r-mes" rows="5" maxlength="1600" style="width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d6d0;border-radius:10px" placeholder="Un livre de cuisine italienne&#10;Des chaussettes rigolotes&#10;Un jeu de société pour deux"></textarea>
-<p class="act"><button class="btn p" id="r-mes-ok" style="width:auto">Enregistrer ma liste</button></p><p class="note" id="r-mes-msg" role="status"></p>
-</section>
-
 <section class="carte cache" id="r-repas">
 <h2>Qui apporte quoi au repas ?</h2>
 <p class="sous">Un tableau commun à tous les participants du tirage : écrivez directement dedans ce que vous apportez, tout le monde le voit.</p>
