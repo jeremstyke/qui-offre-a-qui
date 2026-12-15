@@ -166,7 +166,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <body>
 '''
 
-NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="nav-l" href="/qui-apporte-quoi/">Qui apporte quoi</a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
+NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
 
 def nlform(src, clair=False):
     return f'<form class="nlf" data-src="{src}" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m\'inscris</button></form><p class="nlm" role="status"></p>'
@@ -183,7 +183,7 @@ def foot():
 <div class="pied">
 <div><h2>Idées cadeaux par budget</h2><div class="pastilles">{bud}</div>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
-<div><h2>Guides</h2><ul>{gd}<li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/recommander-qui-offre-a-qui/">Recommander le site</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/roue-aleatoire/">Roue aléatoire</a> · <a href="/nombre-aleatoire/">Nombre aléatoire</a> · <a href="/tirage-au-sort-noms/">Tirage de noms</a> · <a href="/pile-ou-face/">Pile ou face</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
+<div><h2>Guides</h2><ul>{gd}<li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/recommander-qui-offre-a-qui/">Recommander le site</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li><li><a href="/guides/"><b>Tous les guides</b></a></li></ul></div>
 </div>
 <div class="bas">
 <p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
@@ -391,7 +391,10 @@ w('generateur-secret-santa/index.html', head("Générateur de Secret Santa en li
 # Outils de hasard (8 déc 2026)
 import outils_hasard as OH
 _oh_nav = '<p class="pastilles clair" style="margin:18px 0 0">' + ''.join(f'<a href="/{o["slug"]}/">{esc(o["h1"])}</a>' for o in OH.OUTILS) + '</p>'
+# 15 déc 2026 (Jeremy) : site recentré sur le tirage, les petits outils de hasard renvoient vers l'accueil.
 for o in OH.OUTILS:
+    w(f'{o["slug"]}/index.html', '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Qui offre à qui ?</title><link rel="canonical" href="https://qui-offre-a-qui.fr/"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/"><script>location.replace("/")</script></head><body><p><a href="/">Faire un tirage au sort de cadeaux</a></p></body></html>\n')
+for o in []:
     _u = f'/{o["slug"]}/'
     _sch = [crumb([{"@type": "ListItem", "position": 2, "name": o["h1"], "item": BASE + _u}]),
             {"@context": "https://schema.org", "@type": "WebApplication", "name": o["h1"], "url": BASE + _u, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
@@ -427,13 +430,13 @@ _kit = f"""<main class="wrap"><article>
 <h2>Une description à reprendre</h2>
 <p>« Qui offre à qui est un site français gratuit pour organiser un Secret Santa ou un échange de cadeaux : on écrit les prénoms, on ajoute des exclusions si besoin (couples, frères et sœurs), et chacun reçoit son résultat par e-mail ou par un lien WhatsApp. Personne, pas même l'organisateur, ne voit qui offre à qui. Chaque participant peut aussi écrire sa liste d'envies. »</p>
 <h2>Nos outils gratuits</h2>
-<ul><li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li><li><a href="/roue-aleatoire/">Roue aléatoire</a>, <a href="/nombre-aleatoire/">nombre aléatoire</a>, <a href="/tirage-au-sort-noms/">tirage au sort de noms</a>, <a href="/pile-ou-face/">pile ou face</a></li></ul>
+<ul><li><a href="/generateur-secret-santa/">Générateur de Secret Santa</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de Noël en ligne</a></li></ul>
 <p>Une question, un partenariat ? Écrivez à <a href="mailto:contact@cvlibre.com">contact@cvlibre.com</a>.</p>
 </article></main>"""
 w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-de-noel-en-ligne/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f"/{o['slug']}/", today, "0.7") for o in OH.OUTILS] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/codes-promo/", today, "0.7"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-de-noel-en-ligne/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
