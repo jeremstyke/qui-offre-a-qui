@@ -505,8 +505,7 @@ function anProchain(T){
   var z=$("an-prochain");if(!z){z=document.createElement("div");z.id="an-prochain";z.style.cssText="margin:18px 0 0;padding:16px 18px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px;color:#1c2b27";$("suivi").parentNode.insertBefore(z,$("suivi").nextSibling)}
   if(!T.g){z.classList.add("cache");return}z.classList.remove("cache");
   var u="https://qui-offre-a-qui.fr/#refaire="+T.id+"."+T.g;
-  z.innerHTML='<b>L\'an prochain, refaites ce tirage en 1 clic</b><p style="margin:6px 0 12px">Mêmes personnes, et personne ne retombe sur la même personne que cette année. Gardez le lien ou ajoutez un rappel à votre agenda pour mi-novembre.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><a class="btn p petit" style="width:auto" id="ap-ics" download="rappel-tirage.ics" href="#">Rappel dans mon agenda</a><button class="btn s petit" id="ap-copie" type="button">Copier le lien</button></div>';
-  $("ap-ics").onclick=function(){this.href=ics(T);try{window.qoaqHit&&window.qoaqHit("partage","rappel-ics")}catch(e){}};
+  z.innerHTML='<b>L\'an prochain, refaites ce tirage en 1 clic</b><p style="margin:6px 0 12px">Mêmes personnes, et personne ne retombe sur la même personne que cette année. Gardez ce lien pour l'an prochain.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn p petit" style="width:auto" id="ap-copie" type="button">Copier le lien</button></div>';
   $("ap-copie").onclick=function(){var b=this;if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){b.textContent="Lien copié ✓"});else prompt("Copiez le lien :",u)};
 }
 function afficherSuivi(T,parts,neuf){
