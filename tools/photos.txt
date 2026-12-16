@@ -62,4 +62,4 @@ cadeau-secret-santa-geek | =cadeau-secret-santa-collegue | 0
 cadeau-secret-santa-cuisine | kitchen utensils | 0
 cadeau-secret-santa-sport | dumbbells yoga mat | 0
 cadeau-secret-santa-lecteur | reading book cozy | 0
-emballage-cadeau-original | kraft paper gift wrapping twine | 0
+emballage-cadeau-original | gift wrapping | 0
