@@ -298,4 +298,75 @@ PAGES_NOEL = [
 <h3>Quand envoyer sa liste ?</h3>
 <p>Juste après le tirage, au moins deux semaines avant l'échange, pour laisser le temps de commander.</p>
 """},
+{
+"slug": "idee-cadeau-derniere-minute",
+"title": "Idée cadeau de dernière minute : 22 idées pour Noël",
+"desc": "Noël approche et vous n'avez rien ? 22 idées de cadeaux de dernière minute : cartes cadeaux par e-mail, coffrets à imprimer, retrait en magasin, fait maison express.",
+"date": "2026-12-16",
+"body": """
+<p>Il reste quelques jours avant Noël, ou quelques heures, et il vous manque encore un cadeau ? Vous n'êtes pas seul : chaque année, une bonne partie des achats de Noël se fait dans la dernière semaine. La bonne nouvelle, c'est qu'un <strong>cadeau de dernière minute</strong> n'a pas besoin d'en avoir l'air. Tout se joue dans le choix de la bonne stratégie selon le temps qu'il vous reste, et dans la présentation.</p>
+<p>Ce guide classe les idées selon le délai dont vous disposez : quelques minutes, une journée, ou deux à trois jours. Pour chaque cas, vous trouverez des idées concrètes et les pièges à éviter.</p>
+
+<h2>Il vous reste quelques minutes : le cadeau qui arrive par e-mail</h2>
+<p>C'est la solution de secours la plus fiable, car elle ne dépend d'aucun transporteur. Les cartes cadeaux numériques s'achètent en ligne et arrivent par e-mail, souvent en moins d'une heure. Sur Amazon, la carte cadeau peut aussi être envoyée par SMS ou programmée pour une date précise, par exemple le matin du 25 décembre.</p>
+<div class="idees">
+""" + idee("Carte cadeau Amazon par e-mail", "Envoi immédiat ou à la date choisie", "carte cadeau amazon e-mail") + idee("Carte cadeau à imprimer", "Avec un design de Noël, à glisser sous le sapin", "carte cadeau imprimable noel") + idee("Abonnement de lecture audio", "Pour le grand lecteur ou celui qui conduit beaucoup", "abonnement audible carte cadeau") + idee("Carte cadeau jeux vidéo", "Le choix le plus sûr pour un ado joueur", "carte cadeau playstation") + """
+</div>
+<p>L'astuce qui change tout : imprimez le code, glissez-le dans une vraie carte de vœux ou une petite boîte, et ajoutez un mot écrit à la main. Le même cadeau paraît alors préparé avec soin, et non acheté dans l'urgence.</p>
+
+<h2>Il vous reste quelques minutes : l'expérience à offrir</h2>
+<p>Offrir un moment plutôt qu'un objet règle à la fois le problème du délai et celui de l'idée. Les coffrets d'expériences, comme ceux de Smartbox, existent en version électronique (e-coffret) envoyée par e-mail : vous l'imprimez et vous l'offrez comme un coffret classique. Vérifiez simplement la date de validité indiquée sur la fiche avant de payer.</p>
+<p>Vous pouvez aussi créer vous-même un « bon pour » : un restaurant à deux, une place de concert, un cours de cuisine, une sortie au bowling. Réservez ou achetez le billet en ligne, puis imprimez un joli bon. C'est souvent le cadeau dont on se souvient le plus longtemps.</p>
+<div class="idees">
+""" + idee("Coffret cadeau expérience", "Bien-être, gastronomie ou aventure", "coffret cadeau experience") + idee("Carnet de bons à offrir", "À remplir avec vos propres « bons pour »", "carnet bons cadeaux a remplir") + """
+</div>
+
+<h2>Il vous reste un jour : la livraison rapide ou le retrait en magasin</h2>
+<p>Sur Amazon, de nombreux produits vendus et expédiés par Amazon sont livrés le lendemain avec Prime, parfois le jour même dans certaines villes. Avant de commander, regardez la date de livraison affichée sous le bouton d'achat : c'est elle qui compte, pas la mention générale « livraison rapide ». Plus on approche du 24 décembre, plus ces délais s'allongent.</p>
+<div class="idees">
+""" + idee("Coffret de thés ou de cafés", "Valeur sûre, plaît à presque tout le monde", "coffret the noel") + idee("Bougie parfumée", "Facile à offrir, jamais de faute de taille", "bougie parfumee coffret") + idee("Jeu de société d'ambiance", "Parfait à ouvrir le soir même en famille", "jeu de societe ambiance") + idee("Plaid tout doux", "Le cadeau cocooning de l'hiver", "plaid polaire doux") + idee("Livre de cuisine", "Pour le gourmand de la famille", "livre de cuisine") + idee("Gourde isotherme", "Utile tous les jours, au sport ou au bureau", "gourde isotherme") + """
+</div>
+<p>Autre option : le retrait en magasin. La Fnac propose par exemple, pour certains produits et dans certains magasins, de commander en ligne et de récupérer l'article environ une heure plus tard, gratuitement. La disponibilité varie selon le produit et le magasin : elle est indiquée au moment de choisir le mode de livraison. De nombreuses enseignes de jouets, de bricolage ou de grande distribution ont un service de retrait similaire.</p>
+
+<h2>Il vous reste deux ou trois jours : le fait maison express</h2>
+<p>Un cadeau fait maison montre que vous avez pris du temps, même si la préparation tient en une soirée. Les idées les plus simples sont souvent les plus appréciées :</p>
+<ul>
+<li><strong>Les biscuits de Noël</strong> en bocal, avec une étiquette à la main.</li>
+<li><strong>La pâte à tartiner maison</strong> ou une confiture, dans un joli pot.</li>
+<li><strong>Le mélange pour chocolat chaud</strong> en couches dans un bocal (cacao, sucre, mini-guimauves).</li>
+<li><strong>Un album photo</strong> imprimé en ligne : vérifiez le délai de fabrication, souvent de plusieurs jours.</li>
+<li><strong>Une playlist ou une lettre</strong> pour quelqu'un qui compte vraiment : ça ne coûte rien et ça touche.</li>
+</ul>
+<div class="idees">
+""" + idee("Bocaux en verre à décorer", "Pour biscuits, chocolat chaud ou confiture", "bocaux en verre cadeau") + idee("Étiquettes et ruban de Noël", "Pour une présentation soignée", "etiquettes cadeau noel kraft") + """
+</div>
+
+<h2>Le dernier recours : le supermarché bien choisi</h2>
+<p>Le 24 au matin, le supermarché reste ouvert. Évitez le coffret générique qui crie « acheté ce matin » et composez plutôt un petit panier : une bonne bouteille ou un jus artisanal, un chocolat de qualité, un fromage ou une terrine, le tout dans un panier ou une boîte. Un panier gourmand composé soi-même paraît toujours plus personnel qu'un coffret tout prêt.</p>
+<div class="idees">
+""" + idee("Panier garni gourmand", "Si vous préférez une version déjà composée", "panier garni gourmand") + idee("Chocolats de Noël", "Le classique qui fait toujours plaisir", "chocolat noel coffret") + """
+</div>
+
+<h2>Les 4 erreurs à éviter dans l'urgence</h2>
+<ul>
+<li><strong>Se fier à « livraison rapide »</strong> sans lire la date exacte : en décembre, les délais changent d'un jour à l'autre.</li>
+<li><strong>Acheter un vendeur tiers inconnu</strong> sur une place de marché : les délais annoncés sont moins fiables.</li>
+<li><strong>Oublier le ticket cadeau</strong> : demandez-le, il permet d'échanger sans montrer le prix.</li>
+<li><strong>Négliger l'emballage</strong> : un papier soigné et une étiquette écrite à la main valent plus qu'un objet plus cher.</li>
+</ul>
+
+<h2>Pour l'an prochain : ne plus finir à la dernière minute</h2>
+<p>La meilleure façon d'éviter la course de décembre, c'est d'organiser les cadeaux tôt et à plusieurs. Avec un <a href="/">tirage au sort Secret Santa</a>, chacun n'a qu'un seul cadeau à trouver, avec un budget fixé à l'avance. Sur Qui offre à qui, le tirage est gratuit et sans compte, et vous pouvez recevoir un rappel par e-mail pour l'an prochain.</p>
+<p>Et si vous ne savez pas quoi offrir, notre <a href="/recherche-cadeaux/">recherche de cadeaux par budget et passion</a> et notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous proposent des idées en quelques secondes. Pour un échange entre collègues, voyez aussi notre guide <a href="/cadeau-secret-santa-dernier-moment/">cadeau Secret Santa de dernière minute</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau offrir le 24 décembre au matin ?</h3>
+<p>Une carte cadeau numérique ou un e-coffret d'expérience, reçus par e-mail et imprimés. Sinon, un panier gourmand composé au supermarché, bien présenté.</p>
+<h3>Une carte cadeau, ce n'est pas trop impersonnel ?</h3>
+<p>Pas si elle est bien choisie et bien présentée : une carte liée à une passion (lecture, jeux vidéo, cuisine) et un mot écrit à la main suffisent à la rendre personnelle.</p>
+<h3>Peut-on programmer l'envoi d'une carte cadeau ?</h3>
+<p>Oui, sur Amazon par exemple, la carte cadeau envoyée par e-mail ou SMS peut être programmée pour une date précise, comme le matin de Noël.</p>
+<h3>Comment savoir si un colis arrivera avant Noël ?</h3>
+<p>Regardez la date de livraison estimée affichée au moment de la commande, pour votre adresse. Si elle tombe après le 24, choisissez une carte cadeau ou le retrait en magasin.</p>
+"""},
 ]
