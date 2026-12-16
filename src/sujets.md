@@ -4,7 +4,15 @@
 - [x] tirage-au-sort-noel-famille/ (sauté le 14 déc 2026 : déjà couvert par pere-noel-secret-famille/) | tirage au sort noel famille | grande famille, enfants, couples exclus, plusieurs foyers, budget unique (PRIORITAIRE avant Noël)
 - [x] secret-santa-avec-exclusions/ (13 déc 2026) | secret santa en ligne avec exclusion | exclure les couples, éviter de retomber sur la même personne que l'an dernier (PRIORITAIRE avant Noël)
 - [x] secret-santa-derniere-minute/ (sauté le 14 déc 2026 : déjà couvert par cadeau-secret-santa-dernier-moment/) | secret santa dernière minute | organiser un tirage à quelques jours de Noël : délais, cadeaux livrés vite, bons et expériences (PRIORITAIRE avant Noël)
-- [ ] slug/ | requête visée | angle
+# (modèle de ligne : - [ ] slug/ | requête visée | angle)
+- [ ] idee-cadeau-noel-maman/ | idée cadeau noël maman | par budget et par profil, cadeaux livrables avant le 24 (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [ ] idee-cadeau-noel-papa/ | idée cadeau noël papa | par budget et par profil, sans cliché (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [ ] idee-cadeau-noel-couple/ | cadeau noël couple | cadeaux à offrir à un couple : expériences, maison, jeux à deux (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [ ] idee-cadeau-noel-grand-mere/ | idée cadeau noël grand-mère | souvenirs, confort, moments partagés ; lien vers vieillir-chez-soi.fr si utile (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [ ] idee-cadeau-noel-grand-pere/ | idée cadeau noël grand-père | par budget et par passion (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [ ] idee-cadeau-noel-belle-mere/ | cadeau belle-mère noël | idées sûres quand on la connaît peu (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [ ] idee-cadeau-noel-enfant-par-age/ | idée cadeau noël enfant | de 3 à 11 ans, par âge et par budget (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [ ] cadeau-noel-moins-de-20-euros/ | cadeau noël moins de 20 euros | idées utiles et jolies, lien vers les pages par budget (PRIORITAIRE avant Noël, ajouté le 16 déc)
 - [x] theme-secret-santa/ | idée thème secret santa | 20 thèmes (publié le 28 nov, mots-clés peu concurrentiels)
 - [x] message-secret-santa/ | message secret santa | 6 textes à copier (publié le 28 nov)
 - [x] appli-secret-santa/ | appli secret santa | comparatif honnête applis et sites, sans téléchargement (peu concurrentiel, prioritaire)
@@ -32,10 +40,10 @@
 - [x] (15 déc 2026) cadeau-secret-santa-geek/ | cadeau geek secret santa | idées high-tech par budget
 - [x] cadeau-secret-santa-cuisine/ | cadeau secret santa cuisine | pour les gourmands par budget
 - [x] cadeau-secret-santa-sport/ | cadeau sportif secret santa | idées par budget
-- [ ] cadeau-secret-santa-lecteur/ | cadeau pour quelqu'un qui aime lire | livres et accessoires
+- [x] (16 déc 2026) cadeau-secret-santa-lecteur/ | cadeau pour quelqu'un qui aime lire | livres et accessoires
 - [ ] tirage-au-sort-cadeau-anniversaire/ | échange de cadeaux anniversaire | organiser un échange pour un anniversaire de groupe
-- [ ] saint-nicolas-cadeaux/ | cadeaux saint nicolas | tradition, date, idées pour enfants
-- [ ] emballage-cadeau-original/ | emballage cadeau original | idées simples et zéro déchet
+- [x] saint-nicolas-cadeaux/ (sauté le 16 déc 2026 : date passée, le 6 déc) | cadeaux saint nicolas | tradition, date, idées pour enfants
+- [x] (16 déc 2026) emballage-cadeau-original/ | emballage cadeau original | idées simples et zéro déchet
 
 # Occasions de l'année (après le 24 déc : mercredi et vendredi). Prendre en priorité un sujet dont la date « dès » est passée, sinon le premier sujet « toute l'année ».
 - [ ] idee-cadeau-saint-valentin-petit-budget/ | cadeau saint valentin pas cher | idées par budget 10 à 50 € | dès 2027-01-13

@@ -1473,4 +1473,112 @@ PAGES = [
 <p>Choisissez un accessoire universel : gourde isotherme, serviette microfibre ou rouleau de massage. Évitez les vêtements et le matériel technique.</p>
 """},
 
+
+{
+"slug": "cadeau-secret-santa-lecteur",
+"title": "Cadeau pour quelqu'un qui aime lire : idées par budget",
+"desc": "Idées de cadeaux pour un grand lecteur : livres, liseuse, marque-pages, lampe de lecture, à moins de 10, 20, 30 et 50 €. Pour Noël ou un Secret Santa.",
+"date": "2026-12-16",
+"body": """
+<p>Pour quelqu'un qui aime lire, le meilleur cadeau n'est pas toujours un livre. Le risque est réel d'offrir un titre déjà lu, ou un roman qui ne correspond pas à ses goûts. Les accessoires de lecture, eux, tombent presque toujours juste : une bonne lampe, un repose-livre, un carnet pour noter ses citations préférées. Et si vous tenez au livre, il existe des façons de limiter le risque, on y revient plus bas.</p>
+<p>Besoin d'une piste plus précise ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez de la personne, gratuitement et sans compte.</p>
+<h2>À moins de 10 € : la petite attention du lecteur</h2>
+<p>Dans un Secret Santa à petit budget, visez l'objet qu'un lecteur utilise à chaque page.</p>
+<div class="idees">
+""" + idee("Marque-pages magnétiques", "Ils pincent la page sans l'abîmer", "marque page magnetique") + idee("Pince-pages en bois", "Pour lire d'une main, livre ouvert", "pince page livre") + idee("Carnet de lecture", "Pour garder la trace de ses livres et de ses notes", "carnet de lecture") + idee("Thé ou infusion en vrac", "Le compagnon des soirées de lecture", "coffret the") + """
+</div>
+<h2>Entre 10 et 20 € : le confort de lecture</h2>
+<p>On passe aux objets qui rendent la lecture plus agréable, au lit comme dans le canapé.</p>
+<div class="idees">
+""" + idee("Lampe de lecture à pince", "Pour lire au lit sans réveiller l'autre", "lampe de lecture pince") + idee("Repose-livre réglable", "Le livre tient seul, les mains sont libres", "support livre lecture") + idee("Pochette de protection pour livre", "Pour emporter son roman dans le sac sans corner la couverture", "pochette livre") + idee("Jeu de société littéraire", "Pour ceux qui aiment les mots", "jeu de societe mots") + """
+</div>
+<h2>Entre 20 et 30 € : le cadeau qu'on garde longtemps</h2>
+<div class="idees">
+""" + idee("Plaid doux pour le canapé", "Le coin lecture devient un cocon", "plaid polaire doux") + idee("Coussin de lecture", "Pour lire assis au lit sans mal au dos", "coussin de lecture") + idee("Lampe tour de cou", "Deux faisceaux qui éclairent la page, pas la chambre", "lampe tour de cou lecture") + idee("Tampon ex-libris personnalisé", "Pour signer sa bibliothèque", "tampon ex libris") + """
+</div>
+<h2>Autour de 50 € et plus : le grand cadeau</h2>
+<p>Pour un proche plutôt que pour un Secret Santa, ou si vous vous associez à plusieurs.</p>
+<div class="idees">
+""" + idee("Liseuse électronique", "Des centaines de livres dans la poche, lisible au soleil", "liseuse") + idee("Housse pour liseuse", "À offrir avec la liseuse ou seule s'il en a déjà une", "housse liseuse") + idee("Bibliothèque murale d'angle", "Pour ranger les livres qui débordent", "etagere livres murale") + idee("Abonnement de livres audio", "Pour lire en voiture ou en marchant", "abonnement livre audio") + """
+</div>
+<h2>Offrir un livre sans se tromper</h2>
+<p>Le livre reste le cadeau le plus naturel pour un lecteur. Pour éviter le doublon, voici trois réflexes simples :</p>
+<ul>
+<li><strong>Choisissez une parution récente</strong> d'un auteur qu'il aime : moins de chances qu'il l'ait déjà.</li>
+<li><strong>Glissez le ticket cadeau</strong> dans le paquet : en librairie comme en ligne, c'est le moyen le plus simple de permettre un échange.</li>
+<li><strong>Préférez la carte cadeau d'une librairie</strong> quand vous ne connaissez pas ses goûts : il choisira lui-même, et le passage en librairie fait partie du plaisir.</li>
+</ul>
+<p>Autre idée qui plaît beaucoup : offrir un livre que vous avez aimé, avec un petit mot qui explique pourquoi. Même s'il ne le lit pas tout de suite, le geste compte.</p>
+<h2>Liseuse ou livres papier ?</h2>
+<p>Une liseuse séduit ceux qui lisent beaucoup, voyagent ou manquent de place : l'écran à encre électronique se lit comme du papier et la batterie tient longtemps. Mais certains lecteurs tiennent au papier, à l'odeur et à la bibliothèque qui se remplit. Si vous ne savez pas dans quel camp il est, observez : s'il lit déjà sur son téléphone ou sa tablette, la liseuse a de bonnes chances de plaire. S'il garde tous ses livres, restez sur le papier et les accessoires.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le best-seller du moment au hasard</strong> : un grand lecteur l'a souvent déjà lu, ou l'a choisi de ne pas le lire.</li>
+<li><strong>Le livre « pour progresser »</strong> sur un sujet qu'il n'a pas demandé : développement personnel, régime, rangement. Ça peut vexer.</li>
+<li><strong>Le gadget littéraire en plastique</strong> qui finira dans un tiroir : mieux vaut un bel accessoire simple.</li>
+</ul>
+<h2>Organiser le tirage au sort</h2>
+<p>Vous préparez un échange de cadeaux en famille ou au bureau ? Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte : chacun reçoit son lien privé, avec le budget et la date. Pour d'autres idées, voyez nos pages <a href="/liste-envies-secret-santa/">liste d'envies Secret Santa</a> et <a href="/idee-cadeau-derniere-minute/">idée cadeau de dernière minute</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau offrir à quelqu'un qui lit beaucoup ?</h3>
+<p>Un accessoire de lecture qu'il utilisera tous les jours : lampe à pince, repose-livre, coussin de lecture ou carnet pour noter ses lectures. Si vous voulez offrir un livre, ajoutez le ticket cadeau ou préférez une carte cadeau de librairie.</p>
+<h3>Quel cadeau pour un lecteur à moins de 10 € ?</h3>
+<p>Des marque-pages magnétiques, un pince-pages en bois, un carnet de lecture ou un sachet de thé en vrac. Petits prix, mais utilisés à chaque lecture.</p>
+<h3>Faut-il offrir une liseuse à un grand lecteur ?</h3>
+<p>Oui s'il lit beaucoup, voyage ou manque de place. S'il tient à ses livres papier, préférez une lampe de lecture, un coussin ou une belle étagère.</p>
+"""},
+
+{
+"slug": "emballage-cadeau-original",
+"title": "Emballage cadeau original : 12 idées simples et zéro déchet",
+"desc": "Idées d'emballage cadeau original et facile pour Noël : tissu façon furoshiki, papier kraft, bocal, boîte ou carte routière, sans papier jeté.",
+"date": "2026-12-16",
+"body": """
+<p>Un emballage original ne demande ni talent ni gros budget : un torchon, une ficelle et une branche de sapin suffisent souvent à faire plus d'effet qu'un rouleau de papier brillant. Et la plupart de ces idées sont réutilisables, ce qui évite le gros sac de papier déchiré qui part à la poubelle le soir du 24.</p>
+<p>Vous préparez un échange de cadeaux ? Le <a href="/">tirage au sort Qui offre à qui</a> se fait en 2 minutes, sans compte et gratuitement : chacun reçoit son lien privé avec le nom de la personne à gâter.</p>
+<h2>Emballer avec du tissu, façon furoshiki</h2>
+<p>Le furoshiki est une technique japonaise d'emballage avec un carré de tissu noué. Il suffit de poser le cadeau au centre, de rabattre deux coins opposés, puis de nouer les deux autres par-dessus. Le tissu fait partie du cadeau : un foulard, un torchon de cuisine joli, un carré de coton ou une serviette en lin.</p>
+<div class="idees">
+""" + idee("Carrés de tissu furoshiki", "Réutilisables d'année en année", "furoshiki tissu emballage") + idee("Torchons de cuisine à motifs", "L'emballage devient un second cadeau", "torchon cuisine motif noel") + """
+</div>
+<h2>Le papier kraft, simple et chic</h2>
+<p>Le papier kraft brun est facile à plier, ne coûte pas cher et se personnalise à l'infini. Quelques idées pour l'habiller :</p>
+<ul>
+<li><strong>Une ficelle en coton ou en jute</strong> à la place du bolduc, avec une branche de sapin, de romarin ou d'eucalyptus glissée dessous.</li>
+<li><strong>Des dessins au feutre blanc ou doré</strong> : étoiles, flocons, sapins. Même maladroits, ils ont du charme.</li>
+<li><strong>Un tampon</strong> fait maison avec une pomme de terre taillée en étoile et un peu de peinture.</li>
+<li><strong>Le prénom écrit en grand</strong> directement sur le papier : plus besoin d'étiquette.</li>
+</ul>
+<div class="idees">
+""" + idee("Rouleau de papier kraft", "La base de tous les emballages simples", "papier kraft rouleau") + idee("Ficelle en jute ou en coton", "Plus jolie que le bolduc, et sans plastique", "ficelle jute") + idee("Feutres peinture blancs et dorés", "Pour dessiner sur le kraft", "feutre peinture blanc dore") + """
+</div>
+<h2>Recycler ce que vous avez déjà</h2>
+<p>Beaucoup d'emballages originaux se trouvent dans la maison :</p>
+<ul>
+<li><strong>Un bocal en verre</strong> pour les petits cadeaux gourmands, les bonbons ou les cookies maison, avec un carré de tissu sur le couvercle.</li>
+<li><strong>Une boîte à chaussures</strong> recouverte de papier ou peinte : parfaite pour un cadeau fragile ou plusieurs petits objets.</li>
+<li><strong>Une vieille carte routière, des pages de magazine ou du papier journal</strong> : l'effet rétro est garanti, surtout avec une ficelle rouge.</li>
+<li><strong>Le papier des cadeaux de l'an dernier</strong>, soigneusement plié et gardé : il resservira très bien.</li>
+<li><strong>Un sac en tissu</strong> ou un tote bag : pratique pour les cadeaux de forme compliquée.</li>
+</ul>
+<h2>Le petit détail qui change tout</h2>
+<p>Ce qui rend un paquet mémorable, c'est souvent ce qu'on ajoute dessus : une pomme de pin, un bâton de cannelle, une rondelle d'orange séchée, une boule de Noël, un mini sapin en papier. Pour un Secret Santa, une étiquette mystérieuse fait aussi son effet : au lieu du prénom de l'offrant, une devinette ou un indice à résoudre.</p>
+<div class="idees">
+""" + idee("Étiquettes cadeaux en kraft", "À écrire à la main, avec leur ficelle", "etiquette cadeau kraft") + idee("Oranges séchées et pommes de pin déco", "Le parfum de Noël sur le paquet", "decoration naturelle noel orange sechee") + """
+</div>
+<h2>Les cadeaux difficiles à emballer</h2>
+<p>Une bouteille ? Enroulez-la dans un torchon ou une chaussette de Noël. Un objet rond ? Posez-le au centre d'un carré de tissu et nouez les quatre coins au-dessus, comme un baluchon. Un cadeau immatériel (place de concert, bon cadeau, expérience) ? Glissez-le dans une petite boîte avec un indice, ou cachez-le dans une série de paquets qui s'emboîtent : ouvrir devient un jeu.</p>
+<h2>Emballer avec les enfants</h2>
+<p>L'emballage est une activité parfaite pour occuper les enfants pendant les vacances. Donnez-leur du kraft, des tampons, des gommettes et des feutres : ils décorent, vous pliez. Les grands-parents adorent recevoir un paquet décoré par leurs petits-enfants, et chacun repère tout de suite le sien sous le sapin.</p>
+<h2>Combien de temps prévoir ?</h2>
+<p>Comptez quelques minutes par paquet avec du tissu ou du kraft, un peu plus si vous ajoutez des dessins. Le plus simple est de préparer une petite « station d'emballage » le week-end avant les fêtes : ciseaux, ficelle, kraft, étiquettes et décorations naturelles réunis au même endroit. Vous emballerez tout d'un coup, sans courir le 24 au soir.</p>
+<h2>Questions fréquentes</h2>
+<h3>Comment faire un emballage cadeau sans papier ?</h3>
+<p>Utilisez un carré de tissu noué façon furoshiki, un torchon, un foulard, un bocal ou une boîte réutilisée. Le tissu se plie sur toutes les formes et devient un second cadeau.</p>
+<h3>Comment rendre un papier kraft plus festif ?</h3>
+<p>Ajoutez une ficelle en jute, une branche de sapin ou de romarin, des dessins au feutre blanc ou doré, et le prénom écrit en grand. C'est simple, joli et peu coûteux.</p>
+<h3>Quel emballage pour un cadeau de Secret Santa ?</h3>
+<p>Un emballage simple qui garde le mystère : kraft et ficelle, avec une étiquette-devinette à la place du nom de l'offrant. Voyez aussi nos <a href="/jeux-echange-cadeaux-noel/">jeux d'échange de cadeaux</a> pour animer la distribution.</p>
+"""},
+
 ]
