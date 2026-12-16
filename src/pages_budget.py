@@ -1,9 +1,9 @@
 # Guides d'idées cadeaux par tranche de 5 € manquante (25 à 95 €), ajoutés le 28 nov 2026.
 # Règles : vouvoiement, aucun tiret long ni demi-cadratin, aucun prix précis inventé, aucun avis inventé.
-from pages import idee, idee_az
+from pages import idee, idee_az, idee_mibro
 
 def _bloc(titre, idees):
-    return f"<h2>{titre}</h2>\n<div class=\"idees\">\n" + "".join(idee(*i) if len(i) == 3 else idee_az(i[0], i[1], i[3]) for i in idees) + "\n</div>\n"
+    return f"<h2>{titre}</h2>\n<div class=\"idees\">\n" + "".join(idee(*i) if len(i) == 3 else (idee_mibro(i[0], i[1]) if i[3] == "MIBRO" else idee_az(i[0], i[1], i[3])) for i in idees) + "\n</div>\n"
 
 def _page(b, titre, desc, intro, sections, conseils, faq_occasion, voisins):
     corps = f"<p>{intro}</p>\n" + "".join(_bloc(t, l) for t, l in sections)
@@ -109,7 +109,7 @@ _page(75, "Idée cadeau à 75 € : 15 idées de qualité",
  "Un budget de <strong>75 €</strong> permet d'offrir un objet qui dure des années. C'est le bon moment pour un appareil de qualité ou un accessoire élégant. Voici 15 idées.",
  [("Pour la personne qui veut se faire du bien", [("Masseur de pieds électrique", "Le luxe après une longue journée", "masseur de pieds electrique"), ("Lampe de luminothérapie grand format", "Pour l'hiver, au bureau ou à la maison", "lampe luminotherapie 10000 lux"), ("Coffret spa à domicile", "Tout pour un moment de détente", "coffret spa")]),
   ("Pour la personne qui cuisine", [("Cocotte en fonte", "Elle se transmet de génération en génération", "cocotte fonte"), ("Batteur électrique", "Pour la pâtisserie maison", "batteur electrique"), ("Machine sous vide", "Pour conserver plus longtemps", "machine sous vide")]),
-  ("Pour la personne connectée", [("Montre connectée", "Activité, sommeil et notifications", "montre connectee"), ("Enceinte Bluetooth de qualité", "Un son riche dans un format compact", "enceinte bluetooth"), ("Lampe d'ambiance connectée", "Des couleurs pilotées depuis le téléphone", "lampe ambiance connectee")]),
+  ("Pour la personne connectée", [("Montre connectée Mibro", "Activité, sommeil et notifications, compatible iPhone et Android", "", "MIBRO"), ("Enceinte Bluetooth de qualité", "Un son riche dans un format compact", "enceinte bluetooth"), ("Lampe d'ambiance connectée", "Des couleurs pilotées depuis le téléphone", "lampe ambiance connectee")]),
   ("Pour la personne mélomane ou lectrice", [("Platine vinyle valise", "Pour (re)découvrir les vinyles", "platine vinyle valise"), ("Beau livre de photographie", "À feuilleter et à exposer", "beau livre photographie"), ("Casque audio filaire de qualité", "Pour écouter sa musique comme il faut", "casque audio filaire")]),
   ("Pour la personne élégante", [("Sac en cuir", "Un accessoire qui se patine avec le temps", "sac cuir"), ("Montre classique", "Simple et intemporelle", "montre classique"), ("Gants en cuir doublés", "Chauds et élégants", "gants cuir doubles")])],
  ["<strong>Privilégiez la durabilité</strong> : à 75 €, un objet bien fait se garde longtemps.", "<strong>Renseignez-vous sur les goûts</strong> avant un accessoire de mode : couleur, style, matière.", "<strong>Pensez au ticket cadeau</strong>, surtout pour la mode et la tech."],
@@ -151,7 +151,7 @@ _page(90, "Idée cadeau à 90 € : 15 idées pour un beau cadeau",
 _page(95, "Idée cadeau à 95 € : 15 idées de beaux cadeaux",
  "Budget de 95 € ? 15 idées de cadeaux haut de gamme accessibles : tech, cuisine, bien-être, loisirs et plein air.",
  "Un budget de <strong>95 €</strong> frôle la centaine : c'est le moment d'offrir un cadeau marquant, qu'on utilisera pendant des années. Voici 15 idées.",
- [("Pour la personne connectée", [("Écouteurs à réduction de bruit", "Pour le travail et les voyages", "ecouteurs sans fil reduction de bruit"), ("Montre connectée sport", "Suivi complet de l'activité", "montre connectee sport gps"), ("Vidéoprojecteur Full HD", "Pour des soirées cinéma", "videoprojecteur full hd")]),
+ [("Pour la personne connectée", [("Écouteurs à réduction de bruit", "Pour le travail et les voyages", "ecouteurs sans fil reduction de bruit"), ("Montre connectée Mibro sport", "Suivi complet de l'activité, compatible iPhone et Android", "", "MIBRO"), ("Vidéoprojecteur Full HD", "Pour des soirées cinéma", "videoprojecteur full hd")]),
   ("Pour la personne qui cuisine", [("Friteuse sans huile", "Des frites croustillantes sans bain d'huile", "friteuse sans huile"), ("Mixeur plongeant multifonction", "Soupes, purées et sauces", "mixeur plongeant multifonction"), ("Grill électrique", "Pour griller toute l'année", "grill electrique")]),
   ("Pour la personne qui veut se détendre", [("Masseur dos shiatsu", "Comme un massage à domicile", "masseur dos shiatsu"), ("Couverture chauffante", "Pour des soirées bien au chaud", "couverture chauffante"), ("Brosse nettoyante visage", "Pour une routine beauté", "brosse nettoyante visage")]),
   ("Pour la personne passionnée", [("Platine vinyle", "Pour redécouvrir ses albums", "platine vinyle"), ("Drone avec caméra", "De belles images vues du ciel", "drone camera"), ("Jeu de société expert collector", "Pour les grands joueurs", "jeu de societe expert")]),

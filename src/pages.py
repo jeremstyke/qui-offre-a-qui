@@ -12,6 +12,9 @@ def idee_awin(titre, texte, mid, marque, ued=""):
     return f'<div class="idee"><b>{titre}</b><span>{texte}</span><a class="btn s petit" href="{url}" rel="sponsored nofollow">Voir chez {marque}</a></div>'
 def idee_az(titre, texte, ued=""):
     return idee_awin(titre, texte, 115393, "ANITA &amp; ZAHA", ued)
+def idee_mibro(titre, texte, ued="https://www.mibrofit.com/fr/collections/smart-watch"):
+    # 16 déc 2026 (Jeremy) : montres connectées Mibro via Awin (programme 131783)
+    return idee_awin(titre, texte, 131783, "Mibro", ued)
 def idee_bdl(titre, texte, ued=""):
     return idee_awin(titre, texte, 128881, "Bonheur de Lune", ued)
 
@@ -182,7 +185,7 @@ PAGES = [
 <p>Avec <strong>100 €</strong>, on offre un cadeau qui compte : un objet de qualité qu'on garde des années. C'est souvent le budget d'un cadeau commun à plusieurs (un Secret Santa entre collègues qui se cotisent, un cadeau des enfants aux parents) ou d'un échange en famille très proche. Voici des idées qui valent vraiment ce prix.</p>
 <h2>High-tech</h2>
 <div class="idees">
-""" + idee("Casque à réduction de bruit", "Pour les trajets et le télétravail", "casque reduction de bruit") + idee("Liseuse", "Des milliers de livres dans la poche", "liseuse") + idee("Montre connectée", "Sport, sommeil et notifications", "montre connectee") + """
+""" + idee("Casque à réduction de bruit", "Pour les trajets et le télétravail", "casque reduction de bruit") + idee("Liseuse", "Des milliers de livres dans la poche", "liseuse") + idee_mibro("Montre connectée Mibro", "Sport, sommeil et notifications, compatible iPhone et Android") + """
 </div>
 <h2>Cuisine</h2>
 <div class="idees">
@@ -726,7 +729,7 @@ PAGES = [
 <h2>Cadeaux à plus de 100 €</h2>
 <p>Pour un cadeau à plusieurs, pour une compagne ou pour marquer les 30 ans. À plusieurs, chacun met un peu et on vise un objet qu'elle n'aurait jamais acheté seule.</p>
 <div class="idees">
-""" + idee("Montre connectée", "Sport, sommeil, notifications : un objet utilisé tous les jours", "montre connectee femme") + idee("Machine à café à grain ou à capsules haut de gamme", "Pour les amatrices de bon café", "machine a cafe broyeur") + idee("Appareil photo instantané", "Pour garder une trace des moments entre amis", "appareil photo instantane") + idee("Sac de voyage en cuir", "Pour les week-ends improvisés", "sac de voyage cuir femme") + """
+""" + idee_mibro("Montre connectée Mibro", "Sport, sommeil, notifications : un objet utilisé tous les jours, compatible iPhone et Android") + idee("Machine à café à grain ou à capsules haut de gamme", "Pour les amatrices de bon café", "machine a cafe broyeur") + idee("Appareil photo instantané", "Pour garder une trace des moments entre amis", "appareil photo instantane") + idee("Sac de voyage en cuir", "Pour les week-ends improvisés", "sac de voyage cuir femme") + """
 </div>
 <h2>Par profil</h2>
 <h3>La sportive</h3>
@@ -909,7 +912,7 @@ PAGES = [
 <h2>Cadeaux à plus de 100 €</h2>
 <p>Pour un cadeau à plusieurs, pour un compagnon ou pour marquer les 30 ans. À plusieurs, chacun participe un peu et on vise l'objet qu'il n'aurait jamais acheté seul.</p>
 <div class="idees">
-""" + idee("Montre connectée sport", "Course, vélo, sommeil : un objet porté tous les jours", "montre connectee sport homme") + idee("Machine à café avec broyeur", "Pour les amateurs de café en grain", "machine a cafe broyeur") + idee("Casque à réduction de bruit", "Pour le télétravail et les longs trajets", "casque reduction de bruit") + idee("Console de jeux portable", "Pour celui qui jouait plus avant d'avoir moins de temps", "console de jeux portable") + """
+""" + idee_mibro("Montre connectée Mibro sport", "Course, vélo, sommeil : un objet porté tous les jours, compatible iPhone et Android") + idee("Machine à café avec broyeur", "Pour les amateurs de café en grain", "machine a cafe broyeur") + idee("Casque à réduction de bruit", "Pour le télétravail et les longs trajets", "casque reduction de bruit") + idee("Console de jeux portable", "Pour celui qui jouait plus avant d'avoir moins de temps", "console de jeux portable") + """
 </div>
 <h2>Par profil</h2>
 <h3>Le sportif</h3>
@@ -1082,7 +1085,7 @@ PAGES = [
 <h2>Cadeaux à plus de 100 €</h2>
 <p>Pour un cadeau à plusieurs, pour une compagne ou pour marquer les 40 ans. À plusieurs, visez ce qu'elle ne s'achèterait jamais elle-même.</p>
 <div class="idees">
-""" + idee("Montre connectée", "Sommeil, pas, sport : un compagnon de tous les jours", "montre connectee femme") + idee("Machine à café avec broyeur", "Pour les amatrices de bon café", "machine a cafe broyeur") + idee("Appareil photo compact", "Pour garder de vrais souvenirs de famille et de voyage", "appareil photo compact") + idee("Casque à réduction de bruit", "Pour lire, travailler ou voyager au calme", "casque reduction de bruit") + """
+""" + idee_mibro("Montre connectée Mibro", "Sommeil, pas, sport : un compagnon de tous les jours, compatible iPhone et Android") + idee("Machine à café avec broyeur", "Pour les amatrices de bon café", "machine a cafe broyeur") + idee("Appareil photo compact", "Pour garder de vrais souvenirs de famille et de voyage", "appareil photo compact") + idee("Casque à réduction de bruit", "Pour lire, travailler ou voyager au calme", "casque reduction de bruit") + """
 </div>
 <h2>Par profil</h2>
 <h3>L'active et sportive</h3>
@@ -1142,7 +1145,7 @@ PAGES = [
 <h2>Cadeaux à plus de 100 €</h2>
 <p>Pour un cadeau à plusieurs, pour un compagnon ou pour les 40 ans. À plusieurs, chacun donne un peu et on vise l'objet ou l'expérience qu'il n'aurait jamais offert à lui-même.</p>
 <div class="idees">
-""" + idee("Montre connectée sport", "Course, vélo, sommeil : portée tous les jours", "montre connectee sport homme") + idee("Casque à réduction de bruit", "Pour les trajets, le télétravail et les voyages", "casque reduction de bruit") + idee("Barbecue ou plancha de qualité", "Pour celui qui aime recevoir", "plancha gaz") + idee("Drone avec caméra", "Pour filmer les vacances et les balades", "drone camera") + """
+""" + idee_mibro("Montre connectée Mibro sport", "Course, vélo, sommeil : portée tous les jours, compatible iPhone et Android") + idee("Casque à réduction de bruit", "Pour les trajets, le télétravail et les voyages", "casque reduction de bruit") + idee("Barbecue ou plancha de qualité", "Pour celui qui aime recevoir", "plancha gaz") + idee("Drone avec caméra", "Pour filmer les vacances et les balades", "drone camera") + """
 </div>
 <h2>Par profil</h2>
 <h3>Le sportif</h3>
@@ -1202,7 +1205,7 @@ PAGES = [
 <h2>Cadeaux à plus de 100 €</h2>
 <p>Pour un cadeau à plusieurs, pour les 16 ou 18 ans, ou de la part des grands-parents. À cet âge, un gros cadeau utile pour les années qui viennent vaut souvent plus qu'un objet à la mode.</p>
 <div class="idees">
-""" + idee("Tablette pour les cours et les loisirs", "Pour prendre des notes, lire et regarder des séries", "tablette") + idee("Trottinette électrique", "Pour aller au lycée ou au job d'été, avec casque", "trottinette electrique") + idee("Appareil photo hybride d'entrée de gamme", "Pour l'ado passionné d'image", "appareil photo hybride debutant") + idee("Montre connectée", "Sport, sommeil et notifications", "montre connectee") + """
+""" + idee("Tablette pour les cours et les loisirs", "Pour prendre des notes, lire et regarder des séries", "tablette") + idee("Trottinette électrique", "Pour aller au lycée ou au job d'été, avec casque", "trottinette electrique") + idee("Appareil photo hybride d'entrée de gamme", "Pour l'ado passionné d'image", "appareil photo hybride debutant") + idee_mibro("Montre connectée Mibro", "Sport, sommeil et notifications, compatible iPhone et Android") + """
 </div>
 <h2>Par passion</h2>
 <h3>Le joueur</h3>
