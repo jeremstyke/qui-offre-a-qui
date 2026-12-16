@@ -231,3 +231,6 @@ details.plus>summary{cursor:pointer;list-style:none;padding:4px 0;color:var(--ve
 
 .mesenv{margin:20px 0 6px;padding:16px;background:#fdf6e3;border:1px solid #e9d9a6;border-radius:14px}.mesenv h2{margin:0 0 4px;font-size:19px}.mesenv textarea{width:100%;box-sizing:border-box;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d6d0;border-radius:10px;margin-top:8px}
 ul.envies{list-style:none;padding:0;margin:8px 0}ul.envies li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #dfe7e3}ul.envies li b{flex:1}
+
+/* 16 déc 2026 : idées de cadeaux mises en avant dans le haut de l'accueil */
+.hero .idees-hero{position:relative;z-index:1;margin:14px 0 0;font-size:15px}.hero .idees-row{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px}#vue-orga .hero .idees-row{margin-top:6px}#vue-orga .hero .idees-row .ia-hero{margin-top:0;padding:8px 13px;font-size:14px}#vue-orga .hero .idees-hero{margin-top:10px}#vue-orga .hero .ia-hero.ia-2{background:#fff}
