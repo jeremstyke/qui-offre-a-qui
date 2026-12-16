@@ -145,7 +145,7 @@ function ajuste(x){if(!x[1])return x;var now=new Date(),y=now.getFullYear(),md=x
 $("type").onchange=function(){var x=ajuste(DEF[this.value]);$("ev").value=x[0];$("date").value=x[1]};
 try{var tq=(location.search.match(/[?&]t=([a-z]{3,12})/)||[])[1];if(tq&&DEF[tq]){$("type").value=tq;$("type").onchange()}}catch(e){}
 /* 10 déc 2026 (Jeremy) : après un tirage, une fois par semaine, on présente QR Code Gratuit (son autre site) */
-function qrPromo(){
+function qrPromo(){ return; /* 16 déc 2026 (Jeremy) : QR Code Gratuit fermé, plus de promo */
   try{if(Date.now()-(+localStorage.getItem("qoaq_qr")||0)<7*864e5)return;localStorage.setItem("qoaq_qr",String(Date.now()))}catch(e){return}
   setTimeout(function(){
     if(document.getElementById("qr-promo")||document.querySelector("dialog[open]"))return;
