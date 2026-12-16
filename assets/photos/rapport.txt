@@ -1,5 +1,7 @@
 ECHEC cadeau-ami-qui-divorce aucune photo utilisable pour « cozy blanket tea candle »
 ECHEC cadeau-secret-santa-sport aucune photo utilisable pour « dumbbells yoga mat »
+ok cadeau-secret-santa-lecteur Free flat lay reading book (cc0) 1024x683
+ECHEC emballage-cadeau-original aucune photo utilisable pour « kraft paper gift wrapping twine »
 ok pere-noel-secret-famille copie de idee-cadeau-60-euros
 ok secret-santa-a-distance copie de tirage-au-sort-secret-santa-sans-email
 ok cadeau-secret-santa-collegue copie de idee-cadeau-85-euros
