@@ -1478,6 +1478,116 @@ PAGES = [
 
 
 {
+"slug": "idee-cadeau-noel-maman",
+"title": "Idée cadeau de Noël pour maman : idées par budget et par profil",
+"desc": "Idées de cadeaux de Noël pour maman, à moins de 20, 30, 50 € et plus : bien-être, cuisine, souvenirs, sorties. Des idées sûres et livrables avant Noël.",
+"date": "2026-12-16",
+"body": """
+<p>Trouver le cadeau de Noël de sa maman, c'est souvent plus difficile qu'il n'y paraît. Elle répond « rien, je n'ai besoin de rien » chaque année, et pourtant on a envie de lui faire vraiment plaisir. La bonne méthode : partir de ce qu'elle aime faire, pas de ce qu'elle possède. Voici des idées classées par budget puis par profil, pour trouver vite le cadeau qui lui ressemble.</p>
+<p>Besoin d'une piste plus précise ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez d'elle, gratuitement et sans compte.</p>
+<h2>À moins de 20 € : la petite attention qui touche</h2>
+<p>Un petit budget n'empêche pas un beau cadeau, surtout s'il montre que vous avez pensé à elle.</p>
+<div class="idees">
+""" + idee("Bougie parfumée", "Pour les soirées d'hiver, choisissez une odeur douce", "bougie parfumee") + idee("Coffret de thés ou d'infusions", "Le moment cocooning de la fin de journée", "coffret the infusion") + idee("Mug personnalisé", "Avec une photo de famille ou un petit mot", "mug personnalise photo") + idee("Chaussons douillets", "Le cadeau utile qu'on adopte tout l'hiver", "chaussons femme chauds") + """
+</div>
+<h2>Entre 20 et 50 € : le cadeau qu'elle gardera</h2>
+<div class="idees">
+""" + idee("Plaid doux pour le canapé", "Elle y pensera à chaque soirée télé", "plaid doux") + idee("Coffret de soins pour les mains", "Pratique en hiver, quand le froid abîme la peau", "coffret soin mains") + idee("Cadre photo numérique", "Rempli avec les photos de la famille, il change tous les jours", "cadre photo numerique") + idee("Livre de recettes d'un chef qu'elle aime", "Pour celle qui cuisine pour tout le monde", "livre de recettes") + """
+</div>
+<h2>Autour de 50 € et plus : le grand cadeau</h2>
+<p>Si vous vous associez avec vos frères et sœurs, ou si vous voulez marquer le coup cette année.</p>
+<div class="idees">
+""" + idee("Coffret bijou", "Un bijou simple et élégant qu'elle portera souvent", "coffret bijou femme") + idee_mibro("Montre connectée", "Pour suivre ses pas, son sommeil et ses messages au poignet") + idee("Appareil de massage", "Pour détendre le dos et la nuque après la journée", "appareil massage") + idee("Coffret expérience", "Un massage, un atelier ou un dîner, à vivre quand elle veut", "coffret experience") + """
+</div>
+<h2>Idées selon son profil</h2>
+<h3>La maman qui adore cuisiner</h3>
+<p>Un beau tablier, une cocotte en fonte, des épices du monde ou un cours de cuisine. Évitez les gadgets qui encombrent : elle préfère un bel outil qu'elle utilisera vraiment.</p>
+<h3>La maman qui n'a jamais le temps</h3>
+<p>Offrez-lui du temps plutôt qu'un objet : un massage, une journée au spa, ou un bon fait maison « je m'occupe du repas du dimanche pendant un mois ». C'est souvent le cadeau qui la touche le plus.</p>
+<h3>La maman nature et jardin</h3>
+<p>Des gants de jardinage de qualité, une jardinière d'aromatiques, une mangeoire pour les oiseaux ou un beau livre sur les plantes.</p>
+<h3>La maman qui aime lire</h3>
+<p>Une lampe de lecture, une liseuse, un coussin de lecture. Nos idées pour <a href="/cadeau-secret-santa-lecteur/">les grands lecteurs</a> marchent aussi très bien pour une maman.</p>
+<h2>Le cadeau souvenir : celui qui fait pleurer (de joie)</h2>
+<p>Pour beaucoup de mamans, le plus beau cadeau, c'est un souvenir partagé. Quelques idées faciles :</p>
+<ul>
+<li><strong>Un livre photo</strong> de l'année ou de votre enfance, avec quelques mots écrits à la main.</li>
+<li><strong>Une lettre</strong> où vous lui dites ce qu'elle vous a appris. Glissée dans le paquet, elle compte souvent plus que l'objet.</li>
+<li><strong>Un moment rien qu'à deux</strong> : un restaurant, une expo, une balade, avec la date déjà fixée.</li>
+</ul>
+<h2>Ne pas rater la livraison avant Noël</h2>
+<p>Juste avant les fêtes, les délais de livraison s'allongent. Regardez toujours la date de livraison annoncée au moment de commander, pas seulement le prix. S'il est trop tard, les coffrets expérience, cartes cadeaux et abonnements se reçoivent souvent par e-mail et s'impriment en quelques minutes. Nos idées de <a href="/idee-cadeau-derniere-minute/">cadeaux de dernière minute</a> peuvent vous dépanner.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>L'électroménager « pour la maison »</strong> (aspirateur, fer à repasser) sauf si elle l'a demandé : on offre une corvée.</li>
+<li><strong>Le produit minceur ou anti-âge</strong> : le message peut être mal pris.</li>
+<li><strong>Le parfum au hasard</strong> : c'est très personnel. Si elle a un parfum fétiche, reprenez celui-là.</li>
+</ul>
+<h2>Un Noël en famille avec un tirage au sort</h2>
+<p>Dans les grandes familles, beaucoup font un Père Noël secret : chacun offre un seul cadeau, plus soigné, au lieu d'un petit cadeau à tout le monde. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à sa maman qui a tout ?</h3>
+<p>Offrez une expérience ou un souvenir plutôt qu'un objet : un moment à deux, un livre photo, un massage ou un atelier. Ce sont les cadeaux qui comptent le plus pour celles qui « n'ont besoin de rien ».</p>
+<h3>Quel cadeau pour maman à moins de 20 € ?</h3>
+<p>Une bougie parfumée, un coffret de thés, un mug personnalisé avec une photo ou des chaussons douillets. Ajoutez un petit mot écrit à la main, c'est souvent ce qui la touchera le plus.</p>
+<h3>Que faire si on s'y prend au dernier moment ?</h3>
+<p>Misez sur ce qui se reçoit par e-mail : coffret expérience, carte cadeau, abonnement. Imprimez-le et glissez-le dans une jolie enveloppe avec une lettre.</p>
+"""},
+
+{
+"slug": "idee-cadeau-noel-papa",
+"title": "Idée cadeau de Noël pour papa : idées par budget, sans cliché",
+"desc": "Idées de cadeaux de Noël pour papa, à moins de 20, 30, 50 € et plus, selon ses passions : cuisine, bricolage, sport, jardin. Sans la cravate habituelle.",
+"date": "2026-12-16",
+"body": """
+<p>Le cadeau de Noël de papa finit trop souvent en cravate, en chaussettes ou en bouteille achetée la veille. Pourtant, il suffit de partir de ce qu'il aime faire le week-end pour trouver un cadeau qui lui ressemble vraiment. Voici des idées par budget, puis par passion, sans les clichés habituels.</p>
+<p>Vous hésitez encore ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez de lui, gratuitement et sans compte.</p>
+<h2>À moins de 20 € : le petit cadeau malin</h2>
+<div class="idees">
+""" + idee("Couteau de poche", "Un classique qu'il gardera des années", "couteau de poche") + idee("Lampe frontale", "Pour le bricolage, le jardin ou la balade du soir", "lampe frontale") + idee("Coffret d'épices pour barbecue", "Pour le roi du grill", "coffret epices barbecue") + idee("Jeu de cartes ou de société rapide", "Pour les fins de repas en famille", "jeu de societe famille") + """
+</div>
+<h2>Entre 20 et 50 € : le cadeau qui sert vraiment</h2>
+<div class="idees">
+""" + idee("Coffret d'outils de précision", "Tournevis et embouts pour les petites réparations", "coffret tournevis precision") + idee("Thermos ou mug isotherme", "Le café reste chaud pendant toute la matinée", "mug isotherme") + idee("Enceinte Bluetooth", "Pour la musique au garage, à l'atelier ou au jardin", "enceinte bluetooth") + idee("Livre sur sa passion", "Histoire, sport, cuisine ou voyage : visez son sujet favori", "beau livre") + """
+</div>
+<h2>Autour de 50 € et plus : le grand cadeau</h2>
+<p>Pour un cadeau à plusieurs, ou pour une année où vous voulez lui faire une vraie surprise.</p>
+<div class="idees">
+""" + idee_mibro("Montre connectée", "Pour suivre ses activités et recevoir ses appels au poignet") + idee("Perceuse visseuse sans fil", "Le cadeau que tout bricoleur utilise", "perceuse visseuse sans fil") + idee("Coffret dégustation", "Un week-end, un repas ou une visite à vivre ensemble", "coffret degustation") + idee("Casque audio sans fil", "Pour écouter sa musique ou ses podcasts tranquillement", "casque audio sans fil") + """
+</div>
+<h2>Idées selon sa passion</h2>
+<h3>Le papa bricoleur</h3>
+<p>Un niveau laser, une lampe de travail rechargeable, un mètre ruban de qualité ou une boîte à outils bien organisée. Demandez discrètement à sa compagne ou regardez son établi : vous verrez vite ce qui manque.</p>
+<h3>Le papa cuisinier ou fan de barbecue</h3>
+<p>Un thermomètre de cuisson, un bon couteau de chef, un tablier en cuir ou un livre de recettes de grillades. Les idées de notre guide <a href="/cadeau-secret-santa-cuisine/">cadeaux pour ceux qui aiment cuisiner</a> fonctionnent aussi pour lui.</p>
+<h3>Le papa sportif</h3>
+<p>Une gourde isotherme, un rouleau de massage pour la récupération, un brassard pour courir ou des chaussettes techniques. Plus d'idées dans notre guide <a href="/cadeau-secret-santa-sport/">cadeaux pour un sportif</a>.</p>
+<h3>Le papa jardinier</h3>
+<p>Un sécateur de qualité, des gants solides, un récupérateur d'eau de pluie ou un nichoir à installer ensemble au printemps.</p>
+<h2>Le cadeau qui marque : du temps ensemble</h2>
+<p>Beaucoup de pères ne demandent rien, mais apprécient énormément un moment partagé. Un match, un concert, une pêche, un restaurant ou une journée de bricolage chez lui. Écrivez la date sur une carte, avec une phrase sincère : c'est souvent le cadeau dont il parlera le plus.</p>
+<h2>Un cadeau qui accompagne ses projets de l'année</h2>
+<p>Autre bonne piste : penser à ce qu'il prévoit pour l'année qui vient. Il parle de refaire le jardin ? Un bon outil ou un livre de jardinage. Il veut se remettre au sport ? Une paire de chaussettes techniques, une gourde et une inscription à une course locale. Il rêve d'un voyage ? Un guide de la région et un carnet de route. Un cadeau qui montre que vous l'avez écouté vaut toujours plus qu'un objet coûteux choisi au hasard.</p>
+<h2>Commander à temps pour Noël</h2>
+<p>Avant les fêtes, les délais de livraison s'allongent. Vérifiez la date de livraison affichée au moment de commander, et pas seulement le prix. S'il est trop tard, pensez aux cadeaux qui se reçoivent par e-mail (coffret, place de match ou de concert, abonnement) : voyez nos idées de <a href="/idee-cadeau-derniere-minute/">cadeaux de dernière minute</a>.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>La cravate et les boutons de manchette</strong>, sauf s'il en porte vraiment tous les jours.</li>
+<li><strong>Le gadget électronique « rigolo »</strong> qui ne servira qu'une fois.</li>
+<li><strong>L'outil premier prix</strong> : un bricoleur préfère un seul bon outil à une mallette fragile.</li>
+</ul>
+<h2>Un seul cadeau par personne grâce au tirage au sort</h2>
+<p>Dans beaucoup de familles, on tire au sort qui offre à qui : chacun fait un seul cadeau, mieux choisi. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à un papa qui n'a besoin de rien ?</h3>
+<p>Un moment partagé (match, concert, restaurant, sortie pêche) ou un cadeau autour de sa passion. Les expériences laissent plus de souvenirs qu'un objet de plus.</p>
+<h3>Quel cadeau pour papa à moins de 20 € ?</h3>
+<p>Un couteau de poche, une lampe frontale, un coffret d'épices pour barbecue ou un jeu de société rapide. Simples, utiles et loin des clichés.</p>
+<h3>Quel cadeau original pour un papa bricoleur ?</h3>
+<p>Un niveau laser, une lampe de travail rechargeable ou un coffret d'outils de précision. Regardez ce qui manque à son établi plutôt que d'acheter une grosse mallette.</p>
+"""},
+
+{
 "slug": "cadeau-secret-santa-lecteur",
 "title": "Cadeau pour quelqu'un qui aime lire : idées par budget",
 "desc": "Idées de cadeaux pour un grand lecteur : livres, liseuse, marque-pages, lampe de lecture, à moins de 10, 20, 30 et 50 €. Pour Noël ou un Secret Santa.",
