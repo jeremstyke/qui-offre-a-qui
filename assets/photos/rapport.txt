@@ -1,7 +1,7 @@
 ECHEC cadeau-ami-qui-divorce aucune photo utilisable pour « cozy blanket tea candle »
 ECHEC cadeau-secret-santa-sport aucune photo utilisable pour « dumbbells yoga mat »
-ECHEC idee-cadeau-noel-maman aucune photo utilisable pour « mother christmas gift »
-ok idee-cadeau-noel-papa Santa claus bag gifts candle (cc0) 1024x809
+ECHEC idee-cadeau-noel-maman aucune photo utilisable pour « woman holding gift box »
+ECHEC idee-cadeau-noel-papa aucune photo utilisable pour « man holding gift box »
 ok pere-noel-secret-famille copie de idee-cadeau-60-euros
 ok secret-santa-a-distance copie de tirage-au-sort-secret-santa-sans-email
 ok cadeau-secret-santa-collegue copie de idee-cadeau-85-euros
