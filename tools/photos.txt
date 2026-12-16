@@ -63,5 +63,5 @@ cadeau-secret-santa-cuisine | kitchen utensils | 0
 cadeau-secret-santa-sport | dumbbells yoga mat | 0
 cadeau-secret-santa-lecteur | reading book cozy | 0
 emballage-cadeau-original | gift wrapping | 0
-idee-cadeau-noel-maman | christmas gift candle | 0
+idee-cadeau-noel-maman | wrapped christmas presents | 1
 idee-cadeau-noel-papa | wrapped christmas presents | 0
