@@ -436,6 +436,29 @@ Deno.serve(async (req) => {
     await alerteMoi(court(b.sujet, 120) || "Alerte", (Array.isArray(b.lignes) ? b.lignes : []).slice(0, 10).map((x: unknown) => court(x, 200)));
     return J({ ok: true });
   }
+  if (b.action === "resume") {
+    const { data: sec } = await sb.from("tm_cfg").select("v").eq("k", "alerte_secret").maybeSingle();
+    if (!sec?.v || String(b.s || "") !== sec.v) return J({ ok: false }, 403);
+    const jour = new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris" }).format(new Date());
+    const debut = new Date(new Date(jour + "T00:00:00Z").getTime() - 2 * 3600e3).toISOString();
+    const { data: ts } = await sb.from("qoaq_tirages").select("id,ev,occasion,budget,nb,envoyes,echecs,orga_contact,mode,created_at").gte("created_at", debut).order("created_at");
+    const L = (ts || []).filter((t: any) => new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris" }).format(new Date(t.created_at)) === jour);
+    const nP = (L as any[]).reduce((a, t) => a + (t.nb || 0), 0);
+    const occ: Record<string, number> = {};
+    for (const t of L as any[]) occ[t.occasion || "autre"] = (occ[t.occasion || "autre"] || 0) + 1;
+    const env = (L as any[]).reduce((a, t) => a + (t.envoyes || 0), 0), ech = (L as any[]).reduce((a, t) => a + (t.echecs || 0), 0);
+    const tests = (L as any[]).filter((t) => t.orga_contact === MOI).length;
+    const heure = (d: string) => new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit" }).format(new Date(d));
+    const lignes = [
+      `Tirages aujourd'hui : ${L.length}${tests ? ` (dont ${tests} test${tests > 1 ? "s" : ""} à toi)` : ""}`,
+      `Participants : ${nP}`,
+      `E-mails envoyés : ${env}${ech ? `, échecs : ${ech}` : ""}`,
+      `Occasions : ${Object.entries(occ).map(([k, v]) => `${k} ${v}`).join(", ") || "aucune"}`,
+      ...(L as any[]).slice(-6).map((t) => `${heure(t.created_at)} : ${court(t.ev || "Tirage", 60)}${t.budget ? ` (${t.budget} €)` : ""}`),
+    ];
+    await alerteMoi(`🎁 Résumé du jour : ${L.length} tirage${L.length > 1 ? "s" : ""}, ${nP} participants`, lignes);
+    return J({ ok: true, tirages: L.length });
+  }
   if (b.action === "vu") {
     const m = /^(\d+)\.(\d+)\.([a-f0-9]{16})$/.exec(String(b.p || ""));
     if (!m || (await sig(+m[1], +m[2])) !== m[3]) return J({ ok: false }, 400);
@@ -594,6 +617,7 @@ Deno.serve(async (req) => {
   const nOk = oks.slice(0, avecMail.length).filter(Boolean).length;
   await sb.from("qoaq_tirages").update({ envoyes: oks.filter(Boolean).length, echecs: oks.filter((x) => !x).length }).eq("id", row.id);
   const { count: nJour } = await sb.from("qoaq_tirages").select("id", { count: "exact", head: true }).gte("created_at", new Date(new Date().toDateString()).toISOString());
-  await alerteMoi(`🎁 Nouveau tirage : ${ev} (${P.length} pers.)`, [`Événement : ${ev}`, `Occasion : ${occ || "?"}`, `Participants : ${P.length}`, `Budget : ${budget ? budget + " €" : "non précisé"}`, `Mails envoyés : ${nOk}/${avecMail.length}`, `Sans e-mail (lien) : ${sansMail.length}`, `Organisateur avec e-mail : ${orga ? (orga === MOI ? "toi (test)" : "oui") : "non"}`, `Tirages aujourd'hui : ${nJour ?? "?"}`]);
+  // 16 déc 2026 (Jeremy) : plus d'alerte à chaque tirage, seulement un résumé par jour (action "resume") ; on garde l'alerte si des e-mails n'ont pas pu partir.
+  if (nOk < avecMail.length) await alerteMoi(`⚠️ Tirage avec e-mails non envoyés : ${ev} (${P.length} pers.)`, [`Événement : ${ev}`, `Occasion : ${occ || "?"}`, `Participants : ${P.length}`, `Budget : ${budget ? budget + " €" : "non précisé"}`, `Mails envoyés : ${nOk}/${avecMail.length}`, `Sans e-mail (lien) : ${sansMail.length}`, `Organisateur avec e-mail : ${orga ? (orga === MOI ? "toi (test)" : "oui") : "non"}`, `Tirages aujourd'hui : ${nJour ?? "?"}`]);
   return J({ ok: nOk === avecMail.length, envoyes: nOk, id: row.id, g: row.gestion, liste: listeId, evite, participants: await etat(row.id) });
 });
