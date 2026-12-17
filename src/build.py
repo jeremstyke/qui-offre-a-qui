@@ -11,7 +11,7 @@ TAG = 'quioffreaqui-21'
 INDEXNOW = 'da4540821acf4048569bad7fbedc3ee1'
 CSS = open(os.path.join(HERE, 'tool.css')).read()
 EXTRA_CSS = """
-.joko{border:1px solid #cfe9d9;background:#f3fbf6;border-radius:14px;padding:16px 18px;margin:26px 0}.joko p{margin:6px 0 12px}.joko code{background:#fff;border:1px solid #cfe9d9;padding:1px 6px;border-radius:6px;font-weight:700}.joko small{display:block;margin-top:10px;color:#6b7772;font-size:12px}
+.joko{border:2px solid #2fae66;background:#effaf3;border-radius:14px;padding:16px 18px;margin:26px 0}.joko p{margin:6px 0 12px}.joko code{background:#fff;border:1px solid #cfe9d9;padding:1px 6px;border-radius:6px;font-weight:700}.joko small{display:block;margin-top:10px;color:#6b7772;font-size:12px}
 
 /* 17 déc 2026 (Jeremy) : une bannière AdSense discrète, marquée Publicité, avec de l'espace autour */
 .pub{margin:34px auto;text-align:center;clear:both}.pub::before{content:"Publicité";display:block;font-size:11px;color:#8a9692;margin-bottom:6px}.pub:has(ins[data-ad-status="unfilled"]),.pub:not(:has(ins iframe)){margin:0}.pub:has(ins[data-ad-status="unfilled"])::before,.pub:not(:has(ins iframe))::before{display:none}
@@ -148,7 +148,7 @@ def promos_html():
 PUB = '<div class="pub"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8638687738606649" data-ad-slot="2602875234" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>'
 
 # 17 déc 2026 (Jeremy) : parrainage Joko (cashback sur les achats de cadeaux)
-JOKO = '<div class="joko"><b>💚 Récupérez de l\'argent sur vos cadeaux avec Joko</b><p>Joko est une appli gratuite de cashback : elle vous rembourse une partie de vos achats chez plus de 4 000 marques. Inscrivez-vous avec le code <code>ttadtw</code> pour recevoir 5 € de bonus, versés une fois que vous avez cumulé 5 € de cashback dans les 90 jours.</p><a class="btn" href="https://hellojoko.app.link/tyX38HoTyP" rel="sponsored nofollow noopener" target="_blank">Télécharger Joko</a><small>Lien de parrainage : le site reçoit un bonus si vous vous inscrivez, sans surcoût pour vous.</small></div>'
+JOKO = '<div class="joko"><b>💚 Récupérez de l\'argent sur vos cadeaux avec Joko</b><p>Joko est une appli gratuite de cashback : elle vous rembourse une partie de vos achats chez plus de 4 000 marques. Inscrivez-vous avec le code <code>ttadtw</code> pour recevoir 5 € de bonus, versés une fois que vous avez cumulé 5 € de cashback dans les 90 jours.</p><a class="btn" style="background:#2fae66" onclick="try{window.qoaqHit&&qoaqHit(\'joko\',\'guide\')}catch(e){}" href="https://hellojoko.app.link/tyX38HoTyP" rel="sponsored nofollow noopener" target="_blank">Télécharger Joko</a><small>Lien de parrainage : le site reçoit un bonus si vous vous inscrivez, sans surcoût pour vous.</small></div>'
 
 def head(title, desc, path, schema=None, robots='index,follow'):
     _slug = path.strip('/')
@@ -293,13 +293,13 @@ for p in PAGES:
     _ip = body.find(_ia) + len(_ia) if _ia in body else -1
     _apres = [h for h in _hs if h > _ip + 5] if _ip > 0 else _hs[1:]
     if _apres:
-        body = body[:_apres[0]] + PUB + body[_apres[0]:]
+        body = body[:_apres[0]] + JOKO + PUB + body[_apres[0]:]
     oth = [q for q in PAGES if q['slug'] != p['slug']]
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
     rel = (_g[_i % len(_g):] + _g[:_i % len(_g)])[:2] + (_b[_i % len(_b):] + _b[:_i % len(_b)])[:1]
     related = '<h2>À lire aussi</h2>' + cartes(rel)
-    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{cta}{JOKO}{related}</article></main>' + foot()
+    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{cta}{related}</article></main>' + foot()
     w(f'{p["slug"]}/index.html', html_)
 
 # Page hub des guides
