@@ -256,6 +256,7 @@ ul.envies{list-style:none;padding:0;margin:8px 0}ul.envies li{display:flex;justi
 .ast-ic{font-size:20px;flex:0 0 auto}.ast-t{flex:1;min-width:0;line-height:1.3}.ast-t b{display:block;font-size:15px}.ast-t small{color:#6b7772;font-size:13px}
 .ast-go{flex:0 0 auto;font-weight:700;font-size:14px;color:#123d34;background:#eef2f0;border-radius:999px;padding:7px 12px;text-decoration:none}
 .lienbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.jk-code{font:700 13px/1 inherit;font-family:inherit;color:#123d34;background:#eef2f0;border:1px dashed #9cc4ad;border-radius:6px;padding:2px 6px;cursor:pointer}
 
 .joko{border:2px solid #2fae66;background:#effaf3;border-radius:14px;padding:16px 18px;margin:26px 0}.joko p{margin:6px 0 12px}.joko code{background:#fff;border:1px solid #cfe9d9;padding:1px 6px;border-radius:6px;font-weight:700}.joko small{display:block;margin-top:10px;color:#6b7772;font-size:12px}
 
@@ -652,7 +653,8 @@ function afficherRes(o){
   // 17 déc 2026 (Jeremy) : parrainage Joko bien visible après la révélation (cashback sur l'achat du cadeau)
   (function(){var jk=document.getElementById("r-joko");if(!jk){jk=document.createElement("div");jk.id="r-joko";var ref=document.getElementById("r-ia")||g;ref.parentNode.insertBefore(jk,ref.nextSibling)}
     jk.className="astuce";jk.style.cssText="";
-    jk.innerHTML='<span class="ast-ic" aria-hidden="true">💚</span><span class="ast-t"><b>Récupérez de l\'argent sur ce cadeau</b><small>Code ttadtw : 5 € offerts. Lien parrainé.</small></span><a class="ast-go" target="_blank" rel="sponsored nofollow noopener" href="https://hellojoko.app.link/tyX38HoTyP">Joko</a>';
+    jk.innerHTML='<span class="ast-ic" aria-hidden="true">💚</span><span class="ast-t"><b>Récupérez de l\'argent sur ce cadeau</b><small>Code <button type="button" class="jk-code" data-c="ttadtw">ttadtw 📋</button> : 5 € offerts. Lien parrainé.</small></span><a class="ast-go" target="_blank" rel="sponsored nofollow noopener" href="https://hellojoko.app.link/tyX38HoTyP">Joko</a>';
+    var cc=jk.querySelector(".jk-code");cc.onclick=function(){var t=function(){cc.textContent="Copié ✓";setTimeout(function(){cc.textContent="ttadtw 📋"},1800)};try{navigator.clipboard.writeText("ttadtw").then(t,t)}catch(e){t()}try{window.qoaqHit&&window.qoaqHit("joko","copie")}catch(e){}};
     jk.querySelector("a").addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("joko","reveal")}catch(e){}});})();
   (function(){var rp=$("r-rappel"),pr=location.hash.match(/[&#]p=(\d+\.\d+\.[a-f0-9]{16})/);if(!rp||!pr||o.t==="ange"||!o.d)return;var j=Math.round((new Date(o.d+"T12:00")-new Date())/864e5);if(j<3)return;var cle="qoaq_rappel_"+pr[1];var deja=false;try{deja=localStorage.getItem(cle)==="1"}catch(e){}rp.classList.remove("cache");var bt=$("r-rappel-ok");if(deja){bt.disabled=true;bt.textContent="Rappel prévu ✓";return}
     bt.onclick=function(){bt.disabled=true;bt.textContent="Un instant...";var nlc=$("r-nl-ck");if(nlc&&nlc.checked){post({action:"abo",p:pr[1]}).then(function(y){if(y.ok){try{localStorage.setItem("qoaq_nl","1");window.qoaqHit&&window.qoaqHit("lead","newsletter")}catch(e){}}}).catch(function(){})}post({action:"rappel_ok",p:pr[1]}).then(function(x){if(x.ok){bt.textContent="Rappel prévu ✓";try{localStorage.setItem(cle,"1");window.qoaqHit&&window.qoaqHit("etape","rappel-ok")}catch(e){}}else{bt.disabled=false;bt.textContent="Réessayer"}}).catch(function(){bt.disabled=false;bt.textContent="Réessayer"})};})();
