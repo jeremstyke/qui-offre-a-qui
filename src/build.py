@@ -6,7 +6,7 @@ from urllib.parse import quote_plus
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)
 BASE = 'https://qui-offre-a-qui.fr'
-SITE = 'Qui offre à qui'
+SITE = 'Qui offre à qui\u00a0?'  # 17 déc 2026 (Jeremy) : le nom porte le point d'interrogation partout
 TAG = 'quioffreaqui-21'
 INDEXNOW = 'da4540821acf4048569bad7fbedc3ee1'
 CSS = open(os.path.join(HERE, 'tool.css')).read()
@@ -166,7 +166,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{BASE}{path}">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:image" content="{BASE}{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(title)}"><meta property="og:site_name" content="Qui offre à qui"><meta name="twitter:image" content="{BASE}{img}"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:card" content="summary_large_image"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:image" content="{BASE}{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(title)}"><meta property="og:site_name" content="Qui offre à qui ?"><meta name="twitter:image" content="{BASE}{img}"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:card" content="summary_large_image"><meta property="og:locale" content="fr_FR">
 {FAVICON}
 {FONTS}
 <style>{CSS}{EXTRA_CSS}</style>
@@ -176,7 +176,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <body>
 '''
 
-NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
+NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui ?</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
 
 def nlform(src, clair=False):
     return f'<form class="nlf" data-src="{src}" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m\'inscris</button></form><p class="nlm" role="status"></p>'
@@ -518,7 +518,7 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 - Contact : contact@cvlibre.com
 """
 w('llms.txt', llms)
-w('site.webmanifest', json.dumps({"name": "Qui offre à qui", "short_name": "Qui offre à qui", "start_url": "/", "display": "standalone", "background_color": "#123d34", "theme_color": "#123d34", "lang": "fr", "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False))
+w('site.webmanifest', json.dumps({"name": "Qui offre à qui ?", "short_name": "Qui offre à qui", "start_url": "/", "display": "standalone", "background_color": "#123d34", "theme_color": "#123d34", "lang": "fr", "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False))
 w('CNAME', 'qui-offre-a-qui.fr\n')
 w(f'{INDEXNOW}.txt', INDEXNOW)
 w('.nojekyll', '')
