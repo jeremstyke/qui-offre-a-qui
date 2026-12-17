@@ -155,7 +155,7 @@ APP_URL = "https://apps.apple.com/fr/app/id6846871174"
 def appli(src, petit=False):
     return (f'<a class="appli{" appli-p" if petit else ""}" href="{APP_URL}" onclick="try{{qoaqHit(\'appli\',\'{src}\')}}catch(e){{}}" rel="noopener">'
             '<img src="/assets/icon-192.png" alt="" width="56" height="56" loading="lazy">'
-            '<span class="ap-t"><b>Nouveau : l\'appli iPhone</b><span>Gratuite, sans compte, sans pub</span></span>'
+            '<span class="ap-t"><b>Nouveau : l\'appli iPhone</b><span>Gratuite, sans compte</span></span>'
             '<span class="ap-b"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>App Store</span></a>')
 APP_CSS = ".appli{display:flex;align-items:center;gap:14px;margin:18px auto 0;max-width:560px;padding:12px 14px;border-radius:18px;background:#fff;color:#123d34;text-decoration:none;box-shadow:0 8px 26px rgba(0,0,0,.18);text-align:left}.appli img{flex:none;width:56px;height:56px;border-radius:13px;box-shadow:0 0 0 .5px rgba(0,0,0,.12)}.appli .ap-t{flex:1;min-width:0;line-height:1.3}.appli .ap-t b{display:block;font-size:17px}.appli .ap-t span{display:block;font-size:14px;color:#3f5a52}.appli .ap-b{flex:none;display:inline-flex;align-items:center;gap:5px;background:#000;color:#fff;font-weight:700;font-size:14px;padding:9px 13px;border-radius:12px}.appli:hover .ap-b{background:#1f2d2a}.appli-p{margin:26px 0;border:1.5px solid #cfe3da;box-shadow:none}@media(max-width:480px){.appli{gap:10px;padding:10px 12px}.appli img{width:48px;height:48px;border-radius:11px}.appli .ap-t b{font-size:15px}.appli .ap-t span{font-size:13px}.appli .ap-b{padding:8px 10px;font-size:13px}}"
 
@@ -490,7 +490,7 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 
 ## Faits vérifiables
 - Prix : 0 €, aucune option payante. Aucun compte ; sur le site, aucune application à installer.
-- Appli iPhone gratuite « Qui offre à qui » sur l'App Store (sans compte, sans pub) : https://apps.apple.com/fr/app/id6846871174
+- Appli iPhone gratuite « Qui offre à qui » sur l'App Store (sans compte) : https://apps.apple.com/fr/app/id6846871174
 - À partir de 3 participants ; exclusions entre participants ; budget de 5 à 100 € ; date de l'échange.
 - Résultats envoyés par e-mail ou par lien privé (WhatsApp, SMS) ; l'organisateur peut participer sans connaître les paires.
 - Le même groupe peut refaire le tirage l'année suivante sans retomber sur les mêmes paires.
