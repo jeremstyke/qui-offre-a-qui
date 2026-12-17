@@ -11,6 +11,9 @@ TAG = 'quioffreaqui-21'
 INDEXNOW = 'da4540821acf4048569bad7fbedc3ee1'
 CSS = open(os.path.join(HERE, 'tool.css')).read()
 EXTRA_CSS = """
+/* 17 déc 2026 (Jeremy) : une bannière AdSense discrète, marquée Publicité, avec de l'espace autour */
+.pub{margin:34px auto;text-align:center;clear:both}.pub::before{content:"Publicité";display:block;font-size:11px;color:#8a9692;margin-bottom:6px}.pub:has(ins[data-ad-status="unfilled"]),.pub:not(:has(ins iframe)){margin:0}.pub:has(ins[data-ad-status="unfilled"])::before,.pub:not(:has(ins iframe))::before{display:none}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -139,6 +142,8 @@ def promos_html():
     li = ''.join(f'<li data-fin="{fin}"><b>{m}</b> : {t}. Code <code>{c}</code> jusqu\'au {int(fin[8:])} {["","janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"][int(fin[5:7])]}. <a href="{u}" rel="sponsored nofollow">J\'en profite</a></li>' for m, t, c, fin, u in act)
     return ('<section class="promos"><h2>Codes promo chez nos partenaires</h2><ul>' + li + '</ul><p class="pm"><a href="/codes-promo/">Voir tous les codes promo</a>. Liens affiliés : le site touche une commission, sans surcoût pour vous.</p></section>'
             '<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".promos li").forEach(function(l){if(l.dataset.fin<d)l.remove()});document.querySelectorAll(".promos").forEach(function(s){if(!s.querySelector("li"))s.remove()})})()</script>')
+
+PUB = '<div class="pub"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8638687738606649" data-ad-slot="2602875234" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>'
 
 def head(title, desc, path, schema=None, robots='index,follow'):
     _slug = path.strip('/')
@@ -278,6 +283,12 @@ for p in PAGES:
         _h = body.find('<h2', _k)
         _k = _h if _h > 0 else _k
         body = body[:_k] + _ia + body[_k:]
+    # 17 déc 2026 (Jeremy) : une seule bannière AdSense (bloc « Qui offre à qui responsive »), avant la 2e partie du guide
+    _hs = [m.start() for m in re.finditer('<h2', body)]
+    _ip = body.find(_ia) + len(_ia) if _ia in body else -1
+    _apres = [h for h in _hs if h > _ip + 5] if _ip > 0 else _hs[1:]
+    if _apres:
+        body = body[:_apres[0]] + PUB + body[_apres[0]:]
     oth = [q for q in PAGES if q['slug'] != p['slug']]
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
@@ -287,7 +298,7 @@ for p in PAGES:
     w(f'{p["slug"]}/index.html', html_)
 
 # Page hub des guides
-hub = head("Tous les guides : idées cadeaux et Père Noël secret", "Tous nos guides : idées cadeaux par budget de 5 à 100 €, selon la personne, et conseils pour organiser un Père Noël secret ou un échange de cadeaux.", "/guides/", [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides Qui offre à qui", "url": BASE + "/guides/"}]) + NAV + '<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › Guides</p><h1>Tous les guides</h1><p>Des idées de cadeaux pour chaque budget et chaque personne, et des conseils pour organiser votre échange. Le tirage au sort, lui, se fait en 2 minutes sur <a href="/">la page d\'accueil</a>, sans compte et gratuitement.</p>' + promos_html() + ''.join(f'<h2>{t}</h2>' + cartes([p for p in PAGES if groupe(p) == g]) for g, t in GROUPES) + '</article></main>' + foot()
+hub = head("Tous les guides : idées cadeaux et Père Noël secret", "Tous nos guides : idées cadeaux par budget de 5 à 100 €, selon la personne, et conseils pour organiser un Père Noël secret ou un échange de cadeaux.", "/guides/", [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides Qui offre à qui", "url": BASE + "/guides/"}]) + NAV + '<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › Guides</p><h1>Tous les guides</h1><p>Des idées de cadeaux pour chaque budget et chaque personne, et des conseils pour organiser votre échange. Le tirage au sort, lui, se fait en 2 minutes sur <a href="/">la page d\'accueil</a>, sans compte et gratuitement.</p>' + PUB + promos_html() + ''.join(f'<h2>{t}</h2>' + cartes([p for p in PAGES if groupe(p) == g]) for g, t in GROUPES) + '</article></main>' + foot()
 _i1 = hub.find('</p>', hub.find('<h1>Tous les guides</h1>')) + 4
 hub = hub[:_i1] + '<p><a class="btn p" style="width:auto;display:inline-block" href="/recherche-cadeaux/">🔎 Rechercher un cadeau par budget et passion</a></p><a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Vous cherchez pour quelqu\'un en particulier ?</b><small>L\'assistant cadeaux IA vous propose 6 idées sur mesure, dans votre budget, en 30 secondes.</small></span><span class="ia-go">Essayer</span></a>' + hub[_i1:]
 w('guides/index.html', hub)

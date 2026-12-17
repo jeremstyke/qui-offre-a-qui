@@ -250,6 +250,9 @@ ul.envies{list-style:none;padding:0;margin:8px 0}ul.envies li{display:flex;justi
 /* 16 déc 2026 : idées de cadeaux mises en avant dans le haut de l'accueil */
 .hero .idees-hero{position:relative;z-index:1;margin:14px 0 0;font-size:15px}.hero .idees-row{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px}#vue-orga .hero .idees-row{margin-top:6px}#vue-orga .hero .idees-row .ia-hero{margin-top:0;padding:8px 13px;font-size:14px}#vue-orga .hero .idees-hero{margin-top:10px}#vue-orga .hero .ia-hero.ia-2{background:#fff}
 
+/* 17 déc 2026 (Jeremy) : une bannière AdSense discrète, marquée Publicité, avec de l'espace autour */
+.pub{margin:34px auto;text-align:center;clear:both}.pub::before{content:"Publicité";display:block;font-size:11px;color:#8a9692;margin-bottom:6px}.pub:has(ins[data-ad-status="unfilled"]),.pub:not(:has(ins iframe)){margin:0}.pub:has(ins[data-ad-status="unfilled"])::before,.pub:not(:has(ins iframe))::before{display:none}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -331,7 +334,7 @@ footer .amz{color:#b9cdc5}
 <li><strong>La date limite</strong> pour s'inscrire, et comment le faire.</li>
 <li><strong>Le thème</strong>, s'il y en a un.</li>
 </ul>
-<h2>1. Pour la famille (WhatsApp)</h2>
+<div class="pub"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8638687738606649" data-ad-slot="2602875234" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div><h2>1. Pour la famille (WhatsApp)</h2>
 <div class="msg"><p>Coucou tout le monde 🎄 Cette année, on fait un Père Noël secret : chacun offre un seul cadeau à une personne tirée au sort, au lieu d'acheter pour tout le monde. Budget : [20] €. Échange le [24 décembre] chez [Mamie]. Envoyez-moi votre adresse e-mail avant le [5 décembre] : chacun recevra le nom de la personne à gâter, en secret. Même moi, je ne saurai rien !</p></div>
 <h2>2. Pour les collègues (e-mail)</h2>
 <div class="msg"><p>Objet : Secret Santa de l'équipe 🎁</p><p>Bonjour à tous,</p><p>Nous organisons un Secret Santa le [vendredi 19 décembre] à la pause de midi. Le principe : chaque participant offre un petit cadeau d'environ [10] € à un collègue tiré au sort. La participation est libre. Si vous êtes partant, répondez à ce mail avant le [10 décembre]. Le tirage se fera en ligne et chacun recevra son résultat par e-mail.</p><p>Bonne journée,<br>[Prénom]</p></div>

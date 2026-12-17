@@ -250,6 +250,9 @@ ul.envies{list-style:none;padding:0;margin:8px 0}ul.envies li{display:flex;justi
 /* 16 déc 2026 : idées de cadeaux mises en avant dans le haut de l'accueil */
 .hero .idees-hero{position:relative;z-index:1;margin:14px 0 0;font-size:15px}.hero .idees-row{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px}#vue-orga .hero .idees-row{margin-top:6px}#vue-orga .hero .idees-row .ia-hero{margin-top:0;padding:8px 13px;font-size:14px}#vue-orga .hero .idees-hero{margin-top:10px}#vue-orga .hero .ia-hero.ia-2{background:#fff}
 
+/* 17 déc 2026 (Jeremy) : une bannière AdSense discrète, marquée Publicité, avec de l'espace autour */
+.pub{margin:34px auto;text-align:center;clear:both}.pub::before{content:"Publicité";display:block;font-size:11px;color:#8a9692;margin-bottom:6px}.pub:has(ins[data-ad-status="unfilled"]),.pub:not(:has(ins iframe)){margin:0}.pub:has(ins[data-ad-status="unfilled"])::before,.pub:not(:has(ins iframe))::before{display:none}
+
 .une{margin:14px 0 22px}.une img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#e7efe9}
 
 .msg{background:#f3f6f4;border-left:4px solid #1f6b4f;border-radius:10px;padding:12px 16px;margin:0 0 16px}.msg p{margin:0 0 8px}.msg p:last-child{margin:0}
@@ -330,7 +333,7 @@ footer .amz{color:#b9cdc5}
 <div class="idees">
 <div class="idee"><b>Gaufrier</b><span>Des gaufres maison le dimanche</span><a class="btn s petit" href="https://www.amazon.fr/s?k=gaufrier&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div><div class="idee"><b>Machine à pop-corn</b><span>Pour les soirées film</span><a class="btn s petit" href="https://www.amazon.fr/s?k=machine+a+pop+corn&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div><div class="idee"><b>Coffret d'épices du monde</b><span>Un voyage à chaque repas</span><a class="btn s petit" href="https://www.amazon.fr/s?k=coffret+epices+du+monde&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
 </div>
-<h2>Pour la personne qui lit</h2>
+<div class="pub"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8638687738606649" data-ad-slot="2602875234" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div><h2>Pour la personne qui lit</h2>
 <div class="idees">
 <div class="idee"><b>Beau livre illustré</b><span>Voyage, cuisine ou nature, selon ses goûts</span><a class="btn s petit" href="https://www.amazon.fr/s?k=beau+livre&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div><div class="idee"><b>Lampe de lecture à pince</b><span>Pour lire au lit sans gêner</span><a class="btn s petit" href="https://www.amazon.fr/s?k=lampe+de+lecture+pince&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div><div class="idee"><b>Coussin de lecture</b><span>Le confort pour les longues lectures</span><a class="btn s petit" href="https://www.amazon.fr/s?k=coussin+de+lecture&tag=quioffreaqui-21" rel="sponsored nofollow noopener" target="_blank">Voir sur Amazon</a></div>
 </div>
