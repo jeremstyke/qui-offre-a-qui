@@ -299,7 +299,7 @@ for p in PAGES:
     _i = PAGES.index(p)
     rel = (_g[_i % len(_g):] + _g[:_i % len(_g)])[:2] + (_b[_i % len(_b):] + _b[:_i % len(_b)])[:1]
     related = '<h2>À lire aussi</h2>' + cartes(rel)
-    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{cta}{related}</article></main>' + foot()
+    html_ = head(p["title"], p["desc"], path, sch) + NAV + f'<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › <a href="/guides/">Guides</a></p><h1>{esc(p["title"])}</h1><p class="meta">Publié le {d.day} {mois} {d.year}</p>{figure(p["slug"], p["title"])}{body}{cta}{nlencart('guide')}{related}</article></main>' + foot()
     w(f'{p["slug"]}/index.html', html_)
 
 # Page hub des guides
