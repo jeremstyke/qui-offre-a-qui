@@ -69,5 +69,5 @@ idee-cadeau-noel-couple | wrapped christmas presents | 2
 idee-cadeau-noel-grand-mere | knitting yarn | 0
 idee-cadeau-noel-grand-pere | wrapped christmas presents | 3
 idee-cadeau-noel-belle-mere | christmas gift box ribbon | 0
-idee-cadeau-noel-enfant-par-age | children toys christmas tree | 0
-cadeau-noel-moins-de-20-euros | small christmas gifts | 0
+idee-cadeau-noel-enfant-par-age | =idee-cadeau-ado-12-14-ans | 0
+cadeau-noel-moins-de-20-euros | =idee-cadeau-20-euros | 0
