@@ -478,7 +478,7 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 
 ## Faits vérifiables
 - Prix : 0 €, aucune option payante. Aucun compte, aucune application à installer.
-- De 3 à plusieurs dizaines de participants ; exclusions entre participants ; budget de 5 à 100 € ; date de l'échange.
+- À partir de 3 participants ; exclusions entre participants ; budget de 5 à 100 € ; date de l'échange.
 - Résultats envoyés par e-mail ou par lien privé (WhatsApp, SMS) ; l'organisateur peut participer sans connaître les paires.
 - Le même groupe peut refaire le tirage l'année suivante sans retomber sur les mêmes paires.
 - Assistant cadeaux IA gratuit : 6 idées sur mesure selon la personne et le budget.
