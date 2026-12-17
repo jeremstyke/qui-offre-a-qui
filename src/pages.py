@@ -1802,4 +1802,107 @@ PAGES = [
 <p>Un carnet de recettes de famille à compléter ensemble, une mangeoire à oiseaux pour sa fenêtre ou un cadre photo numérique que toute la famille alimente à distance.</p>
 """},
 
+{
+"slug": "idee-cadeau-noel-grand-pere",
+"title": "Idée cadeau de Noël pour grand-père : par budget et par passion",
+"desc": "Idées de cadeaux de Noël pour grand-père par budget et selon ses passions : bricolage, jardin, lecture, cuisine, souvenirs de famille. Ce qui lui fait plaisir.",
+"date": "2026-12-17",
+"body": """
+<p>Pour Noël, grand-père dit souvent qu'il ne veut rien, qu'il a déjà tout. En réalité, il est presque toujours touché par deux choses : un cadeau qui montre que vous connaissez <strong>ses passions</strong>, et un moment passé <strong>avec ses petits-enfants</strong>. Voici des idées classées par budget, puis selon ce qu'il aime faire de ses journées.</p>
+<p>Pas le temps de chercher ? Décrivez-le à notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> : il propose 6 idées dans votre budget en 30 secondes, gratuitement et sans compte.</p>
+<h2>À moins de 20 € : la petite attention</h2>
+<div class="idees">
+""" + idee("Cadre avec une photo des petits-enfants", "Le cadeau qui ne déçoit jamais", "cadre photo") + idee("Livre sur sa région ou son métier", "Il aime raconter, il aimera lire", "livre histoire region") + idee("Jeu de cartes ou de dominos", "Pour les parties en famille pendant les fêtes", "jeu de cartes belote") + idee("Coffret de café ou de chocolats", "Un plaisir simple pour le goûter", "coffret cafe") + """
+</div>
+<h2>Entre 20 et 50 € : l'objet utile qu'il n'achèterait pas</h2>
+<div class="idees">
+""" + idee("Lampe frontale ou torche rechargeable", "Pour la cave, le garage ou les promenades du soir", "lampe frontale rechargeable") + idee("Pantoufles confortables", "Avec une semelle antidérapante, plus sûres à la maison", "chaussons homme antiderapants") + idee("Couteau de poche", "Un bel objet qu'il gardera dans sa poche", "couteau de poche") + idee("Livre de grands mots croisés ou de sudokus", "Pour garder l'esprit vif en s'amusant", "livre mots croises gros caracteres") + """
+</div>
+<h2>Autour de 50 € et plus : le cadeau commun des petits-enfants</h2>
+<p>Quand les petits-enfants se cotisent, on peut viser un vrai beau cadeau.</p>
+<div class="idees">
+""" + idee("Cadre photo numérique", "Toute la famille y envoie des photos à distance", "cadre photo numerique") + idee("Radio ou enceinte simple", "Pour ses émissions et sa musique, avec de gros boutons", "radio portable") + idee("Album photo de l'année", "À feuilleter ensemble le jour de Noël", "album photo") + idee("Coffret repas ou dégustation", "Une sortie à partager avec lui", "coffret degustation") + """
+</div>
+<p>Si vous choisissez un objet électronique, préparez-le avant de l'offrir : réglages faits, photos déjà chargées, mode d'emploi simplifié écrit à la main. Un cadeau qu'il ne sait pas utiliser finit dans un placard.</p>
+<h2>Idées selon ses passions</h2>
+<h3>Le grand-père bricoleur</h3>
+<p>Un niveau laser, un jeu de tournevis de précision, une boîte de rangement pour ses vis ou une bonne lampe d'atelier. Regardez discrètement son établi avant : il vaut mieux compléter son matériel que lui offrir un outil qu'il a déjà.</p>
+<h3>Le grand-père jardinier</h3>
+<p>Un sécateur de qualité, une paire de gants solides, une genouillère ou un petit tabouret de jardin, des graines de légumes anciens pour le printemps. Une mangeoire à oiseaux près de sa fenêtre plaît aussi beaucoup en hiver.</p>
+<h3>Le grand-père lecteur ou passionné d'histoire</h3>
+<p>Un livre d'histoire sur une période qu'il aime, une bande dessinée historique, un abonnement à un magazine. Plus d'idées dans notre guide <a href="/cadeau-secret-santa-lecteur/">cadeaux pour ceux qui aiment lire</a>.</p>
+<h3>Le grand-père gourmand ou cuisinier</h3>
+<p>Un beau couteau de cuisine, un tablier à son nom, une spécialité de sa région d'enfance ou un coffret de produits du terroir. Proposez-lui de préparer avec lui le plat dont il est fier : il adorera vous montrer.</p>
+<h3>Le grand-père sportif ou marcheur</h3>
+<p>Des bâtons de marche, un bonnet et des gants chauds, une gourde isotherme ou une sortie ensemble : un match, une randonnée, une partie de pétanque au printemps.</p>
+<h2>Le cadeau qui compte le plus : du temps avec lui</h2>
+<p>Beaucoup de grands-pères le disent avec pudeur : ils aimeraient voir leurs petits-enfants plus souvent. Offrez une carte écrite à la main avec une promesse précise et datée : un déjeuner par mois, une partie de pêche, une après-midi à trier les vieilles photos en l'écoutant raconter. C'est souvent le cadeau dont il parlera le plus.</p>
+<h2>Commander à temps</h2>
+<p>Avant Noël, les délais de livraison s'allongent, surtout pour un album photo ou un objet personnalisé qui demande un délai de fabrication. Vérifiez la date de livraison affichée avant de commander. Trop tard ? Voyez nos idées de <a href="/idee-cadeau-derniere-minute/">cadeaux de dernière minute</a>.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le gadget compliqué</strong> qui demande une application, un compte ou une mise à jour.</li>
+<li><strong>L'outil qu'il a déjà</strong> en double, ou de moins bonne qualité que le sien.</li>
+<li><strong>Le cadeau qui souligne l'âge</strong> de façon maladroite.</li>
+</ul>
+<h2>Un seul cadeau par personne avec le tirage au sort</h2>
+<p>Dans les grandes familles, on tire souvent au sort qui offre à qui pour éviter d'acheter un cadeau à chacun. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a>, et nos idées pour <a href="/idee-cadeau-noel-grand-mere/">grand-mère</a> et pour <a href="/idee-cadeau-noel-papa/">papa</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël pour un grand-père qui a tout ?</h3>
+<p>Un souvenir de famille (album, cadre photo numérique déjà rempli) ou un moment ensemble : un repas, une sortie liée à sa passion, une après-midi à l'écouter raconter. Ce sont les cadeaux qui le touchent le plus.</p>
+<h3>Quel cadeau pour grand-père à moins de 20 € ?</h3>
+<p>Un cadre avec une photo récente des petits-enfants, un jeu de cartes, un livre sur sa région ou un coffret de café ou de chocolats.</p>
+<h3>Quel cadeau original pour un grand-père ?</h3>
+<p>Une mangeoire à oiseaux pour sa fenêtre, un livre d'histoire sur l'année de sa naissance, ou un « bon pour » une journée de pêche ou de bricolage avec ses petits-enfants.</p>
+"""},
+{
+"slug": "idee-cadeau-noel-belle-mere",
+"title": "Cadeau de Noël pour belle-mère : idées sûres quand on la connaît peu",
+"desc": "Quel cadeau de Noël offrir à sa belle-mère ? Idées sûres par budget, même quand on la connaît peu, ce qu'il faut éviter et comment s'organiser avec son conjoint.",
+"date": "2026-12-17",
+"body": """
+<p>Le cadeau de Noël pour sa belle-mère fait partie des plus délicats : on veut faire plaisir, montrer qu'on a fait un effort, sans tomber à côté ni en faire trop. La bonne nouvelle, c'est qu'il existe des <strong>valeurs sûres</strong> qui plaisent presque toujours, et une méthode simple pour viser juste même quand on la connaît peu : <strong>demander discrètement à son conjoint</strong>.</p>
+<p>Vous séchez complètement ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices sur elle, en 30 secondes et sans compte.</p>
+<h2>À moins de 20 € : l'attention élégante</h2>
+<div class="idees">
+""" + idee("Bougie parfumée de qualité", "Un classique qui plaît dans presque toutes les maisons", "bougie parfumee") + idee("Coffret de thés", "Pour celle qui aime les pauses au chaud", "coffret the") + idee("Plante d'intérieur facile", "Une jolie plante qui demande peu d'entretien", "plante interieur") + idee("Carnet ou agenda élégant", "Toujours utile, surtout en début d'année", "agenda 2027") + """
+</div>
+<h2>Entre 20 et 50 € : le cadeau qui montre l'effort</h2>
+<div class="idees">
+""" + idee("Coffret de soins pour les mains", "Une petite douceur pour l'hiver", "coffret soin mains") + idee("Beau livre de cuisine ou de décoration", "Selon ce qu'elle aime faire chez elle", "livre cuisine") + idee("Plaid doux", "Pour les soirées d'hiver dans le canapé", "plaid doux") + idee("Diffuseur d'huiles essentielles", "Joli dans un salon, parfum au choix", "diffuseur huiles essentielles") + """
+</div>
+<h2>Autour de 50 € et plus : le cadeau à deux</h2>
+<p>Avec votre conjoint, vous pouvez offrir un cadeau commun plus ambitieux.</p>
+<div class="idees">
+""" + idee("Coffret restaurant ou spa", "Un moment pour elle, ou avec son conjoint", "coffret cadeau experience") + idee("Cadre photo numérique", "Rempli des photos de ses petits-enfants", "cadre photo numerique") + idee("Bel objet de décoration", "Un vase, un plateau ou une lampe choisis selon son style", "vase decoratif") + idee("Abonnement à un magazine", "Jardin, cuisine, voyage : un cadeau qui revient chaque mois", "abonnement magazine") + """
+</div>
+<h2>Comment viser juste quand on la connaît peu</h2>
+<h3>Demandez à votre conjoint, mais précisément</h3>
+<p>« Qu'est-ce qui ferait plaisir à ta mère ? » donne souvent « je ne sais pas ». Posez plutôt des questions simples : qu'est-ce qu'elle fait le dimanche ? Quelle est sa boisson préférée ? Qu'est-ce qui l'a fait sourire dernièrement ? Trois réponses suffisent pour choisir.</p>
+<h3>Observez chez elle</h3>
+<p>La prochaine fois que vous y allez, regardez sa décoration, ses couleurs, les livres sur sa table, ce qui pousse dans son jardin. Une maison dit beaucoup des goûts de quelqu'un.</p>
+<h3>Misez sur ce qui se consomme</h3>
+<p>Thé, chocolat, bougie, produits de soin, fleurs : un cadeau qui se consomme ne l'oblige pas à garder un objet qu'elle n'aime pas. C'est le choix le plus sûr pour un premier Noël avec elle.</p>
+<h2>Un mot écrit à la main</h2>
+<p>Quel que soit le cadeau, ajoutez une carte avec une phrase sincère : un souvenir partagé, un merci pour son accueil, un mot sur les enfants. C'est souvent ce qui la touchera le plus, et c'est gratuit.</p>
+<h2>Les cadeaux à éviter avec une belle-mère</h2>
+<ul>
+<li><strong>Les produits liés au poids, à l'âge ou à l'apparence</strong> : crème antirides, livre de régime, balance.</li>
+<li><strong>Les vêtements et la lingerie</strong> : la taille et le goût sont trop risqués.</li>
+<li><strong>Le cadeau trop personnel ou trop cher</strong>, qui peut mettre mal à l'aise.</li>
+<li><strong>Le parfum choisi au hasard</strong>, sauf si votre conjoint connaît sa marque.</li>
+</ul>
+<h2>Commander à temps pour Noël</h2>
+<p>Juste avant les fêtes, les délais de livraison s'allongent. Vérifiez la date de livraison affichée avant de commander. S'il est trop tard, nos idées de <a href="/idee-cadeau-derniere-minute/">cadeaux de dernière minute</a> vous sauveront.</p>
+<h2>Et si on tirait au sort qui offre à qui ?</h2>
+<p>Dans beaucoup de familles recomposées ou nombreuses, on fait un tirage au sort pour n'avoir qu'un cadeau à trouver chacun. Sur <a href="/">Qui offre à qui</a>, il se fait en 2 minutes, gratuitement et sans compte, et personne ne sait qui a tiré qui. Voyez notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a> et nos idées pour <a href="/idee-cadeau-noel-maman/">maman</a> et pour <a href="/idee-cadeau-noel-grand-mere/">grand-mère</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel budget pour le cadeau de Noël de sa belle-mère ?</h3>
+<p>Il n'y a pas de règle. Le plus simple est de s'aligner sur ce qui se fait dans la famille et d'en parler avec son conjoint. Entre 20 et 50 € est un budget courant, et un cadeau commun à deux permet d'offrir mieux.</p>
+<h3>Quel cadeau offrir à une belle-mère qu'on connaît peu ?</h3>
+<p>Un cadeau qui se consomme : coffret de thés, chocolats fins, bougie parfumée, plante facile ou produits de soin pour les mains. Avec une carte écrite à la main.</p>
+<h3>Faut-il offrir le cadeau seul ou avec son conjoint ?</h3>
+<p>Le plus souvent, le cadeau est offert à deux, au nom du couple. C'est plus simple pour tout le monde, et votre conjoint peut vous aider à choisir.</p>
+"""},
+
 ]
