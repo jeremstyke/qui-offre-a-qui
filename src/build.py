@@ -150,6 +150,15 @@ PUB = '<div class="pub"><ins class="adsbygoogle" style="display:block" data-ad-c
 # 17 déc 2026 (Jeremy) : parrainage Joko (cashback sur les achats de cadeaux)
 JOKO = '<div class="joko"><b>💚 Récupérez de l\'argent sur vos cadeaux avec Joko</b><p>Joko est une appli gratuite de cashback : elle vous rembourse une partie de vos achats chez plus de 4 000 marques. Inscrivez-vous avec le code <button type="button" class="jk-code" onclick="var b=this,t=function(){b.textContent=\'Copié ✓\';setTimeout(function(){b.textContent=\'ttadtw 📋\'},1800)};try{navigator.clipboard.writeText(\'ttadtw\').then(t,t)}catch(e){t()}try{qoaqHit(\'joko\',\'copie\')}catch(e){}">ttadtw 📋</button> pour recevoir 5 € de bonus, versés une fois que vous avez cumulé 5 € de cashback dans les 90 jours.</p><a class="btn" style="background:#2fae66" onclick="try{window.qoaqHit&&qoaqHit(\'joko\',\'guide\')}catch(e){}" href="https://hellojoko.app.link/tyX38HoTyP" rel="sponsored nofollow noopener" target="_blank">Télécharger Joko</a><small>Lien de parrainage : le site reçoit un bonus si vous vous inscrivez, sans surcoût pour vous.</small></div>'
 
+# 17 déc 2026 (Jeremy) : l'appli iPhone est en ligne, à mettre bien en évidence sur le site.
+APP_URL = "https://apps.apple.com/fr/app/id6846871174"
+def appli(src, petit=False):
+    return (f'<a class="appli{" appli-p" if petit else ""}" href="{APP_URL}" onclick="try{{qoaqHit(\'appli\',\'{src}\')}}catch(e){{}}" rel="noopener">'
+            '<img src="/assets/icon-192.png" alt="" width="56" height="56" loading="lazy">'
+            '<span class="ap-t"><b>Nouveau : l\'appli iPhone</b><span>Gratuite, sans compte, sans pub</span></span>'
+            '<span class="ap-b"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>App Store</span></a>')
+APP_CSS = ".appli{display:flex;align-items:center;gap:14px;margin:18px auto 0;max-width:560px;padding:12px 14px;border-radius:18px;background:#fff;color:#123d34;text-decoration:none;box-shadow:0 8px 26px rgba(0,0,0,.18);text-align:left}.appli img{flex:none;width:56px;height:56px;border-radius:13px;box-shadow:0 0 0 .5px rgba(0,0,0,.12)}.appli .ap-t{flex:1;min-width:0;line-height:1.3}.appli .ap-t b{display:block;font-size:17px}.appli .ap-t span{display:block;font-size:14px;color:#3f5a52}.appli .ap-b{flex:none;display:inline-flex;align-items:center;gap:5px;background:#000;color:#fff;font-weight:700;font-size:14px;padding:9px 13px;border-radius:12px}.appli:hover .ap-b{background:#1f2d2a}.appli-p{margin:26px 0;border:1.5px solid #cfe3da;box-shadow:none}@media(max-width:480px){.appli{gap:10px;padding:10px 12px}.appli img{width:48px;height:48px;border-radius:11px}.appli .ap-t b{font-size:15px}.appli .ap-t span{font-size:13px}.appli .ap-b{padding:8px 10px;font-size:13px}}"
+
 def head(title, desc, path, schema=None, robots='index,follow'):
     _slug = path.strip('/')
     img = next((f'/og/{_slug}.{e}' for e in ('jpg', 'png') if _slug and os.path.exists(os.path.join(OUT, 'og', _slug + '.' + e))), '/og.jpg' if os.path.exists(os.path.join(OUT, 'og.jpg')) else '/og.png')
@@ -159,6 +168,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6846871174">
 <meta name="p:domain_verify" content="502de97823af7b5b65ae1355e5e955dd"/>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8638687738606649" crossorigin="anonymous"></script>
 <meta name="google-site-verification" content="0tjo6Bj7KcNHJMLQKuavVd_d7pBDPoJX3TaLWRm1GA4">
@@ -169,7 +179,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}"><meta property="og:type" content="website"><meta property="og:image" content="{BASE}{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(title)}"><meta property="og:site_name" content="Qui offre à qui ?"><meta name="twitter:image" content="{BASE}{img}"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(desc)}"><meta name="twitter:card" content="summary_large_image"><meta property="og:locale" content="fr_FR">
 {FAVICON}
 {FONTS}
-<style>{CSS}{EXTRA_CSS}</style>
+<style>{CSS}{EXTRA_CSS}{APP_CSS}</style>
 {sch}
 <script src="/assets/track.js?v=20261217" defer></script>
 </head>
@@ -199,6 +209,7 @@ def foot():
 <p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><p><a href="/codes-promo/">Codes promo chez nos partenaires</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
 <p class="amz">En tant que Partenaire Amazon, Qui offre à qui réalise un bénéfice sur les achats remplissant les conditions requises.</p>
 </div>
+<p style="margin:14px 0 0;font-size:14px">📱 <a href="{APP_URL}">L'appli Qui offre à qui ? sur iPhone</a> (gratuite, App Store)</p>
 <p class="freres" style="margin:14px 0 0;font-size:14px">Notre autre site : <a href="https://cvlibre.com/?src=quioffreaqui">CVLibre</a>, le créateur de CV gratuit.</p>
 </div></footer>
 </body>
@@ -237,7 +248,7 @@ SEO_HOME = """<section class="carte"><h2>Comment faire un tirage au sort de cade
 
 # Accueil (outil)
 tool = open(os.path.join(HERE, 'tool_body.html')).read()
-tool = tool.replace('<main class="wrap">', '<main class="wrap" id="outil">', 1)
+tool = tool.replace('<main class="wrap">', '<main class="wrap" id="outil">', 1).replace('<!--APPLI-->', appli('accueil'), 1)
 _pills = ''.join(f'<a href="/{p["slug"]}/">{p["slug"].split("-")[-2]} €</a>' for p in PAGES if groupe(p) == 'budget')
 _top = [p for c in ["idee-cadeau-secret-santa-homme", "idee-cadeau-secret-santa-femme", "regles-pere-noel-secret", "cadeau-secret-santa-collegue"] for p in PAGES if p["slug"] == c]
 guides = f'<p class="sous">Des idées par budget :</p><div class="pastilles clair">{_pills}</div><h3 style="margin-top:18px">Les guides les plus lus</h3>' + cartes(_top)
@@ -294,6 +305,7 @@ for p in PAGES:
     _apres = [h for h in _hs if h > _ip + 5] if _ip > 0 else _hs[1:]
     if _apres:
         body = body[:_apres[0]] + JOKO + PUB + body[_apres[0]:]
+        body = body.replace('</article>', appli('guide', True) + '</article>', 1) if '</article>' in body else body + appli('guide', True)
     oth = [q for q in PAGES if q['slug'] != p['slug']]
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
@@ -384,7 +396,7 @@ w('404.html', head("Page introuvable", "Cette page n'existe pas.", "/404.html", 
 
 
 # Générateur de Secret Santa (8 déc 2026) : le même outil que l'accueil, page dédiée à la requête « générateur secret santa »
-gtool = open(os.path.join(HERE, 'tool_body.html')).read().replace('<main class="wrap">', '<main class="wrap" id="outil">', 1)
+gtool = open(os.path.join(HERE, 'tool_body.html')).read().replace('<main class="wrap">', '<main class="wrap" id="outil">', 1).replace('<!--APPLI-->', appli('generateur'), 1)
 gtool = gtool.replace('<h1>Tirage au sort de cadeaux en ligne, gratuit et sans compte</h1>', '<h1>Générateur de Secret Santa en ligne, gratuit</h1>', 1)
 gtool = re.sub(r'(<header class="hero">.*?<h1>.*?</h1>\s*)<p>.*?</p>', lambda m: m.group(1) + "<p>Le générateur de Secret Santa tire au sort qui offre un cadeau à qui, puis envoie à chacun son résultat en privé, par e-mail ou par un lien WhatsApp. Sans compte, sans application à installer, et même l'organisateur ne voit rien.</p>", gtool, count=1, flags=re.S)
 GFAQ = [("Qu'est-ce qu'un générateur de Secret Santa ?", "C'est un outil qui fait le tirage au sort à votre place : il associe chaque participant à une autre personne à qui il offrira un cadeau, sans que personne ne tombe sur lui-même, puis il prévient chacun en secret."),
@@ -477,7 +489,8 @@ llms = f"""# {SITE}
 Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire un tirage au sort de cadeaux (Père Noël secret, Secret Santa) en 2 minutes, sans compte : chaque participant reçoit en secret le nom de la personne à qui il offre, par e-mail ou par un lien privé sur WhatsApp ou SMS, et même l'organisateur ne voit pas les résultats. Il gère les exclusions (couples), le budget, un rappel avant l'échange et propose un assistant IA gratuit pour trouver une idée de cadeau.
 
 ## Faits vérifiables
-- Prix : 0 €, aucune option payante. Aucun compte, aucune application à installer.
+- Prix : 0 €, aucune option payante. Aucun compte ; sur le site, aucune application à installer.
+- Appli iPhone gratuite « Qui offre à qui » sur l'App Store (sans compte, sans pub) : https://apps.apple.com/fr/app/id6846871174
 - À partir de 3 participants ; exclusions entre participants ; budget de 5 à 100 € ; date de l'échange.
 - Résultats envoyés par e-mail ou par lien privé (WhatsApp, SMS) ; l'organisateur peut participer sans connaître les paires.
 - Le même groupe peut refaire le tirage l'année suivante sans retomber sur les mêmes paires.

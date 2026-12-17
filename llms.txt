@@ -6,7 +6,8 @@
 Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire un tirage au sort de cadeaux (Père Noël secret, Secret Santa) en 2 minutes, sans compte : chaque participant reçoit en secret le nom de la personne à qui il offre, par e-mail ou par un lien privé sur WhatsApp ou SMS, et même l'organisateur ne voit pas les résultats. Il gère les exclusions (couples), le budget, un rappel avant l'échange et propose un assistant IA gratuit pour trouver une idée de cadeau.
 
 ## Faits vérifiables
-- Prix : 0 €, aucune option payante. Aucun compte, aucune application à installer.
+- Prix : 0 €, aucune option payante. Aucun compte ; sur le site, aucune application à installer.
+- Appli iPhone gratuite « Qui offre à qui » sur l'App Store (sans compte, sans pub) : https://apps.apple.com/fr/app/id6846871174
 - À partir de 3 participants ; exclusions entre participants ; budget de 5 à 100 € ; date de l'échange.
 - Résultats envoyés par e-mail ou par lien privé (WhatsApp, SMS) ; l'organisateur peut participer sans connaître les paires.
 - Le même groupe peut refaire le tirage l'année suivante sans retomber sur les mêmes paires.
