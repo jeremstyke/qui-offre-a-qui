@@ -1905,4 +1905,130 @@ PAGES = [
 <p>Le plus souvent, le cadeau est offert à deux, au nom du couple. C'est plus simple pour tout le monde, et votre conjoint peut vous aider à choisir.</p>
 """},
 
+{
+"slug": "idee-cadeau-noel-enfant-par-age",
+"title": "Idée cadeau de Noël pour un enfant : idées par âge, de 3 à 11 ans",
+"desc": "Quel cadeau de Noël offrir à un enfant ? Nos idées par âge, de 3 à 11 ans, et par budget, avec les bons réflexes de sécurité pour bien choisir un jouet.",
+"date": "2026-12-17",
+"body": """
+<p>Choisir un cadeau de Noël pour un enfant qu'on ne voit pas tous les jours, c'est souvent la même question : <strong>qu'est-ce qui lui plaira à son âge ?</strong> Entre 3 et 11 ans, les envies changent très vite. Voici des idées classées par âge, avec quelques repères de budget, pour un neveu, une filleule, l'enfant d'amis ou un enfant tiré au sort lors d'un échange de cadeaux.</p>
+<p>Vous connaissez ses passions ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure dans votre budget, en 30 secondes et sans compte.</p>
+<h2>3 à 4 ans : manipuler, imiter, raconter</h2>
+<p>À cet âge, l'enfant aime faire « comme les grands », empiler, assembler et écouter des histoires. Préférez des jouets solides, simples à prendre en main, avec peu de petites pièces.</p>
+<div class="idees">
+""" + idee("Grandes briques de construction", "Faciles à assembler pour de petites mains", "briques construction 3 ans") + idee("Dînette ou petite cuisine", "Pour imiter les grands à la maison", "dinette enfant") + idee("Livre animé ou à toucher", "Une histoire à lire ensemble le soir", "livre anime enfant 3 ans") + idee("Puzzle en bois de 12 à 24 pièces", "Pour s'entraîner sans se décourager", "puzzle bois 3 ans") + """
+</div>
+<h2>5 à 6 ans : créer et jouer ensemble</h2>
+<p>L'enfant commence à suivre des règles simples, à dessiner avec plus de précision et à inventer des histoires. Les jeux de société en famille et les loisirs créatifs marchent très bien.</p>
+<div class="idees">
+""" + idee("Premier jeu de société coopératif", "On gagne ou on perd tous ensemble : idéal pour commencer", "jeu cooperatif 5 ans") + idee("Coffret de loisirs créatifs", "Perles, gommettes, pâte à modeler, peinture", "loisirs creatifs 5 ans") + idee("Déguisement", "Chevalier, pompier, princesse, super-héros : selon ses envies", "deguisement enfant 5 ans") + idee("Draisienne ou trottinette", "Pour les sorties au parc, avec un casque", "trottinette enfant 5 ans") + """
+</div>
+<h2>7 à 8 ans : construire et comprendre</h2>
+<p>Il lit seul, pose beaucoup de questions et aime les défis. C'est l'âge des grosses constructions, des premiers kits scientifiques et des romans illustrés.</p>
+<div class="idees">
+""" + idee("Jeu de construction plus technique", "Avec une notice à suivre étape par étape", "jeu construction 7 ans") + idee("Kit d'expériences scientifiques", "Cristaux, volcans, électricité : apprendre en s'amusant", "kit science enfant 7 ans") + idee("Bande dessinée ou premier roman", "Une série à suivre donne envie de lire la suite", "bd enfant 7 ans") + idee("Jeu de société de stratégie simple", "Pour jouer en famille après le repas", "jeu societe 7 ans") + """
+</div>
+<h2>9 à 11 ans : autonomie et passions</h2>
+<p>Les goûts sont plus marqués : sport, musique, dessin, animaux, jeux vidéo. Mieux vaut demander discrètement aux parents ce qui l'occupe en ce moment.</p>
+<div class="idees">
+""" + idee("Carnet de dessin et feutres de qualité", "Pour celui ou celle qui dessine tout le temps", "feutres dessin enfant") + idee("Jeu de société d'ambiance", "À sortir avec les copains ou en famille", "jeu societe 10 ans") + idee("Escape game en boîte", "Des énigmes à résoudre à plusieurs", "escape game boite enfant") + idee("Équipement de son sport", "Ballon, raquette, protections : selon sa pratique", "ballon football enfant") + """
+</div>
+<h2>Les bons réflexes de sécurité</h2>
+<p>Un jouet n'est pas qu'une question de goût. Quelques vérifications rapides évitent les mauvaises surprises :</p>
+<ul>
+<li><strong>Le marquage CE</strong> : il indique que le fabricant atteste que le jouet respecte les exigences de sécurité. Méfiez-vous des jouets sans marquage et des prix anormalement bas.</li>
+<li><strong>L'âge indiqué sur la boîte</strong> : il tient compte de la sécurité, pas seulement de l'intérêt du jouet. Un jouet marqué « ne convient pas aux enfants de moins de 36 mois » contient souvent de petits éléments.</li>
+<li><strong>Les petits frères et sœurs</strong> : si l'enfant a un petit frère ou une petite sœur de moins de 3 ans, évitez les jouets à petites pièces, aux petits aimants ou à piles boutons accessibles.</li>
+<li><strong>Le casque</strong> pour tout ce qui roule : trottinette, vélo, rollers.</li>
+</ul>
+<p>Ces conseils reprennent ceux de la DGCCRF sur la <a href="https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Securite-des-jouets" rel="noopener" target="_blank">sécurité des jouets</a>.</p>
+<h2>Quel budget pour un enfant ?</h2>
+<p>Il n'y a pas de règle, mais quelques repères aident :</p>
+<ul>
+<li><strong>Moins de 15 €</strong> : un livre, un petit jeu de cartes, un coffret créatif. Voyez nos <a href="/idee-cadeau-10-euros/">idées à 10 €</a> et <a href="/idee-cadeau-15-euros/">à 15 €</a>.</li>
+<li><strong>Entre 15 et 30 €</strong> : un jeu de société, une boîte de construction, un déguisement complet. Voyez nos <a href="/idee-cadeau-20-euros/">idées à 20 €</a> et <a href="/idee-cadeau-30-euros/">à 30 €</a>.</li>
+<li><strong>Au-delà</strong> : un vélo, une grosse boîte de construction, souvent offerte à plusieurs.</li>
+</ul>
+<p>Pour les neveux, nièces et filleuls, demandez aux parents ce qu'ils ont déjà prévu : vous éviterez les doublons et les cadeaux trop encombrants.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le jouet très bruyant</strong>, si vous ne vivez pas avec : les parents vous en remercieront.</li>
+<li><strong>Le jouet d'un âge trop élevé</strong> : trop difficile, il finit au fond du placard, et il peut être dangereux pour les plus petits de la maison.</li>
+<li><strong>Les animaux vivants</strong> sans l'accord des parents.</li>
+<li><strong>Les écrans</strong> sans en parler d'abord avec la famille.</li>
+</ul>
+<h2>Commander à temps pour Noël</h2>
+<p>Juste avant les fêtes, les délais de livraison s'allongent. Vérifiez la date de livraison affichée avant de commander. S'il est trop tard, nos idées de <a href="/idee-cadeau-derniere-minute/">cadeaux de dernière minute</a> sont là pour vous dépanner.</p>
+<h2>Plusieurs enfants dans la famille ? Tirez au sort</h2>
+<p>Quand les cousins sont nombreux, beaucoup de familles font un tirage au sort : chaque adulte n'a qu'un enfant à gâter, ou les enfants s'offrent un cadeau entre eux. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël pour un enfant de 5 ans ?</h3>
+<p>Un premier jeu de société coopératif, un coffret de loisirs créatifs, un déguisement ou une trottinette avec un casque. À cet âge, les enfants aiment jouer avec les adultes.</p>
+<h3>Quel cadeau pour un enfant de 8 ans qui a déjà tout ?</h3>
+<p>Une expérience plutôt qu'un objet : une sortie au cinéma, au zoo ou dans un parc de loisirs, un kit scientifique, ou un escape game en boîte à faire en famille.</p>
+<h3>Comment être sûr qu'un jouet est sans danger ?</h3>
+<p>Vérifiez le marquage CE, l'âge indiqué et les avertissements sur la boîte, et achetez de préférence chez un vendeur connu. En cas de doute, renoncez.</p>
+"""},
+{
+"slug": "cadeau-noel-moins-de-20-euros",
+"title": "Cadeau de Noël à moins de 20 € : idées utiles et jolies",
+"desc": "Cadeau de Noël à moins de 20 € : idées utiles et jolies pour un collègue, un ami, un ado ou la famille, et nos astuces pour qu'un petit budget fasse grand effet.",
+"date": "2026-12-17",
+"body": """
+<p>Un cadeau de Noël à moins de 20 €, c'est le budget le plus courant pour un Secret Santa entre collègues, un échange en famille ou un petit cadeau à un ami. Bien choisi, il peut faire autant plaisir qu'un cadeau trois fois plus cher. Voici nos idées classées par type de personne, et quelques astuces pour qu'un petit budget fasse grand effet.</p>
+<p>Vous ne connaissez pas bien la personne ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
+<h2>Pour un collègue</h2>
+<p>Au bureau, on vise l'utile et le neutre : un objet qui servira, sans être trop personnel.</p>
+<div class="idees">
+""" + idee("Mug isotherme", "Pour le café du matin dans le train ou au bureau", "mug isotherme") + idee("Carnet et beau stylo", "Toujours utile en réunion", "carnet stylo cadeau") + idee("Plante de bureau facile", "Une petite plante qui survit sans soleil", "plante bureau") + idee("Coffret de thés ou de cafés", "Une pause gourmande au travail", "coffret the cafe") + """
+</div>
+<p>Plus d'idées dans notre guide du <a href="/cadeau-secret-santa-collegue/">Secret Santa entre collègues</a>.</p>
+<h2>Pour un ami ou une amie</h2>
+<div class="idees">
+""" + idee("Jeu de cartes pour l'apéro", "Pour les soirées entre amis", "jeu de cartes apero") + idee("Bougie parfumée", "Un classique qui plaît presque toujours", "bougie parfumee") + idee("Livre de poche coup de cœur", "Votre roman préféré, avec un petit mot dedans", "roman poche") + idee("Chaussettes de Noël rigolotes", "Pour le côté festif, à porter le 25", "chaussettes noel") + """
+</div>
+<h2>Pour un ado</h2>
+<div class="idees">
+""" + idee("Lampe LED d'ambiance", "Pour décorer sa chambre", "lampe led chambre") + idee("Support de téléphone ou câble long", "Un objet qu'il utilisera tous les jours", "cable usb c long") + idee("Jeu de société rapide", "Parties courtes, idéal entre copains", "jeu societe ado") + idee("Carte cadeau", "Quand on ne connaît pas ses goûts", "carte cadeau") + """
+</div>
+<p>Pour les plus jeunes, voyez nos <a href="/idee-cadeau-noel-enfant-par-age/">idées de cadeaux par âge</a>.</p>
+<h2>Pour la famille</h2>
+<div class="idees">
+""" + idee("Plaid doux", "Pour les soirées d'hiver dans le canapé", "plaid doux") + idee("Cadre photo avec une photo de famille", "Un souvenir qui touche toujours", "cadre photo") + idee("Coffret de chocolats fins", "Une valeur sûre à Noël", "coffret chocolats") + idee("Jeu de société en famille", "À sortir dès le soir du réveillon", "jeu societe famille") + """
+</div>
+<h2>Pour un gourmand ou un amateur de cuisine</h2>
+<p>La gourmandise est un terrain sûr à Noël : un cadeau qui se mange ne prend pas de place et fait presque toujours plaisir.</p>
+<div class="idees">
+""" + idee("Coffret d'épices du monde", "Pour varier les plats du quotidien", "coffret epices") + idee("Kit pour faire son pain ou ses cookies", "Une activité à faire en famille pendant les vacances", "kit cookies") + idee("Tablier de cuisine original", "Pour celui ou celle qui cuisine pour tout le monde", "tablier cuisine") + idee("Pot de miel ou de confiture artisanale", "Une douceur de producteur, avec une jolie étiquette", "miel artisanal") + """
+</div>
+<h2>5 astuces pour qu'un petit budget fasse grand effet</h2>
+<h3>1. Soignez l'emballage</h3>
+<p>Un joli papier, un ruban, une étiquette écrite à la main : l'emballage change tout. Voyez nos idées d'<a href="/emballage-cadeau-original/">emballage cadeau original</a>.</p>
+<h3>2. Ajoutez un mot personnel</h3>
+<p>Une carte avec une phrase sincère, un souvenir partagé ou une blague entre vous. C'est gratuit et c'est souvent ce qu'on garde.</p>
+<h3>3. Composez un petit panier</h3>
+<p>Trois petits produits autour d'un même thème (une tasse, un thé, des biscuits) font plus d'effet qu'un seul objet du même prix.</p>
+<h3>4. Pensez au fait maison</h3>
+<p>Une confiture, des biscuits de Noël, une bougie ou un bocal de chocolat chaud à préparer : le temps passé compte. Voyez nos <a href="/cadeau-fait-maison-secret-santa/">idées de cadeaux faits maison</a>.</p>
+<h3>5. Misez sur l'utile</h3>
+<p>Un objet qu'on utilise tous les jours rappelle la personne qui l'a offert. Un cadeau gadget, lui, finit vite au fond d'un tiroir.</p>
+<h2>Les cadeaux à éviter à petit prix</h2>
+<ul>
+<li><strong>Le gadget qui casse au bout d'une semaine</strong> : mieux vaut un petit objet de qualité.</li>
+<li><strong>Les produits de soin choisis au hasard</strong> : peau, parfum et allergies sont trop personnels.</li>
+<li><strong>Le cadeau trop personnel</strong> pour un collègue que l'on connaît peu.</li>
+</ul>
+<h2>Respecter le budget du tirage</h2>
+<p>Dans un échange de cadeaux, tout le monde se met d'accord sur un montant pour que personne ne soit gêné. Dépasser un peu n'est pas grave, mais offrir trois fois plus que les autres peut mettre mal à l'aise. Nos pages par budget vous aident à rester dans les clous : <a href="/idee-cadeau-10-euros/">10 €</a>, <a href="/idee-cadeau-15-euros/">15 €</a> et <a href="/idee-cadeau-20-euros/">20 €</a>.</p>
+<h2>Organiser l'échange de cadeaux</h2>
+<p>Pas encore fait le tirage au sort ? Sur <a href="/">Qui offre à qui</a>, il se fait en 2 minutes, gratuitement et sans compte : chacun reçoit son résultat en secret, avec le budget fixé par l'organisateur.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël à moins de 20 € pour un homme ?</h3>
+<p>Un mug isotherme, un jeu de cartes, un coffret de bières ou de cafés, une lampe frontale ou un livre sur sa passion.</p>
+<h3>Quel cadeau de Noël à moins de 20 € pour une femme ?</h3>
+<p>Une bougie parfumée, un coffret de thés, un plaid, un joli carnet ou une plante facile. Pour aller plus loin, voyez nos <a href="/idee-cadeau-secret-santa-femme/">idées pour une femme</a>.</p>
+<h3>Que mettre dans un panier cadeau à 20 € ?</h3>
+<p>Trois ou quatre produits autour d'un thème : chocolat chaud, guimauves et une tasse, ou thé, miel et biscuits. Avec un joli emballage, l'effet est garanti.</p>
+"""},
+
 ]
