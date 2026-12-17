@@ -66,4 +66,4 @@ emballage-cadeau-original | gift wrapping | 0
 idee-cadeau-noel-maman | wrapped christmas presents | 1
 idee-cadeau-noel-papa | wrapped christmas presents | 0
 idee-cadeau-noel-couple | wrapped christmas presents | 2
-idee-cadeau-noel-grand-mere | grandmother knitting | 0
+idee-cadeau-noel-grand-mere | knitting yarn | 0
