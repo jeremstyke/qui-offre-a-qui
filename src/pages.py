@@ -1694,4 +1694,112 @@ PAGES = [
 <p>Un emballage simple qui garde le mystère : kraft et ficelle, avec une étiquette-devinette à la place du nom de l'offrant. Voyez aussi nos <a href="/jeux-echange-cadeaux-noel/">jeux d'échange de cadeaux</a> pour animer la distribution.</p>
 """},
 
+{
+"slug": "idee-cadeau-noel-couple",
+"title": "Cadeau de Noël pour un couple : idées à partager à deux",
+"desc": "Idées de cadeaux de Noël pour un couple : expériences, maison, jeux à deux, par budget. Des cadeaux qui plaisent aux deux à la fois, sans faire de jaloux.",
+"date": "2026-12-17",
+"body": """
+<p>Offrir un cadeau à un couple, c'est un petit casse-tête : il faut trouver quelque chose qui plaise aux deux, sans avantager l'un ou l'autre. Le secret, c'est de penser à ce qu'ils font <strong>ensemble</strong> : un repas, une soirée jeux, une balade, un week-end. Voici des idées par budget, puis par type de couple, pour vos amis, vos parents, votre frère ou votre sœur et sa moitié.</p>
+<p>Vous les connaissez peu ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez d'eux, gratuitement et sans compte.</p>
+<h2>À moins de 20 € : la petite attention à deux</h2>
+<p>Pour un couple d'amis ou de collègues, un petit cadeau à partager suffit largement.</p>
+<div class="idees">
+""" + idee("Jeu de cartes pour deux", "Pour les soirées sans écran, sur le canapé ou en vacances", "jeu de cartes pour deux") + idee("Coffret de thés ou de cafés", "Pour le petit déjeuner du dimanche", "coffret the cafe") + idee("Bougie parfumée", "Une valeur sûre pour la maison", "bougie parfumee") + idee("Livre de questions pour couple", "Pour se découvrir encore, même après des années", "livre questions couple") + """
+</div>
+<h2>Entre 20 et 50 € : le cadeau pour la maison commune</h2>
+<p>Un objet qu'ils utiliseront tous les deux, dans la cuisine, le salon ou le jardin.</p>
+<div class="idees">
+""" + idee("Appareil à fondue ou à raclette", "Pour les soirées d'hiver entre amis", "appareil raclette") + idee("Plaid tout doux pour deux", "Le cadeau cocooning qui sert tout l'hiver", "plaid grand") + idee("Jeu de société coopératif à deux", "On gagne ou on perd ensemble, sans dispute", "jeu cooperatif deux joueurs") + idee("Livre de recettes à cuisiner ensemble", "Pour les couples qui aiment passer derrière les fourneaux", "livre de recettes") + """
+</div>
+<h2>Autour de 50 € et plus : le souvenir à vivre</h2>
+<p>Pour un cadeau commun entre plusieurs amis, ou pour vos parents, rien ne vaut un moment partagé.</p>
+<div class="idees">
+""" + idee("Coffret week-end ou dîner", "Une parenthèse à deux, à réserver quand ils veulent", "coffret week end") + idee("Coffret dégustation", "Vin, fromages ou chocolats, à découvrir ensemble", "coffret degustation") + idee("Appareil photo instantané", "Pour garder une trace de leurs sorties et voyages", "appareil photo instantane") + idee("Enceinte Bluetooth", "Pour la musique à la maison et en week-end", "enceinte bluetooth") + """
+</div>
+<p>Pour un coffret, vérifiez la date de validité sur la fiche avant de payer, et choisissez un thème large : un couple préfère toujours avoir le choix.</p>
+<h2>Idées selon le type de couple</h2>
+<h3>Le jeune couple qui vient d'emménager</h3>
+<p>Ils manquent souvent d'un tas de petites choses : de jolis verres, un plateau, une plante facile, un cadre pour leur première photo ensemble. Un cadeau utile pour le nouveau logement fait toujours plaisir.</p>
+<h3>Le couple gourmand</h3>
+<p>Un atelier de cuisine à deux, un coffret d'épices du monde, un bon couteau ou un livre de recettes d'un pays qu'ils aiment. Plus d'idées dans notre guide <a href="/cadeau-secret-santa-cuisine/">cadeaux pour ceux qui aiment cuisiner</a>.</p>
+<h3>Le couple sportif ou baroudeur</h3>
+<p>Deux gourdes isothermes, un guide de randonnées de leur région, une lampe frontale chacun ou une entrée pour une activité à deux : escalade, kayak, accrobranche.</p>
+<h3>Le couple casanier</h3>
+<p>Un abonnement de streaming, un jeu de société, des plaids, une machine à pop-corn : tout ce qui rend la soirée à la maison encore meilleure. Voyez aussi nos <a href="/jeux-echange-cadeaux-noel/">jeux pour les fêtes</a>.</p>
+<h3>Vos parents ou un couple de longue date</h3>
+<p>Un album photo de leurs plus beaux souvenirs, un dîner dans un restaurant qu'ils aiment, ou une journée organisée par vous. Avec le temps, les moments partagés comptent plus que les objets.</p>
+<h2>Le cadeau personnalisé, toujours apprécié</h2>
+<p>Un objet avec leurs prénoms, la date de leur rencontre ou une photo d'eux touche presque toujours : planche à découper gravée, carte de l'endroit où ils se sont rencontrés, calendrier photo. Pensez juste au délai de fabrication, souvent plus long avant Noël.</p>
+<h2>Commander à temps pour Noël</h2>
+<p>Avant les fêtes, les délais de livraison s'allongent. Vérifiez la date affichée au moment de commander. S'il est trop tard, un coffret ou une réservation qui se reçoit par e-mail reste une très bonne solution : voyez nos idées de <a href="/idee-cadeau-derniere-minute/">cadeaux de dernière minute</a>.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Deux petits cadeaux séparés</strong> sans lien entre eux : on a l'impression d'avoir oublié le couple.</li>
+<li><strong>L'objet trop décoratif</strong> : vous ne connaissez pas forcément leurs goûts pour la maison.</li>
+<li><strong>Le cadeau qui ne plaît qu'à l'un des deux</strong>, comme un outil ou un parfum.</li>
+</ul>
+<h2>Faire un seul cadeau grâce au tirage au sort</h2>
+<p>Dans une grande famille, on peut aussi tirer au sort qui offre à qui, en comptant chaque couple comme un seul participant. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement, et vous pouvez interdire à deux personnes de se tirer entre elles. Voyez notre guide du <a href="/secret-santa-avec-exclusions/">tirage avec exclusions</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à un couple d'amis ?</h3>
+<p>Un cadeau à partager : un jeu à deux, un coffret dégustation, un appareil à raclette ou un dîner. L'idée est de leur offrir un moment ensemble plutôt que deux objets séparés.</p>
+<h3>Quel cadeau pour un couple qui a déjà tout ?</h3>
+<p>Une expérience : week-end, atelier, concert ou restaurant. Les souvenirs ne prennent pas de place et plaisent aux deux.</p>
+<h3>Quel cadeau pour un couple à moins de 20 € ?</h3>
+<p>Un jeu de cartes pour deux, un livre de questions pour couple, un coffret de thés ou une bougie parfumée. Simple, mais pensé pour eux deux.</p>
+"""},
+
+{
+"slug": "idee-cadeau-noel-grand-mere",
+"title": "Idée cadeau de Noël pour grand-mère : souvenirs, confort et moments",
+"desc": "Idées de cadeaux de Noël pour grand-mère par budget : souvenirs de famille, confort, cuisine, jardin et moments partagés. Ce qui lui fait vraiment plaisir.",
+"date": "2026-12-17",
+"body": """
+<p>Trouver un cadeau pour grand-mère n'est pas toujours simple : elle répond souvent « je n'ai besoin de rien » et dit que votre présence suffit. C'est en partie vrai. Le meilleur cadeau pour une grand-mère combine souvent trois choses : un <strong>souvenir de famille</strong>, un peu de <strong>confort</strong> au quotidien, et du <strong>temps passé ensemble</strong>. Voici des idées par budget, puis selon ce qu'elle aime.</p>
+<p>Besoin d'une piste rapide ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez d'elle, gratuitement et sans compte.</p>
+<h2>À moins de 20 € : la petite attention qui touche</h2>
+<div class="idees">
+""" + idee("Cadre photo avec une photo récente", "Les petits-enfants, toujours la valeur sûre", "cadre photo") + idee("Bougie parfumée", "Une douce odeur pour la maison en hiver", "bougie parfumee") + idee("Coffret de thés ou de tisanes", "Pour les après-midis au chaud", "coffret the") + idee("Carnet de recettes à remplir", "Pour qu'elle transmette ses recettes de famille", "carnet de recettes a remplir") + """
+</div>
+<h2>Entre 20 et 50 € : le confort du quotidien</h2>
+<div class="idees">
+""" + idee("Plaid tout doux", "Pour les soirées devant la télévision", "plaid doux") + idee("Chaussons confortables", "Avec une semelle antidérapante, plus sûrs à la maison", "chaussons antiderapants femme") + idee("Lampe de lecture", "Une bonne lumière pour lire, tricoter ou faire des mots croisés", "lampe de lecture") + idee("Livre de grands mots croisés ou de jeux", "Pour faire travailler la mémoire en s'amusant", "livre mots croises gros caracteres") + """
+</div>
+<h2>Autour de 50 € et plus : le souvenir qui reste</h2>
+<p>Pour un cadeau commun entre petits-enfants, ou pour une grand-mère très chère.</p>
+<div class="idees">
+""" + idee("Cadre photo numérique", "Toute la famille peut y ajouter des photos à distance", "cadre photo numerique") + idee("Album photo imprimé", "Les plus beaux moments de l'année, à feuilleter avec elle", "album photo") + idee("Coffret dégustation ou repas", "Une sortie à partager en famille", "coffret degustation") + idee("Enceinte ou radio simple", "Pour écouter sa musique et ses émissions préférées", "radio portable") + """
+</div>
+<p>Pour un cadre photo numérique, choisissez un modèle simple, qui fonctionne sans manipulation de sa part une fois installé. Préparez-le avant de l'offrir : c'est vous qui ajouterez les photos.</p>
+<h2>Idées selon ce qu'elle aime</h2>
+<h3>La grand-mère cuisinière</h3>
+<p>Un joli tablier, un livre de recettes de sa région, un beau plat à four ou un carnet pour noter ses recettes. Proposez-lui de cuisiner ensemble pendant les fêtes : elle adorera transmettre.</p>
+<h3>La grand-mère jardinière</h3>
+<p>Des gants de jardinage confortables, un petit tabouret de jardin, des bulbes à planter au printemps ou une mangeoire pour observer les oiseaux depuis sa fenêtre.</p>
+<h3>La grand-mère lectrice ou joueuse</h3>
+<p>Un livre en gros caractères, un abonnement à un magazine qu'elle aime, un jeu de cartes ou un puzzle. Plus d'idées dans notre guide <a href="/cadeau-secret-santa-lecteur/">cadeaux pour ceux qui aiment lire</a>.</p>
+<h3>La grand-mère qui vit seule</h3>
+<p>Un appel vidéo régulier, organisé par vous, peut valoir plus qu'un objet. Pour le confort et la sécurité à la maison, le site <a href="https://vieillir-chez-soi.fr/" target="_blank" rel="noopener">Vieillir chez soi</a> présente des équipements simples et utiles au quotidien.</p>
+<h2>Le plus beau cadeau : du temps</h2>
+<p>Beaucoup de grands-mères le disent : ce qu'elles veulent, c'est vous voir. Offrez une carte avec une promesse précise et datée : un déjeuner par mois, une après-midi photos pour trier les vieux albums, une sortie au cinéma ou au marché. Écrite à la main, avec une phrase sincère, c'est souvent le cadeau qu'elle garde dans son sac.</p>
+<h2>Commander à temps pour Noël</h2>
+<p>Avant les fêtes, les délais de livraison s'allongent. Vérifiez la date affichée au moment de commander, surtout pour un album photo ou un objet personnalisé, qui demandent un délai de fabrication. S'il est trop tard, voyez nos idées de <a href="/idee-cadeau-derniere-minute/">cadeaux de dernière minute</a>.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le gadget compliqué</strong> qui demande une application ou des réglages : il restera dans sa boîte.</li>
+<li><strong>Le cadeau qui rappelle l'âge</strong> de façon maladroite.</li>
+<li><strong>L'objet encombrant</strong>, quand la maison est déjà pleine de souvenirs.</li>
+</ul>
+<h2>Un seul cadeau par personne grâce au tirage au sort</h2>
+<p>Dans une grande famille, on tire souvent au sort qui offre à qui, et les petits-enfants se cotisent pour le cadeau de grand-mère. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à une grand-mère qui a tout ?</h3>
+<p>Un souvenir de famille (album, cadre photo numérique déjà rempli) ou du temps ensemble : un repas, une sortie, une après-midi photos. Ce sont les cadeaux qui comptent le plus pour elle.</p>
+<h3>Quel cadeau pour grand-mère à moins de 20 € ?</h3>
+<p>Un cadre avec une photo récente des petits-enfants, un coffret de tisanes, une bougie parfumée ou un carnet de recettes à remplir avec elle.</p>
+<h3>Quel cadeau original pour une grand-mère ?</h3>
+<p>Un carnet de recettes de famille à compléter ensemble, une mangeoire à oiseaux pour sa fenêtre ou un cadre photo numérique que toute la famille alimente à distance.</p>
+"""},
+
 ]
