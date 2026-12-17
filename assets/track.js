@@ -123,14 +123,14 @@ document.addEventListener('click', function(e){
           mob ? ["ms", "Messenger", "#0084FF", "fb-messenger://share/?link=" + U] : null,
           mob ? ["sms", "SMS", "#5B6475", "sms:?&body=" + T + "%20" + U] : null,
           ["mail", "E-mail", "#5B6475", "mailto:?subject=" + T + "&body=" + T + "%0A%0A" + U],
-          ["lien", "Copier le lien", "#123d34", "#"]
+          (navigator.share && mob) ? null : ["lien", "Copier le lien", "#123d34", "#"] /* 17 déc 2026 : sur mobile le bouton natif copie déjà le lien, tout tient sur une ligne */
         ].filter(Boolean);
         // 7 déc 2026 (Jeremy) : encart de partage en forme d'étiquette (aperçu de l'image de partage + boutons).
         var og = ""; /* 15 déc 2026 (Jeremy) : encart de partage compact, sans image */
         var dom = location.hostname.replace(/^www\./, "");
         /* 17 déc 2026 (Jeremy) : partage discret, une ligne de petites icônes */
         var d = document.createElement("div"); d.id = "qq-partage";
-        d.style.cssText = "margin:22px 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:#6b7385";
+        d.style.cssText = "margin:22px 0 8px;display:flex;flex-wrap:wrap;align-items:center;gap:7px;font-size:14px;color:#6b7385";
         var st = "display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#f5f7fa;border:1px solid #e4e8ee;cursor:pointer;padding:0";
         var h = '<span style="margin-right:2px">' + (IA ? "Partager l'assistant" : "Partager") + ' :</span>';
         if (navigator.share && mob) h += '<button type="button" data-n="natif" aria-label="Partager" style="' + st + '"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#5B6475" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg></button>';
