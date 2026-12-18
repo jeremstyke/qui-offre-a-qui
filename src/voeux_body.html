@@ -1,6 +1,6 @@
 <header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
 <h1 id="vx-h1">Liste de vœux en famille</h1>
-<p class="court">Un seul tableau pour toute la famille : chacun écrit ce qui lui ferait plaisir, et tout le monde voit les envies des autres. Gratuit, sans compte.</p>
+<p class="court">Un seul lien pour toute la famille : chacun écrit ses envies sous son prénom et voit celles des autres. Personne ne peut modifier la liste d'un autre. Gratuit, sans compte.</p>
 </div></header>
 <main class="wrap" id="outil">
 <div id="vx-creer">
@@ -18,11 +18,11 @@
 <div id="vx-vue" class="cache">
 <section class="carte">
 <h2 id="vx-v-titre">Les envies de la famille</h2>
-<p class="sous">Envoyez ce lien à toute la famille : chacun ajoute ses envies sous son prénom.</p>
+<p class="sous">Envoyez ce lien à toute la famille : chacun ajoute ses envies sous son prénom, et lui seul peut les modifier.</p>
 <div class="vx-part"><a class="btn p" id="vx-wa" href="#" target="_blank" rel="noopener">Envoyer sur WhatsApp</a><button type="button" class="btn s" id="vx-copie">Copier le lien</button></div>
 </section>
-<section class="carte">
-<h2>Ajouter mes envies</h2>
+<section class="carte" id="vx-moi-bloc">
+<h2>Ajouter mes envies</h2><p class="sous">Écrivez votre prénom : votre liste sera protégée, vous seul pourrez la modifier depuis cet appareil.</p>
 <div class="vx-ligne"><input id="vx-moi" class="vx-in" type="text" maxlength="30" placeholder="Votre prénom" aria-label="Votre prénom"><button type="button" class="btn p" id="vx-moi-go">C'est moi</button></div>
 </section>
 <div id="vx-gens"></div>
@@ -44,4 +44,9 @@
 .vx-p .vide{color:var(--gris);font-size:15px;margin:0 0 10px}
 .vx-mes{list-style:none;margin:0;padding:0}.vx-mes li{padding:8px 0}
 .vx-maj{color:var(--gris);font-size:14px;text-align:center}
+.vx-p.vx-moi{border:2px solid #e9b949}.vx-p h3 small{font-size:14px;color:var(--gris);font-weight:600}
+.vx-lock{color:var(--gris);font-size:14px;margin:0}.vx-p li{flex-wrap:wrap}.vx-amz{font-size:14px;font-weight:700;color:#1f6b4f;white-space:nowrap}
+.aw-p{display:flex;gap:10px;align-items:center;margin-top:8px;width:100%}.aw-p img{width:64px;height:64px;object-fit:contain;border-radius:10px;background:#f6f8f7;flex:none}.aw-p small{display:block;color:#5b6b66;margin-bottom:6px;line-height:1.35}
 </style>
+
+<script src="/assets/awin-match.js?v=1"></script>
