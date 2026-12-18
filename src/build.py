@@ -340,7 +340,7 @@ for p in PAGES:
 # Page hub des guides
 hub = head("Tous les guides : idées cadeaux et Père Noël secret", "Tous nos guides : idées cadeaux par budget de 5 à 100 €, selon la personne, et conseils pour organiser un Père Noël secret ou un échange de cadeaux.", "/guides/", [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides Qui offre à qui", "url": BASE + "/guides/"}]) + NAV + '<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › Guides</p><h1>Tous les guides</h1><p>Des idées de cadeaux pour chaque budget et chaque personne, et des conseils pour organiser votre échange. Le tirage au sort, lui, se fait en 2 minutes sur <a href="/">la page d\'accueil</a>, sans compte et gratuitement.</p>' + PUB + promos_html() + ''.join(f'<h2>{t}</h2>' + cartes([p for p in PAGES if groupe(p) == g]) for g, t in GROUPES) + '</article></main>' + foot()
 _i1 = hub.find('</p>', hub.find('<h1>Tous les guides</h1>')) + 4
-hub = hub[:_i1] + OUTILS_CARTE + '<p><a class="btn p" style="width:auto;display:inline-block" href="/recherche-cadeaux/">🔎 Rechercher un cadeau par budget et passion</a></p><a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Vous cherchez pour quelqu\'un en particulier ?</b><small>L\'assistant cadeaux IA vous propose 6 idées sur mesure, dans votre budget, en 30 secondes.</small></span><span class="ia-go">Essayer</span></a>' + hub[_i1:]
+hub = hub[:_i1] + OUTILS_CARTE + hub[_i1:]  # 18 déc 2026 (Jeremy) : page des guides allégée
 w('guides/index.html', hub)
 
 # Liste partagée « qui apporte quoi »
