@@ -2273,4 +2273,130 @@ PAGES = [
 <p>Il n'y a pas de règle : l'attention compte plus que le prix. Beaucoup d'amies se fixent un montant commun pour être à l'aise.</p>
 """},
 
+{
+"slug": "idee-cadeau-noel-copine",
+"title": "Idée cadeau de Noël pour sa copine : par budget et par profil",
+"desc": "Idée cadeau de Noël pour votre copine : des cadeaux classés par budget et par profil (cocooning, sportive, créative, gourmande), des moments à deux et les erreurs à éviter.",
+"date": "2026-12-18",
+"body": """
+<p>Trouver une idée de cadeau de Noël pour sa copine, c'est chercher à lui faire plaisir sans tomber dans le cadeau tout fait. Le bon cadeau montre surtout que vous l'écoutez : une envie dont elle a parlé, un objet qui colle à son quotidien, un moment rien qu'à vous deux. Voici des idées classées par budget et par profil, pour une relation toute récente comme pour un couple installé depuis des années.</p>
+<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
+<h2>Bien cibler avant d'acheter</h2>
+<p>Pendant quelques jours, écoutez et notez. Une remarque sur un objet cassé, une vitrine devant laquelle elle s'est arrêtée, un loisir qu'elle aimerait reprendre : ce sont les meilleures pistes. Regardez aussi ce qu'elle utilise tous les jours et qui commence à s'user, comme un sac, un plaid, des écouteurs ou une gourde.</p>
+<p>Si vous êtes ensemble depuis peu, restez simple et chaleureux : un cadeau trop cher ou trop intime peut mettre mal à l'aise. Après plusieurs années, misez plutôt sur la surprise ou sur un souvenir commun.</p>
+<h2>Moins de 20 € : les petites attentions</h2>
+<div class="idees">
+""" + idee("Bougie parfumée", "Pour ses soirées tranquilles à la maison", "bougie parfumee") + idee("Chaussettes ou chaussons douillets", "Pour l'hiver au chaud", "chaussons femme douillets") + idee("Carnet ou agenda 2027", "Pour ses listes, ses projets ou son journal", "agenda 2027") + idee("Coffret de thés ou de chocolats", "Pour une pause gourmande", "coffret chocolat") + """
+</div>
+<p>Plus d'idées dans notre page <a href="/cadeau-noel-moins-de-20-euros/">cadeau de Noël à moins de 20 €</a>.</p>
+<h2>De 20 à 50 € : le cadeau qui fait mouche</h2>
+<div class="idees">
+""" + idee("Coffret de soins", "Pour un moment de détente chez elle", "coffret soin femme") + idee("Plaid très doux", "Pour vos soirées films à deux", "plaid doux") + idee("Livre ou roman graphique", "Selon ses goûts de lecture", "roman femme") + idee("Jeu de société à deux", "Pour les soirées d'hiver", "jeu de societe couple") + """
+</div>
+<h2>Plus de 50 € : le beau cadeau</h2>
+<div class="idees">
+""" + idee("Écouteurs sans fil", "Pour sa musique, ses podcasts et ses appels", "ecouteurs sans fil") + idee("Appareil photo instantané", "Pour imprimer vos souvenirs tout de suite", "appareil photo instantane") + idee("Bijou simple", "Un bracelet ou un collier qu'elle portera souvent", "bracelet femme") + idee("Sac de week-end", "Si vous aimez partir à deux", "sac week end femme") + """
+</div>
+<p>Pour un budget plus large, voyez notre page <a href="/idee-cadeau-100-euros/">idée cadeau à 100 €</a>.</p>
+<h2>Par profil : le bon cadeau pour votre copine</h2>
+<h3>La cocooning</h3>
+<p>Un plaid, une bougie, un pyjama confortable, une bouillotte jolie ou un coffret de thés. Tout ce qui rend une soirée d'hiver plus douce fera plaisir.</p>
+<h3>La sportive</h3>
+<p>Une gourde isotherme, des écouteurs de sport, un tapis de yoga de qualité ou une séance dans un nouveau sport à tester ensemble. Voyez aussi nos <a href="/cadeau-secret-santa-sport/">idées pour une sportive</a>.</p>
+<h3>La créative</h3>
+<p>Un carnet de croquis et de bons crayons, un kit de broderie ou de poterie, ou un atelier créatif à faire à deux. Un cadeau qui lui donne le temps de créer vaut souvent plus qu'un objet.</p>
+<h3>La gourmande</h3>
+<p>Un coffret de produits fins, un livre de recettes, un ustensile qui lui manque ou un cours de cuisine à deux. Voyez nos <a href="/cadeau-secret-santa-cuisine/">idées pour une gourmande</a>.</p>
+<h3>La lectrice</h3>
+<p>Un roman d'une autrice qu'elle aime, une liseuse si elle lit beaucoup, une lampe de lecture ou un marque-page original. Plus d'idées dans notre page <a href="/cadeau-secret-santa-lecteur/">cadeau pour quelqu'un qui aime lire</a>.</p>
+<h3>La voyageuse</h3>
+<p>Un sac de voyage, une trousse de toilette, un guide de la ville dont elle rêve, ou mieux, un week-end à deux annoncé avec une carte sous le sapin.</p>
+<h2>Offrir un moment à deux</h2>
+<p>Un dîner dans le restaurant qu'elle voulait tester, un concert, une nuit dans un lieu insolite, une journée sans téléphone : ces cadeaux restent en mémoire bien plus longtemps qu'un objet. Pour que la surprise fonctionne, réservez à l'avance et glissez un petit mot ou un billet imprimé dans une enveloppe.</p>
+<p>Un cadeau fait main marche aussi très bien : un album de vos photos de l'année, une boîte de petits mots à ouvrir chaque mois, ou des biscuits maison. Voyez nos idées de <a href="/cadeau-fait-maison-secret-santa/">cadeaux faits maison</a>.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Les appareils ménagers</strong>, sauf si elle vous l'a demandé : un aspirateur sous le sapin passe rarement bien.</li>
+<li><strong>Les vêtements à la taille au hasard</strong> : préférez les accessoires ou demandez discrètement à une amie.</li>
+<li><strong>Le parfum choisi au hasard</strong> : c'est très personnel, sauf si vous connaissez son parfum habituel.</li>
+<li><strong>Le cadeau qui fait la leçon</strong> : un livre de développement personnel ou un objet de régime peut blesser.</li>
+</ul>
+<h2>Les astuces qui font la différence</h2>
+<p>Un mot écrit à la main compte souvent autant que le cadeau. Soignez l'emballage avec nos idées d'<a href="/emballage-cadeau-original/">emballage cadeau original</a>. Et si vous êtes en retard, pas de panique : nos <a href="/idee-cadeau-derniere-minute/">idées de cadeaux de dernière minute</a> sont faites pour ça.</p>
+<h2>Noël avec la belle-famille</h2>
+<p>Si vous passez Noël chez ses parents pour la première fois, pensez aussi à un petit cadeau pour eux. Voyez nos pages <a href="/idee-cadeau-noel-belle-mere/">idée cadeau de Noël pour sa belle-mère</a> et <a href="/idee-cadeau-noel-beau-pere/">pour son beau-père</a>. Et si toute la famille s'offre des cadeaux, le tirage au sort évite d'acheter pour tout le monde : sur <a href="/">Qui offre à qui</a>, il se fait en 2 minutes, gratuitement et sans compte, en excluant les couples si vous le souhaitez.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à sa copine quand on est ensemble depuis peu ?</h3>
+<p>Un cadeau simple et attentionné : une bougie, un livre qu'elle a envie de lire, un coffret gourmand ou une sortie à deux. Évitez les cadeaux trop chers ou trop intimes au début.</p>
+<h3>Quel budget pour un cadeau de Noël à sa copine ?</h3>
+<p>Il n'y a pas de règle. L'important est d'être à l'aise avec la somme et de rester dans un budget proche du sien. Vous pouvez aussi en parler ensemble.</p>
+<h3>Quel cadeau pour une copine qui a tout ?</h3>
+<p>Un moment plutôt qu'un objet : un dîner, un spectacle, un week-end ou un atelier à faire ensemble. Un cadeau personnalisé avec vos photos marche aussi très bien.</p>
+<h3>Un cadeau fait maison, c'est une bonne idée ?</h3>
+<p>Oui, s'il est soigné et pensé pour elle : un album photo, des petits mots à ouvrir dans l'année ou des gourmandises maison font souvent plus d'effet qu'un cadeau acheté.</p>
+"""},
+
+{
+"slug": "idee-cadeau-noel-copain",
+"title": "Idée cadeau de Noël pour son copain : par budget et par profil",
+"desc": "Idée cadeau de Noël pour votre copain : des cadeaux classés par budget et par profil (geek, sportif, gourmand, bricoleur), des moments à deux et les erreurs à éviter.",
+"date": "2026-12-18",
+"body": """
+<p>Trouver une idée de cadeau de Noël pour son copain n'est pas si facile : beaucoup d'hommes disent qu'ils n'ont besoin de rien, et les cadeaux « pour homme » des rayons se ressemblent tous. Le bon réflexe est de partir de son quotidien et de ses passions. Voici des idées classées par budget et par profil, pour une relation toute récente comme pour un couple installé.</p>
+<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
+<h2>Bien cibler avant d'acheter</h2>
+<p>Regardez ce qu'il utilise tous les jours et qui mériterait d'être remplacé : un portefeuille usé, des écouteurs qui grésillent, un sac de sport fatigué. Écoutez aussi ses « il faudrait que je m'achète » : il les oublie souvent, vous pouvez les noter.</p>
+<p>S'il dit qu'il ne veut rien, c'est souvent qu'il ne sait pas quoi demander. Un consommable de qualité ou un moment à deux règle très bien le problème.</p>
+<h2>Moins de 20 € : les petites attentions</h2>
+<div class="idees">
+""" + idee("Mug ou gourde isotherme", "Pour son café du matin ou ses trajets", "gourde isotherme") + idee("Jeu de cartes original", "Pour vos soirées ou avec ses amis", "jeu de cartes adulte") + idee("Chaussettes à motifs", "Un classique qui fait sourire", "chaussettes homme fantaisie") + idee("Coffret de cafés", "Pour un amateur de café", "coffret cafe degustation") + """
+</div>
+<p>Plus d'idées dans notre page <a href="/cadeau-noel-moins-de-20-euros/">cadeau de Noël à moins de 20 €</a>.</p>
+<h2>De 20 à 50 € : le cadeau qui fait mouche</h2>
+<div class="idees">
+""" + idee("Multitool", "Pour celui qui répare tout à la maison", "multitool") + idee("Portefeuille en cuir", "S'il garde le même depuis des années", "portefeuille homme cuir") + idee("Jeu de société à deux", "Pour les soirées d'hiver ensemble", "jeu de societe couple") + idee("Lampe frontale", "Pour la randonnée, le camping ou le bricolage", "lampe frontale") + """
+</div>
+<h2>Plus de 50 € : le beau cadeau</h2>
+<div class="idees">
+""" + idee("Écouteurs sans fil", "Pour sa musique et le sport", "ecouteurs sans fil") + idee("Enceinte Bluetooth", "Pour la maison, le garage ou les sorties", "enceinte bluetooth") + idee("Montre", "Une montre simple qu'il portera tous les jours", "montre homme") + idee("Sac de week-end", "Si vous aimez partir à deux", "sac week end homme") + """
+</div>
+<p>Pour un budget plus large, voyez notre page <a href="/idee-cadeau-100-euros/">idée cadeau à 100 €</a>.</p>
+<h2>Par profil : le bon cadeau pour votre copain</h2>
+<h3>Le geek</h3>
+<p>Un chargeur sans fil, une manette, un clavier de qualité, un jeu vidéo qu'il attendait ou une batterie externe. Vérifiez sa console ou son téléphone avant d'acheter. Voyez nos <a href="/cadeau-secret-santa-geek/">idées pour un geek</a>.</p>
+<h3>Le sportif</h3>
+<p>Un sac de sport, une gourde, des écouteurs adaptés, un accessoire pour son vélo ou sa course, ou une place pour un match. Voyez nos <a href="/cadeau-secret-santa-sport/">idées pour un sportif</a>.</p>
+<h3>Le gourmand</h3>
+<p>Un coffret de bières artisanales ou de produits fins, un couteau de qualité, un livre de recettes au barbecue ou un cours de cuisine à deux. Voyez nos <a href="/cadeau-secret-santa-cuisine/">idées pour un gourmand</a>.</p>
+<h3>Le bricoleur</h3>
+<p>Un multitool, une boîte à outils de qualité, une lampe de travail ou un outil qu'il regarde depuis longtemps. Vérifiez discrètement ce qu'il a déjà pour éviter les doublons.</p>
+<h3>Le lecteur ou le curieux</h3>
+<p>Un roman, une bande dessinée, un livre sur sa passion ou un abonnement à un magazine. Plus d'idées dans notre page <a href="/cadeau-secret-santa-lecteur/">cadeau pour quelqu'un qui aime lire</a>.</p>
+<h3>Le casanier</h3>
+<p>Un plaid, de bons chaussons, un jeu de société ou un coffret pour une soirée film. Le cadeau qui rend le canapé encore plus confortable.</p>
+<h2>Offrir un moment à deux</h2>
+<p>Une place de concert ou de match, un escape game, un baptême de karting, un week-end ou un dîner dans un restaurant qu'il ne connaît pas : ces cadeaux plaisent souvent à ceux qui disent n'avoir besoin de rien. Annoncez-le avec un billet imprimé ou une carte dans une enveloppe sous le sapin.</p>
+<p>Le fait maison marche aussi : un album de vos photos de l'année, une boîte de bons à utiliser (un petit-déjeuner au lit, une soirée jeux vidéo sans reproche), ou ses biscuits préférés. Voyez nos idées de <a href="/cadeau-fait-maison-secret-santa/">cadeaux faits maison</a>.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le coffret rasage par défaut</strong> : s'il porte la barbe ou utilise déjà ses produits, il finira au placard.</li>
+<li><strong>Les vêtements au hasard</strong> : taille et style sont trop personnels, préférez les accessoires.</li>
+<li><strong>Le gadget qui ne sert qu'une fois</strong> : drôle le soir de Noël, oublié le lendemain.</li>
+<li><strong>Le cadeau qui fait la leçon</strong> : un abonnement à la salle de sport non demandé peut vexer.</li>
+</ul>
+<h2>Les astuces qui font la différence</h2>
+<p>Un mot écrit à la main et un emballage soigné changent tout. Voyez nos idées d'<a href="/emballage-cadeau-original/">emballage cadeau original</a>. En retard ? Nos <a href="/idee-cadeau-derniere-minute/">idées de cadeaux de dernière minute</a> sont faites pour vous. Et pour une idée côté copine, voyez aussi <a href="/idee-cadeau-noel-copine/">idée cadeau de Noël pour sa copine</a>.</p>
+<h2>Noël avec la belle-famille</h2>
+<p>Si vous passez Noël dans sa famille, prévoyez aussi un petit cadeau pour ses parents : voyez nos pages <a href="/idee-cadeau-noel-belle-mere/">idée cadeau de Noël pour sa belle-mère</a> et <a href="/idee-cadeau-noel-beau-pere/">pour son beau-père</a>. Quand toute la famille s'offre des cadeaux, le tirage au sort évite d'acheter pour tout le monde : sur <a href="/">Qui offre à qui</a>, il se fait en 2 minutes, gratuitement et sans compte, avec la possibilité d'exclure les couples.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à son copain quand on est ensemble depuis peu ?</h3>
+<p>Un cadeau simple et utile : un bon café, un jeu, un livre sur sa passion ou une sortie à deux. Évitez les cadeaux trop chers au début de la relation.</p>
+<h3>Quel cadeau pour un copain qui dit n'avoir besoin de rien ?</h3>
+<p>Une expérience à deux (match, concert, escape game, dîner) ou un consommable de qualité qu'il ne s'offrirait pas lui-même.</p>
+<h3>Quel budget pour un cadeau de Noël à son copain ?</h3>
+<p>Il n'y a pas de règle. Restez dans une somme qui vous met à l'aise, et proche de ce qu'il compte dépenser. Vous pouvez en parler ensemble.</p>
+<h3>Un cadeau fait maison, c'est une bonne idée ?</h3>
+<p>Oui, s'il est soigné : un album photo, des bons à utiliser dans l'année ou ses gourmandises préférées font souvent plus d'effet qu'un objet acheté.</p>
+"""},
+
 ]
