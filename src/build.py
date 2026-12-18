@@ -203,7 +203,7 @@ def foot():
     return f'''<footer><div class="wrap">
 
 <div class="pied">
-<div><h2>Nos outils gratuits</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de vœux à partager</a></li><li><a href="/trouver-un-cadeau/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
+<div><h2>Nos outils gratuits</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/liste-de-voeux-en-famille/">Liste de vœux en famille</a></li><li><a href="/trouver-un-cadeau/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
 </div>
 <div class="bas">
@@ -275,7 +275,7 @@ faq_html = '<section class="carte faq"><h2>Questions fréquentes</h2>' + ''.join
 _OCC = [("noel", "🎄 Père Noël secret"), ("nouvelan", "🥂 Nouvel An"), ("stnicolas", "🎅 Saint-Nicolas"), ("anniv", "🎂 Anniversaire"), ("collegues", "💼 Entre collègues"), ("amis", "🍕 Entre amis"), ("classe", "🎓 Classe, club, asso"), ("ange", "😇 Ange gardien")]
 _occ_html = ('<div class="types"><div class="types-t">Choisissez l\'occasion :</div><div class="types-l">'
   + ''.join(f'<button type="button" data-occ="{v}">{t}</button>' for v, t in _OCC) + '</div>'
-  + '<div class="types-aussi">Aussi : <a href="/qui-apporte-quoi/">qui apporte quoi au repas</a>, <a href="/liste-de-noel-en-ligne/">liste de vœux</a>, <a href="/trouver-un-cadeau/">idées cadeaux</a></div></div>'
+  + '<div class="types-aussi">Aussi : <a href="/qui-apporte-quoi/">qui apporte quoi au repas</a>, <a href="/liste-de-voeux-en-famille/">liste de vœux en famille</a>, <a href="/trouver-un-cadeau/">idées cadeaux</a></div></div>'
   + '<style>.hero .chips,.hero .idees-hero,.hero .idees-row{display:none!important}.types{margin-top:20px;max-width:560px}.hero .types-t{display:block!important;margin:0 0 10px;font-weight:700;font-size:15px;color:#fff}'
   + '.types-l{display:grid;grid-template-columns:1fr 1fr;gap:8px}'
   + '.hero .types-l button{margin:0!important;display:flex!important;align-items:center;gap:6px;font:600 15px/1.2 inherit;font-family:inherit;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:11px 12px;cursor:pointer;text-align:left}'
@@ -295,7 +295,7 @@ OUTILS_CARTE = ('<style>.outils{background:#123d34;color:#fff;border-radius:16px
   '.outils a:hover{background:rgba(255,255,255,.2)}.outils small{display:block;color:#cfe3da;margin-top:10px;font-size:13px}</style>'
   '<div class="outils"><b class="t">Nos outils gratuits, sans compte</b><div class="og">'
   '<a href="/#outil">🎁 Tirage au sort de cadeaux</a><a href="/qui-apporte-quoi/">🍽️ Qui apporte quoi au repas</a>'
-  '<a href="/liste-de-noel-en-ligne/">📝 Liste de vœux à partager</a><a href="/trouver-un-cadeau/">✨ Idées cadeaux</a></div>'
+  '<a href="/liste-de-voeux-en-famille/">📝 Liste de vœux en famille</a><a href="/trouver-un-cadeau/">✨ Idées cadeaux</a></div>'
   '<small>Noël, Nouvel An, anniversaire, collègues, amis, classe, ange gardien : chacun reçoit son résultat en secret.</small></div>')
 
 # Guides
@@ -355,6 +355,10 @@ rbody = rbody.replace('<section class="carte">\n<h2>Pour la table</h2>', rseo + 
 rsch = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Qui apporte quoi : liste de repas partagée", "url": BASE + "/qui-apporte-quoi/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in rfaq]}]
 w('qui-apporte-quoi/index.html', head("Qui apporte quoi : liste de repas partagée gratuite", "Créez la liste du repas de Noël ou de la fête, partagez le lien, et chacun coche ce qu'il apporte. Gratuit, sans compte, mis à jour en direct pour tous.", "/qui-apporte-quoi/", rsch) + NAV + rbody + '<script>\n' + rjs + '\n</script>\n' + foot())
+# 18 déc 2026 (Jeremy) : liste de vœux en famille (un seul tableau partagé, chacun écrit ses envies)
+vbody = open(os.path.join(HERE, 'voeux_body.html')).read()
+vjs = open(os.path.join(HERE, 'voeux.js')).read()
+w('liste-de-voeux-en-famille/index.html', head("Liste de vœux en famille : un tableau partagé gratuit", "Créez la liste de vœux de toute la famille : un seul lien, chacun écrit ses envies de cadeaux sous son prénom. Gratuit, sans compte, mis à jour en direct.", "/liste-de-voeux-en-famille/", [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Liste de vœux en famille", "url": BASE + "/liste-de-voeux-en-famille/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}]) + NAV + vbody + '<script>\n' + vjs + '\n</script>\n' + foot())
 
 # Retrouver mon tirage (lien renvoyé par e-mail, jamais affiché sur le site)
 rt = head("Retrouver mon tirage au sort", "Vous avez perdu l'e-mail de votre tirage ? Entrez votre adresse : vous recevez tout de suite vos liens (résultat, liste du repas, suivi). Gratuit.", "/retrouver/") + NAV + '''<header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap"><h1>Retrouver mon tirage</h1><p>Vous ne trouvez plus l'e-mail de votre tirage ? Entrez votre adresse : nous vous renvoyons vos liens tout de suite.</p></div></header>
@@ -492,7 +496,7 @@ _kit = f"""<main class="wrap"><article>
 w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-de-noel-en-ligne/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/liste-de-voeux-en-famille/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-de-noel-en-ligne/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []

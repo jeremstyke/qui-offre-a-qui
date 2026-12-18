@@ -1,0 +1,47 @@
+<header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
+<h1 id="vx-h1">Liste de vœux en famille</h1>
+<p class="court">Un seul tableau pour toute la famille : chacun écrit ce qui lui ferait plaisir, et tout le monde voit les envies des autres. Gratuit, sans compte.</p>
+</div></header>
+<main class="wrap" id="outil">
+<div id="vx-creer">
+<section class="carte">
+<h2>Créer le tableau de la famille</h2>
+<p class="sous">Donnez-lui un nom, puis envoyez le lien dans le groupe de la famille. Chacun ajoute ses envies sous son prénom.</p>
+<label for="vx-titre" class="vx-lab">Nom du tableau</label>
+<input id="vx-titre" class="vx-in" type="text" maxlength="80" value="Les envies de la famille">
+<p><button type="button" class="btn p" id="vx-go">Créer le tableau</button></p>
+<p id="vx-err" class="vx-err" role="alert"></p>
+</section>
+<section class="carte cache" id="vx-mes"><h2>Mes tableaux</h2><ul id="vx-mes-l" class="vx-mes"></ul></section>
+</div>
+
+<div id="vx-vue" class="cache">
+<section class="carte">
+<h2 id="vx-v-titre">Les envies de la famille</h2>
+<p class="sous">Envoyez ce lien à toute la famille : chacun ajoute ses envies sous son prénom.</p>
+<div class="vx-part"><a class="btn p" id="vx-wa" href="#" target="_blank" rel="noopener">Envoyer sur WhatsApp</a><button type="button" class="btn s" id="vx-copie">Copier le lien</button></div>
+</section>
+<section class="carte">
+<h2>Ajouter mes envies</h2>
+<div class="vx-ligne"><input id="vx-moi" class="vx-in" type="text" maxlength="30" placeholder="Votre prénom" aria-label="Votre prénom"><button type="button" class="btn p" id="vx-moi-go">C'est moi</button></div>
+</section>
+<div id="vx-gens"></div>
+<p class="vx-maj" id="vx-maj" aria-live="polite"></p>
+</div>
+</main>
+<style>
+.vx-lab{display:block;font-weight:700;margin:0 0 6px}
+.vx-in{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--ligne);border-radius:12px;background:#fff}
+.vx-err{color:#b8344a;font-weight:700;margin:8px 0 0}
+.vx-part{display:flex;gap:8px;flex-wrap:wrap}
+.vx-ligne{display:flex;gap:8px;align-items:stretch}.vx-ligne .vx-in{flex:1;min-width:0}.vx-ligne .btn{flex:0 0 auto;width:auto!important}
+.vx-p{background:#fff;border:1px solid var(--ligne);border-radius:14px;padding:16px 18px;margin-bottom:14px}
+.vx-p h3{margin:0 0 10px;font-size:19px}
+.vx-p ul{list-style:none;margin:0 0 10px;padding:0}
+.vx-p li{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--ligne)}
+.vx-p li span{flex:1}
+.vx-p li button{border:0;background:none;color:#b8344a;font-size:20px;cursor:pointer;padding:0 4px}
+.vx-p .vide{color:var(--gris);font-size:15px;margin:0 0 10px}
+.vx-mes{list-style:none;margin:0;padding:0}.vx-mes li{padding:8px 0}
+.vx-maj{color:var(--gris);font-size:14px;text-align:center}
+</style>
