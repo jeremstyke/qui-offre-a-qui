@@ -21,3 +21,5 @@ ok idee-cadeau-noel-enfant-par-age copie de idee-cadeau-ado-12-14-ans
 ok cadeau-noel-moins-de-20-euros copie de idee-cadeau-20-euros
 ok idee-cadeau-noel-soeur copie de idee-cadeau-femme-30-ans
 ok idee-cadeau-noel-frere copie de idee-cadeau-homme-30-ans
+ok idee-cadeau-noel-beau-pere copie de idee-cadeau-homme-40-ans
+ok idee-cadeau-noel-meilleure-amie copie de idee-cadeau-femme-30-ans
