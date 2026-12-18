@@ -1,3 +1,4 @@
+import html
 #!/usr/bin/env python3
 # Génère le site Qui offre à qui (qui-offre-a-qui.fr) à la racine du dépôt, servi par GitHub Pages.
 import os, re, html, json, datetime
@@ -329,6 +330,15 @@ for p in PAGES:
         body = body.replace('</article>', appli('guide', True) + '</article>', 1) if '</article>' in body else body + appli('guide', True)
     _p1 = body.find('</p>')
     if _p1 > 0: body = body[:_p1 + 4] + OUTILS_CARTE + body[_p1 + 4:]
+    # 18 déc 2026 (Jeremy) : produits des boutiques partenaires Awin, en haut du guide
+    _mx = re.search(r'(\d+)-euros', p['slug'])
+    _kw = ' '.join(re.sub('<[^>]+>', ' ', m) for m in re.findall(r'<(?:h2|h3|strong|b)[^>]*>(.*?)</(?:h2|h3|strong|b)>', body))
+    _part = ('<style>#part-guide{display:none;background:#fff;border:1px solid #e2e8e5;border-radius:16px;padding:14px;margin:16px 0}.pg-t{display:block;font-size:17px;margin:0 0 10px}'
+             '.pg-p{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid #eef2f0}.pg-p img{width:76px;height:76px;object-fit:contain;border-radius:10px;background:#f6f8f7;flex:none}'
+             '.pg-p div{flex:1;min-width:0}.pg-p b{display:block;font-size:15px;line-height:1.3}.pg-p small{display:block;color:#5b6b66;margin:2px 0 6px}.pg-p a.btn{width:auto;display:inline-block;padding:8px 12px;font-size:14px}.pg-n{display:block;color:#5b6b66;font-size:12px;margin-top:6px}</style>'
+             f'<div id="part-guide" data-max="{int(int(_mx.group(1)) * 1.2) if _mx else 100}" data-k="{html.escape(_kw[:3000], quote=True)}"></div><script src="/assets/partenaires.js?v=2" defer></script>')
+    _p2 = body.find(OUTILS_CARTE)
+    if _p2 >= 0: body = body[:_p2 + len(OUTILS_CARTE)] + _part + body[_p2 + len(OUTILS_CARTE):]
     oth = [q for q in PAGES if q['slug'] != p['slug']]
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
