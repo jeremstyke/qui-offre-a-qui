@@ -23,3 +23,5 @@ ok idee-cadeau-noel-soeur copie de idee-cadeau-femme-30-ans
 ok idee-cadeau-noel-frere copie de idee-cadeau-homme-30-ans
 ok idee-cadeau-noel-beau-pere copie de idee-cadeau-homme-40-ans
 ok idee-cadeau-noel-meilleure-amie copie de idee-cadeau-femme-30-ans
+ok idee-cadeau-noel-copine copie de idee-cadeau-noel-couple
+ok idee-cadeau-noel-copain copie de idee-cadeau-secret-santa-homme
