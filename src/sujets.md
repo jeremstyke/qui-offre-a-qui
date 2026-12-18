@@ -17,6 +17,8 @@
 - [x] (2026-12-18) idee-cadeau-noel-frere/ | idée cadeau noël frère | par budget et par profil, sans cliché (ajouté le 18 déc, Noël)
 - [x] (2026-12-18) idee-cadeau-noel-beau-pere/ | idée cadeau noël beau-père | par budget et par profil, quand on le connaît peu (ajouté le 18 déc, Noël)
 - [x] (2026-12-18) idee-cadeau-noel-meilleure-amie/ | idée cadeau noël meilleure amie | par budget, par profil, moments à partager (ajouté le 18 déc, Noël)
+- [x] (2026-12-18) idee-cadeau-noel-copine/ | idée cadeau noël copine | par budget, par profil, moments à deux (ajouté le 18 déc, Noël)
+- [x] (2026-12-18) idee-cadeau-noel-copain/ | idée cadeau noël copain | par budget, par profil, moments à deux (ajouté le 18 déc, Noël)
 - [x] theme-secret-santa/ | idée thème secret santa | 20 thèmes (publié le 28 nov, mots-clés peu concurrentiels)
 - [x] message-secret-santa/ | message secret santa | 6 textes à copier (publié le 28 nov)
 - [x] appli-secret-santa/ | appli secret santa | comparatif honnête applis et sites, sans téléchargement (peu concurrentiel, prioritaire)

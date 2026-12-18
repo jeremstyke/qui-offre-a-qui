@@ -75,3 +75,5 @@ idee-cadeau-noel-soeur | =idee-cadeau-femme-30-ans | 0
 idee-cadeau-noel-frere | =idee-cadeau-homme-30-ans | 0
 idee-cadeau-noel-beau-pere | =idee-cadeau-homme-40-ans | 0
 idee-cadeau-noel-meilleure-amie | =idee-cadeau-femme-30-ans | 0
+idee-cadeau-noel-copine | =idee-cadeau-noel-couple | 0
+idee-cadeau-noel-copain | =idee-cadeau-secret-santa-homme | 0
