@@ -17,7 +17,7 @@ CORPS = """<main class="wrap"><article>
 <p class="note"><b>Lien privé pour modifier votre liste</b> (gardez-le pour vous) : <a id="wl-edit" href="#">modifier ma liste</a>. Il est aussi gardé sur cet appareil.</p>
 </div>
 <div class="oh" id="wl-voir" hidden>
-<h2 id="wl-vt" style="margin-top:0"></h2><ul class="envies" id="wl-vl"></ul>
+<h2 id="wl-vt" style="margin-top:0"></h2><ul class="envies" id="wl-vl"></ul><style>.aw-p{display:flex;gap:10px;align-items:center;margin-top:8px}.aw-p img{width:64px;height:64px;object-fit:contain;border-radius:10px;background:#f6f8f7;flex:none}.aw-p small{display:block;color:#5b6b66;margin-bottom:6px;line-height:1.35}</style><script src="/assets/awin-match.js?v=1"></script>
 <p class="note">Les liens « Voir sur Amazon » lancent une recherche : choisissez le modèle qui convient.</p>
 <p class="act"><a class="btn p petit" href="/liste-de-noel-en-ligne/">Faire ma liste aussi</a></p>
 </div>
@@ -45,10 +45,11 @@ function escH(x){return String(x||"").replace(/[&<>"]/g,function(c){return{"&":"
 function items(){return $("wl-items").value.split("\n").map(function(x){return x.trim()}).filter(Boolean).slice(0,12)}
 function hit(k,t){try{window.qoaqHit&&window.qoaqHit(k,t)}catch(e){}}
 var B=location.origin+"/liste-de-noel-en-ligne/",h=location.hash,mv=h.match(/^#l=([a-z0-9]{8})$/),me=h.match(/^#e=([a-z0-9]{8})\.([a-f0-9]{20})$/);
-function pret(id,cle){var l=B+"#l="+id;$("wl-creer").hidden=true;$("wl-pret").hidden=false;$("wl-lien").value=l;$("wl-edit").href=B+"#e="+id+"."+cle;$("wl-wa").href="https://wa.me/?text="+encodeURIComponent("Voici ma liste de Noël : "+l);try{localStorage.setItem("qoaq_wl",id+"."+cle)}catch(e){}}
+function pret(id,cle){var l=B+"#l="+id;$("wl-creer").hidden=true;$("wl-pret").hidden=false;$("wl-lien").value=l;$("wl-edit").href=B+"#e="+id+"."+cle;$("wl-wa").href="https://wa.me/?text="+encodeURIComponent("Voici ma liste d'envies : "+l);try{localStorage.setItem("qoaq_wl",id+"."+cle)}catch(e){}}
 $("wl-copie").onclick=function(){var i=$("wl-lien");i.select();try{navigator.clipboard.writeText(i.value)}catch(e){document.execCommand("copy")}this.textContent="Lien copié";hit("partage","wl-copie")};
 $("wl-wa").addEventListener("click",function(){hit("partage","wl-wa")});
-if(mv){$("wl-creer").hidden=true;$("wl-voir").hidden=false;post({action:"wl_lire",id:mv[1]}).then(function(j){if(!j.ok){$("wl-vt").textContent="Cette liste n'existe plus.";return}$("wl-vt").textContent=j.titre||("La liste de "+(j.prenom||"Noël"));$("wl-vl").innerHTML=(j.items||[]).map(function(x){return'<li><b>'+escH(x)+'</b> <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x)+'&tag=quioffreaqui-21">Voir sur Amazon</a></li>'}).join("")||"<li>Liste vide pour l'instant.</li>";hit("liste","wl-vue")})}
+if(mv){$("wl-creer").hidden=true;$("wl-voir").hidden=false;post({action:"wl_lire",id:mv[1]}).then(function(j){if(!j.ok){$("wl-vt").textContent="Cette liste n'existe plus.";return}$("wl-vt").textContent=j.titre||("La liste de "+(j.prenom||"Noël"));var its=j.items||[];$("wl-vl").innerHTML=its.map(function(x,k){return'<li data-i="'+k+'"><b>'+escH(x)+'</b> <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x)+'&tag=quioffreaqui-21">Voir sur Amazon</a></li>'}).join("")||"<li>Liste vide pour l'instant.</li>";
+try{window.qoaqAwin&&window.qoaqAwin(its).then(function(r){r.forEach(function(x,k){if(!x)return;var li=document.querySelector('#wl-vl li[data-i="'+k+'"]');if(!li)return;var a=li.querySelector("a");a.outerHTML=window.qoaqAwinCarte(x,escH);li.querySelector(".aw-p a").addEventListener("click",function(){hit("awin","liste")})})})}catch(e){}hit("liste","wl-vue")})}
 else if(me){$("wl-ok").textContent="Enregistrer ma liste";post({action:"wl_lire",id:me[1]}).then(function(j){if(j.ok){$("wl-prenom").value=j.prenom||"";$("wl-titre").value=j.titre||"";$("wl-items").value=(j.items||[]).join("\n")}})}
 $("wl-ok").onclick=function(){var b=this,it=items();if(!it.length){$("wl-msg").textContent="Écrivez au moins une envie.";return}b.disabled=true;var o={prenom:$("wl-prenom").value,titre:$("wl-titre").value,items:it};
   if(me){o.action="wl_maj";o.id=me[1];o.cle=me[2]}else o.action="wl_creer";
