@@ -5,7 +5,11 @@
 import csv, gzip, io, json, os, re, sys, urllib.parse, urllib.request
 
 PUB = "3158017"
-KEY = os.environ["AWIN_FEED_KEY"].strip()
+_k = os.environ.get("AWIN_FEED_KEY", "")
+_m = re.findall(r"[0-9a-f]{32}", _k.lower())
+if not _m:
+    sys.exit(f"Secret AWIN_FEED_KEY vide ou sans clé de 32 caractères (longueur reçue : {len(_k.strip())})")
+KEY = _m[-1]
 BASE = f"https://ui.awin.com/productdata-darwin-download/publisher/{PUB}/{KEY}/1"
 csv.field_size_limit(10**8)
 
