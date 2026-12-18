@@ -272,13 +272,13 @@ sch_home = [howto, {"@context": "https://schema.org", "@type": "WebApplication",
 faq_html = '<section class="carte faq"><h2>Questions fréquentes</h2>' + ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faq) + '</section>'
 # 18 déc 2026 (Jeremy) : tous les types de tirages et les outils visibles dès l'accueil ; plus aucun guide sur l'accueil
 _OCC = [("noel", "🎄 Père Noël secret"), ("nouvelan", "🥂 Nouvel An"), ("stnicolas", "🎅 Saint-Nicolas"), ("anniv", "🎂 Anniversaire"), ("collegues", "💼 Entre collègues"), ("amis", "🍕 Entre amis"), ("classe", "🎓 Classe, club, asso"), ("ange", "😇 Ange gardien")]
-_occ_html = ('<div class="types"><div class="types-t">Un tirage pour chaque occasion :</div><div class="types-l">'
+_occ_html = ('<div class="types"><div class="types-t">Choisissez l\'occasion :</div><div class="types-l">'
   + ''.join(f'<button type="button" data-occ="{v}">{t}</button>' for v, t in _OCC) + '</div>'
-  + '<div class="types-t">Et nos autres outils gratuits :</div><div class="types-l">'
-  + '<a href="/qui-apporte-quoi/">🍽️ Qui apporte quoi au repas</a><a href="/liste-de-noel-en-ligne/">📝 Liste de vœux à partager</a></div></div>'
-  + '<style>.types{margin-top:18px}.hero .types-t{display:block!important;margin:14px 0 8px;font-weight:700;font-size:15px;color:#fff}.types-l{display:flex;flex-wrap:wrap;gap:8px}'
-  + '.hero .types-l a,.hero .types-l button{margin:0!important;display:inline-flex!important;align-items:center;font-size:14px!important;font-weight:600;line-height:1.2;font-family:inherit;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 12px;text-decoration:none;cursor:pointer}'
-  + '.types-l a:hover,.types-l button:hover{background:rgba(255,255,255,.22)}</style>'
+  + '<div class="types-aussi">Aussi : <a href="/qui-apporte-quoi/">qui apporte quoi au repas</a>, <a href="/liste-de-noel-en-ligne/">liste de vœux</a>, <a href="/trouver-un-cadeau/">idées cadeaux</a></div></div>'
+  + '<style>.hero .chips,.hero .idees-hero,.hero .idees-row{display:none!important}.types{margin-top:20px;max-width:560px}.hero .types-t{display:block!important;margin:0 0 10px;font-weight:700;font-size:15px;color:#fff}'
+  + '.types-l{display:grid;grid-template-columns:1fr 1fr;gap:8px}'
+  + '.hero .types-l button{margin:0!important;display:flex!important;align-items:center;gap:6px;font:600 15px/1.2 inherit;font-family:inherit;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:11px 12px;cursor:pointer;text-align:left}'
+  + '.hero .types-l button:hover{background:rgba(255,255,255,.2)}.hero .types-aussi{display:block!important;margin:14px 0 0;font-size:14px;color:#cfe3da}.hero .types-aussi a{color:#fff;font-weight:600}</style>'
   + '<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".types-l button[data-occ]");if(!b)return;var s=document.getElementById("type");if(s){s.value=b.getAttribute("data-occ");s.dispatchEvent(new Event("change",{bubbles:true}))}try{qoaqHit("etape","type-accueil:"+b.getAttribute("data-occ"))}catch(x){}var o=document.getElementById("outil");if(o)o.scrollIntoView({behavior:"smooth"})});</script>')
 tool = tool.replace('<p class="deja">Déjà tiré ?', _occ_html + '\n<p class="deja">Déjà tiré ?', 1)
 tool = tool.replace('<section class="carte"><h2>Idées et conseils</h2><p style="margin:0"><a href="/guides/">Voir nos idées cadeaux et nos guides</a></p></section>', '<details class="carte plus"><summary><b>Comment ça marche ? Questions fréquentes</b></summary>' + SEO_HOME + faq_html + '</details>', 1)  # 15 déc 2026 (Jeremy) : accueil lisible
