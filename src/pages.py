@@ -2152,4 +2152,125 @@ PAGES = [
 <p>Il n'y a pas de règle. Beaucoup de familles fixent un montant commun pour que personne ne soit gêné, surtout avec un tirage au sort.</p>
 """},
 
+{
+"slug": "idee-cadeau-noel-beau-pere",
+"title": "Idée cadeau de Noël pour son beau-père : par budget et par profil",
+"desc": "Idée cadeau de Noël pour votre beau-père : des cadeaux sûrs classés par budget et par profil (jardinier, bricoleur, gourmand, lecteur), même si vous le connaissez peu.",
+"date": "2026-12-18",
+"body": """
+<p>Trouver une idée de cadeau de Noël pour son beau-père n'est pas toujours simple : on le connaît parfois depuis peu, on ne veut ni en faire trop ni paraître distant. Bonne nouvelle, quelques valeurs sûres plaisent presque à coup sûr. Voici des idées classées par budget et par profil, et nos astuces pour viser juste sans le connaître par cœur.</p>
+<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
+<h2>Bien cibler avant d'acheter</h2>
+<p>Le meilleur allié reste votre conjoint : demandez-lui ce qui occupe son père en ce moment (jardin, bricolage, voyages, petits-enfants, sport à la télévision) et ce qu'il a déjà en double. Observez aussi la maison lors d'une visite : un vieil outil abîmé, une collection de vinyles, une pile de romans policiers sont autant d'indices.</p>
+<p>Si vous le connaissez peu, préférez un cadeau qui se partage ou qui se consomme : il fera plaisir sans risquer de tomber à côté.</p>
+<h2>Moins de 20 € : les petits cadeaux qui font plaisir</h2>
+<div class="idees">
+""" + idee("Coffret de cafés ou de thés", "Pour ses pauses du matin", "coffret cafe degustation") + idee("Gants de jardinage de qualité", "S'il passe ses week-ends au jardin", "gants jardinage homme") + idee("Jeu de cartes ou de dés", "Pour les parties en famille après le repas", "jeu de cartes famille") + idee("Lampe de lecture", "Pour lire le soir sans déranger", "lampe de lecture") + """
+</div>
+<p>Plus d'idées dans notre page <a href="/cadeau-noel-moins-de-20-euros/">cadeau de Noël à moins de 20 €</a>.</p>
+<h2>De 20 à 50 € : le cadeau qui fait mouche</h2>
+<div class="idees">
+""" + idee("Coffret de produits du terroir", "Pour un gourmand qui aime les bonnes choses", "coffret gourmand terroir") + idee("Livre sur sa région ou sa passion", "Histoire, jardin, cuisine, sport", "beau livre homme") + idee("Multitool", "Pour le bricoleur qui a toujours un petit travail en cours", "multitool") + idee("Plaid doux", "Pour les soirées d'hiver au salon", "plaid doux") + """
+</div>
+<h2>Plus de 50 € : le beau cadeau, seul ou à plusieurs</h2>
+<p>Pour un budget plus large, ou un cadeau commun avec les frères et sœurs de votre conjoint, misez sur un objet durable ou une expérience.</p>
+<div class="idees">
+""" + idee("Enceinte Bluetooth", "Pour écouter la radio ou sa musique à l'atelier", "enceinte bluetooth") + idee("Outil électroportatif", "S'il bricole souvent, vérifiez ce qu'il a déjà", "visseuse sans fil") + idee("Cadre photo numérique", "Rempli des photos de la famille et des petits-enfants", "cadre photo numerique") + idee("Couteau de cuisine de qualité", "S'il aime cuisiner ou découper la viande", "couteau cuisine") + """
+</div>
+<p>Plusieurs participants ? Une cagnotte permet d'offrir plus beau : voyez notre page <a href="/idee-cadeau-100-euros/">idée cadeau à 100 €</a>.</p>
+<h2>Par profil : le bon cadeau pour votre beau-père</h2>
+<h3>Le beau-père jardinier</h3>
+<p>Un sécateur de qualité, un coffret de graines, un tablier de jardin, un thermomètre extérieur ou un abri à insectes. Des objets qu'il utilisera dès le printemps.</p>
+<h3>Le beau-père bricoleur</h3>
+<p>Un multitool, une lampe frontale, une boîte de rangement pour ses vis ou un outil qui lui manque. Demandez à votre conjoint ce qu'il a déjà pour éviter les doublons.</p>
+<h3>Le beau-père gourmand</h3>
+<p>Un coffret de produits locaux, du bon café, des chocolats, un livre de recettes de sa région ou un atelier de cuisine à faire ensemble.</p>
+<h3>Le beau-père lecteur ou curieux</h3>
+<p>Un beau livre d'histoire, de voyage ou sur sa passion, un abonnement à un magazine ou une liseuse s'il lit beaucoup. Voyez aussi nos <a href="/cadeau-secret-santa-lecteur/">idées pour un lecteur</a>.</p>
+<h3>Le beau-père sportif ou supporter</h3>
+<p>Une place pour un match, un livre sur son club, une gourde isotherme ou un accessoire pour sa marche ou son vélo. Voyez nos <a href="/cadeau-secret-santa-sport/">idées pour un sportif</a>.</p>
+<h2>Offrir un moment plutôt qu'un objet</h2>
+<p>Un repas au restaurant, une visite, une sortie au match ou une journée avec les petits-enfants : ces cadeaux comptent souvent plus qu'un objet, surtout pour un beau-père qui a déjà tout. Annoncez-le avec une carte dans une enveloppe sous le sapin.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Les vêtements au hasard</strong> : taille et style sont trop personnels.</li>
+<li><strong>L'alcool</strong> si vous ne savez pas ce qu'il aime, ou s'il n'en boit pas.</li>
+<li><strong>Les gadgets technologiques compliqués</strong> s'il n'est pas à l'aise avec les écrans.</li>
+<li><strong>L'humour trop appuyé</strong> tant que vous ne le connaissez pas bien.</li>
+</ul>
+<h2>Les astuces qui font la différence</h2>
+<p>Un mot écrit à la main, un emballage soigné et un cadeau offert à deux avec votre conjoint montrent que vous avez pris le temps d'y penser. Voyez nos idées d'<a href="/emballage-cadeau-original/">emballage cadeau original</a> et, si le temps presse, nos <a href="/idee-cadeau-derniere-minute/">idées de cadeaux de dernière minute</a>.</p>
+<h2>Organiser les cadeaux dans la belle-famille</h2>
+<p>Avec les beaux-parents, les beaux-frères, les belles-sœurs et les enfants, offrir un cadeau à chacun devient vite cher. Le tirage au sort règle la question : chacun offre un seul cadeau, avec un budget commun. Sur <a href="/">Qui offre à qui</a>, il se fait en 2 minutes, gratuitement et sans compte, avec la possibilité d'exclure les couples. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a> et notre page <a href="/idee-cadeau-noel-belle-mere/">idée cadeau de Noël pour sa belle-mère</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à son beau-père qu'on connaît peu ?</h3>
+<p>Un cadeau qui se partage ou se consomme : un coffret gourmand, du bon café, un beau livre sur sa région ou un jeu pour la famille. Demandez conseil à votre conjoint.</p>
+<h3>Quel cadeau pour un beau-père qui a tout ?</h3>
+<p>Une expérience (restaurant, match, visite), un consommable de qualité ou un cadeau personnalisé avec des photos de la famille.</p>
+<h3>Faut-il offrir un cadeau seul ou avec son conjoint ?</h3>
+<p>En général, on offre à deux un cadeau aux beaux-parents. C'est plus simple, et cela permet un budget plus confortable.</p>
+<h3>Quel budget pour un cadeau à son beau-père ?</h3>
+<p>Il n'y a pas de règle. Alignez-vous sur ce qui se fait dans la famille, ou proposez un budget commun avec un tirage au sort.</p>
+"""},
+
+{
+"slug": "idee-cadeau-noel-meilleure-amie",
+"title": "Idée cadeau de Noël pour sa meilleure amie : par budget et par profil",
+"desc": "Idée cadeau de Noël pour votre meilleure amie : des cadeaux classés par budget et par profil (cocooning, voyageuse, créative, gourmande) et des idées de moments à partager.",
+"date": "2026-12-18",
+"body": """
+<p>Trouver une idée de cadeau de Noël pour sa meilleure amie, c'est vouloir lui montrer qu'on la connaît par cœur. Elle a ses rituels, ses passions et ses petites manies, et c'est justement là qu'il faut chercher. Voici des idées classées par budget et par profil, et des idées de moments à partager.</p>
+<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
+<h2>Bien cibler avant d'acheter</h2>
+<p>Repensez à vos dernières conversations : un projet dont elle vous a parlé, un objet qu'elle a regardé en boutique, une envie qu'elle n'ose pas s'offrir. Un cadeau qui rappelle un souvenir commun ou une blague entre vous fait souvent plus d'effet qu'un objet cher.</p>
+<p>Si elle a fait une <a href="/liste-envies-secret-santa/">liste d'envies</a>, n'hésitez pas à la suivre.</p>
+<h2>Moins de 20 € : les petits cadeaux qui comptent</h2>
+<div class="idees">
+""" + idee("Bougie parfumée", "Pour ses soirées cocooning", "bougie parfumee") + idee("Carnet joli", "Pour ses listes, ses idées ou son journal", "carnet notes") + idee("Chaussettes douillettes", "Pour l'hiver au chaud", "chaussettes douillettes femme") + idee("Coffret de thés", "Pour une pause rien qu'à elle", "coffret the") + """
+</div>
+<p>Plus d'idées dans notre page <a href="/cadeau-noel-moins-de-20-euros/">cadeau de Noël à moins de 20 €</a>.</p>
+<h2>De 20 à 50 € : le cadeau qui fait mouche</h2>
+<div class="idees">
+""" + idee("Coffret de soins", "Pour un moment de détente chez elle", "coffret soin femme") + idee("Livre ou roman graphique", "Selon ses goûts de lecture", "livre femme") + idee("Plaid doux", "Pour les soirées films", "plaid doux") + idee("Jeu de société à deux", "Pour vos soirées entre amies", "jeu de societe 2 joueurs") + """
+</div>
+<h2>Plus de 50 € : le beau cadeau</h2>
+<div class="idees">
+""" + idee("Écouteurs sans fil", "Pour sa musique et ses podcasts", "ecouteurs sans fil") + idee("Sac de voyage", "Si elle part souvent en week-end", "sac week end femme") + idee("Appareil photo instantané", "Pour garder vos souvenirs sur papier", "appareil photo instantane") + idee("Coffret bijou", "Un bijou simple qu'elle portera souvent", "bracelet femme") + """
+</div>
+<p>Envie d'offrir plus beau à plusieurs ? Voyez notre page <a href="/idee-cadeau-100-euros/">idée cadeau à 100 €</a>.</p>
+<h2>Par profil : à chaque meilleure amie son cadeau</h2>
+<h3>La reine du cocooning</h3>
+<p>Un plaid, une bougie, un pyjama confortable, un coffret de thés ou une tasse jolie. Tout ce qui rend une soirée d'hiver plus douce.</p>
+<h3>La voyageuse</h3>
+<p>Une trousse de toilette, un carnet de voyage, un adaptateur universel, un guide de sa prochaine destination ou une carte du monde à gratter.</p>
+<h3>La créative</h3>
+<p>Un kit de broderie ou de peinture, de jolis feutres, un atelier créatif à faire ensemble ou un carnet de croquis.</p>
+<h3>La gourmande</h3>
+<p>Un coffret de chocolats, un livre de pâtisserie, des épices du monde ou un atelier de cuisine en duo. Voyez nos <a href="/cadeau-secret-santa-cuisine/">idées pour une cuisinière</a>.</p>
+<h3>La sportive</h3>
+<p>Une gourde isotherme, un tapis de yoga, un sac de sport ou un cours d'essai d'une activité qu'elle veut découvrir. Voyez nos <a href="/cadeau-secret-santa-sport/">idées pour une sportive</a>.</p>
+<h2>Offrir un moment à deux</h2>
+<p>Entre meilleures amies, le plus beau cadeau est souvent du temps ensemble : un brunch, un spa, un concert, un atelier, un week-end. Annoncez-le avec une carte et une date dans une enveloppe sous le sapin. C'est aussi une solution parfaite si vous vous y prenez tard.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Les vêtements au hasard</strong> : taille et style sont trop personnels.</li>
+<li><strong>Le parfum</strong> si vous ne connaissez pas exactement le sien.</li>
+<li><strong>Le gadget</strong> drôle cinq minutes et inutile ensuite.</li>
+<li><strong>Les produits minceur ou de remise en forme</strong>, qui peuvent vexer.</li>
+</ul>
+<h2>Les astuces qui font la différence</h2>
+<p>Une photo de vous deux glissée dans le paquet, un mot écrit à la main ou une playlist de vos chansons préférées : ce sont ces détails qui rendent un cadeau inoubliable. Voyez nos idées d'<a href="/emballage-cadeau-original/">emballage cadeau original</a> et, si le temps presse, nos <a href="/idee-cadeau-derniere-minute/">idées de cadeaux de dernière minute</a>.</p>
+<h2>Organiser les cadeaux entre amis</h2>
+<p>Dans une bande d'amis, offrir un cadeau à chacun coûte vite cher. Le tirage au sort règle la question : chacun offre un seul cadeau, avec un budget commun. Sur <a href="/">Qui offre à qui</a>, il se fait en 2 minutes, gratuitement et sans compte. Voyez aussi notre guide du <a href="/tirage-au-sort-cadeau-entre-amis/">tirage au sort de cadeaux entre amis</a> et notre page <a href="/idee-cadeau-noel-soeur/">idée cadeau de Noël pour sa sœur</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à sa meilleure amie ?</h3>
+<p>Un cadeau lié à ce qu'elle aime vraiment, un objet qui rappelle un souvenir commun ou un moment à partager ensemble, comme un brunch ou un atelier.</p>
+<h3>Quel cadeau pas cher pour sa meilleure amie ?</h3>
+<p>Une bougie, un carnet, un coffret de thés ou un cadeau fait maison accompagné d'un mot personnel. Voyez nos idées de <a href="/cadeau-fait-maison-secret-santa/">cadeaux faits maison</a>.</p>
+<h3>Quel cadeau original pour sa meilleure amie ?</h3>
+<p>Un album de vos photos, une carte des endroits où vous êtes allées ensemble, ou une expérience que vous n'avez jamais faite toutes les deux.</p>
+<h3>Quel budget pour un cadeau à sa meilleure amie ?</h3>
+<p>Il n'y a pas de règle : l'attention compte plus que le prix. Beaucoup d'amies se fixent un montant commun pour être à l'aise.</p>
+"""},
+
 ]
