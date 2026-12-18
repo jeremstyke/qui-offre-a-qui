@@ -188,7 +188,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <body>
 '''
 
-NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui ?</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idée cadeau IA</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
+NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui ?</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idées cadeaux</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
 
 def nlform(src, clair=False):
     return f'<form class="nlf" data-src="{src}" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m\'inscris</button></form><p class="nlm" role="status"></p>'
@@ -203,7 +203,7 @@ def foot():
     return f'''<footer><div class="wrap">
 
 <div class="pied">
-<div><h2>Nos outils gratuits</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de vœux à partager</a></li><li><a href="/trouver-un-cadeau/">Idée cadeau avec l'IA</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
+<div><h2>Nos outils gratuits</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/liste-de-noel-en-ligne/">Liste de vœux à partager</a></li><li><a href="/trouver-un-cadeau/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
 </div>
 <div class="bas">
@@ -295,7 +295,7 @@ OUTILS_CARTE = ('<style>.outils{background:#123d34;color:#fff;border-radius:16px
   '.outils a:hover{background:rgba(255,255,255,.2)}.outils small{display:block;color:#cfe3da;margin-top:10px;font-size:13px}</style>'
   '<div class="outils"><b class="t">Nos outils gratuits, sans compte</b><div class="og">'
   '<a href="/#outil">🎁 Tirage au sort de cadeaux</a><a href="/qui-apporte-quoi/">🍽️ Qui apporte quoi au repas</a>'
-  '<a href="/liste-de-noel-en-ligne/">📝 Liste de vœux à partager</a><a href="/trouver-un-cadeau/">✨ Idée cadeau avec l\'IA</a></div>'
+  '<a href="/liste-de-noel-en-ligne/">📝 Liste de vœux à partager</a><a href="/trouver-un-cadeau/">✨ Idées cadeaux</a></div>'
   '<small>Noël, Nouvel An, anniversaire, collègues, amis, classe, ange gardien : chacun reçoit son résultat en secret.</small></div>')
 
 # Guides

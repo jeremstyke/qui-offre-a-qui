@@ -357,7 +357,7 @@ PAGES_NOEL = [
 
 <h2>Pour l'an prochain : ne plus finir à la dernière minute</h2>
 <p>La meilleure façon d'éviter la course de décembre, c'est d'organiser les cadeaux tôt et à plusieurs. Avec un <a href="/">tirage au sort Secret Santa</a>, chacun n'a qu'un seul cadeau à trouver, avec un budget fixé à l'avance. Sur Qui offre à qui, le tirage est gratuit et sans compte, et vous pouvez recevoir un rappel par e-mail pour l'an prochain.</p>
-<p>Et si vous ne savez pas quoi offrir, notre <a href="/recherche-cadeaux/">recherche de cadeaux par budget et passion</a> et notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous proposent des idées en quelques secondes. Pour un échange entre collègues, voyez aussi notre guide <a href="/cadeau-secret-santa-dernier-moment/">cadeau Secret Santa de dernière minute</a>.</p>
+<p>Et si vous ne savez pas quoi offrir, notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous proposent des idées en quelques secondes. Pour un échange entre collègues, voyez aussi notre guide <a href="/cadeau-secret-santa-dernier-moment/">cadeau Secret Santa de dernière minute</a>.</p>
 
 <h2>Questions fréquentes</h2>
 <h3>Quel cadeau offrir le 24 décembre au matin ?</h3>
