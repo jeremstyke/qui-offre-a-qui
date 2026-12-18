@@ -1,0 +1,20 @@
+name: Awin
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  awin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/awin.py
+        env:
+          AWIN_FEED_KEY: ${{ secrets.AWIN_FEED_KEY }}
+      - run: |
+          git config user.name "awin-bot"
+          git config user.email "awin-bot@users.noreply.github.com"
+          git add assets/awin.json
+          git diff --cached --quiet || (git commit -m "Catalogues Awin" && git pull --rebase && git push)
