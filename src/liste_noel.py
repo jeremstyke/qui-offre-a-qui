@@ -12,6 +12,7 @@ CORPS = """<main class="wrap"><article>
 </div>
 <div class="oh" id="wl-pret" hidden>
 <h2 style="margin-top:0">Votre liste est prête 🎁</h2>
+<p>Envoyez le lien à la personne qui vous a tiré au sort : elle verra vos envies et saura quoi vous offrir.</p>
 <p><b>Lien à partager</b> (vos proches voient la liste) :</p><p><input id="wl-lien" readonly style="width:100%;box-sizing:border-box;font:15px system-ui,sans-serif;padding:10px;border:1px solid #c9d6d0;border-radius:10px"></p>
 <p class="act"><button class="btn p petit" id="wl-copie">Copier le lien</button> <a class="btn s petit" id="wl-wa" target="_blank" rel="noopener" href="#">Envoyer sur WhatsApp</a></p>
 <p class="note"><b>Lien privé pour modifier votre liste</b> (gardez-le pour vous) : <a id="wl-edit" href="#">modifier ma liste</a>. Il est aussi gardé sur cet appareil.</p>
