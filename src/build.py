@@ -288,6 +288,15 @@ home = head("Tirage au sort cadeau gratuit sans compte : Père Noël secret",
             "/", sch_home) + NAV + tool + '<script>\n' + js + '\n</script>\n' + foot()
 w('index.html', home)
 
+# 18 déc 2026 (Jeremy) : chaque guide présente les outils du site
+OUTILS_CARTE = ('<style>.outils{background:#123d34;color:#fff;border-radius:16px;padding:16px 18px;margin:20px 0}.outils b.t{display:block;font-size:17px;margin:0 0 10px}'
+  '.outils .og{display:grid;grid-template-columns:1fr 1fr;gap:8px}.outils a{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 12px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25}'
+  '.outils a:hover{background:rgba(255,255,255,.2)}.outils small{display:block;color:#cfe3da;margin-top:10px;font-size:13px}</style>'
+  '<div class="outils"><b class="t">Nos outils gratuits, sans compte</b><div class="og">'
+  '<a href="/#outil">🎁 Tirage au sort de cadeaux</a><a href="/qui-apporte-quoi/">🍽️ Qui apporte quoi au repas</a>'
+  '<a href="/liste-de-noel-en-ligne/">📝 Liste de vœux à partager</a><a href="/trouver-un-cadeau/">✨ Idée cadeau avec l\'IA</a></div>'
+  '<small>Noël, Nouvel An, anniversaire, collègues, amis, classe, ange gardien : chacun reçoit son résultat en secret.</small></div>')
+
 # Guides
 today = datetime.date.today().isoformat()
 for p in PAGES:
@@ -317,6 +326,8 @@ for p in PAGES:
     if _apres:
         body = body[:_apres[0]] + JOKO + PUB + body[_apres[0]:]
         body = body.replace('</article>', appli('guide', True) + '</article>', 1) if '</article>' in body else body + appli('guide', True)
+    _p1 = body.find('</p>')
+    if _p1 > 0: body = body[:_p1 + 4] + OUTILS_CARTE + body[_p1 + 4:]
     oth = [q for q in PAGES if q['slug'] != p['slug']]
     _g = [q for q in oth if 'euros' not in q['slug']]; _b = [q for q in oth if 'euros' in q['slug']]
     _i = PAGES.index(p)
@@ -328,7 +339,7 @@ for p in PAGES:
 # Page hub des guides
 hub = head("Tous les guides : idées cadeaux et Père Noël secret", "Tous nos guides : idées cadeaux par budget de 5 à 100 €, selon la personne, et conseils pour organiser un Père Noël secret ou un échange de cadeaux.", "/guides/", [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Guides Qui offre à qui", "url": BASE + "/guides/"}]) + NAV + '<main class="wrap"><article><p class="meta"><a href="/">Accueil</a> › Guides</p><h1>Tous les guides</h1><p>Des idées de cadeaux pour chaque budget et chaque personne, et des conseils pour organiser votre échange. Le tirage au sort, lui, se fait en 2 minutes sur <a href="/">la page d\'accueil</a>, sans compte et gratuitement.</p>' + PUB + promos_html() + ''.join(f'<h2>{t}</h2>' + cartes([p for p in PAGES if groupe(p) == g]) for g, t in GROUPES) + '</article></main>' + foot()
 _i1 = hub.find('</p>', hub.find('<h1>Tous les guides</h1>')) + 4
-hub = hub[:_i1] + '<p><a class="btn p" style="width:auto;display:inline-block" href="/recherche-cadeaux/">🔎 Rechercher un cadeau par budget et passion</a></p><a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Vous cherchez pour quelqu\'un en particulier ?</b><small>L\'assistant cadeaux IA vous propose 6 idées sur mesure, dans votre budget, en 30 secondes.</small></span><span class="ia-go">Essayer</span></a>' + hub[_i1:]
+hub = hub[:_i1] + OUTILS_CARTE + '<p><a class="btn p" style="width:auto;display:inline-block" href="/recherche-cadeaux/">🔎 Rechercher un cadeau par budget et passion</a></p><a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Vous cherchez pour quelqu\'un en particulier ?</b><small>L\'assistant cadeaux IA vous propose 6 idées sur mesure, dans votre budget, en 30 secondes.</small></span><span class="ia-go">Essayer</span></a>' + hub[_i1:]
 w('guides/index.html', hub)
 
 # Liste partagée « qui apporte quoi »
