@@ -59,20 +59,24 @@ for adv, (f, _) in feeds.items():
     if rows:
         print(nom, "colonnes :", list(rows[0].keys())[:40], file=sys.stderr)
     garde = 0
+    rejets = {}
     for r in rows:
         t = (r.get("product_name") or r.get("title") or "").strip()
         p = prix(r.get("search_price") or r.get("sale_price") or r.get("price"))
         img = (r.get("merchant_image_url") or r.get("aw_image_url") or r.get("image_link") or "").strip()
         lien = (r.get("aw_deep_link") or "").strip() or suivi(adv, (r.get("merchant_deep_link") or r.get("link") or "").strip())
         stock = (r.get("in_stock") or r.get("availability") or r.get("stock_status") or "").lower()
-        if not t or not p or not img or not lien or "awin1.com" not in lien:
-            continue
-        if stock in ("0", "out of stock", "out_of_stock", "rupture"):
+        why = "titre" if not t else "prix" if not p else "image" if not img else "lien" if (not lien or "awin1.com" not in lien) else "stock" if stock in ("0", "out of stock", "out_of_stock", "rupture") else ""
+        if why:
+            rejets[why] = rejets.get(why, 0) + 1
+            if rejets[why] <= 2:
+                print(nom, "rejet", why, {k: (r.get(k) or "")[:60] for k in ("title", "price", "sale_price", "search_price", "availability", "image_link", "in_stock")}, file=sys.stderr)
             continue
         cat = (r.get("merchant_category") or r.get("product_type") or r.get("google_product_category") or r.get("category_name") or "").strip()
         produits.append({"m": nom, "t": t[:140], "p": p, "i": img, "u": lien, "c": cat[:80]})
         garde += 1
     resume.append((nom, len(rows), garde))
+    print(nom, "rejets", rejets, file=sys.stderr)
 
 for nom, n, g in resume:
     print(f"{nom} : {g} produits gardés sur {n}", file=sys.stderr)
