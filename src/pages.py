@@ -2031,4 +2031,125 @@ PAGES = [
 <p>Trois ou quatre produits autour d'un thème : chocolat chaud, guimauves et une tasse, ou thé, miel et biscuits. Avec un joli emballage, l'effet est garanti.</p>
 """},
 
+{
+"slug": "idee-cadeau-noel-soeur",
+"title": "Idée cadeau de Noël pour sa sœur : par budget et par profil",
+"desc": "Idée cadeau de Noël pour votre sœur : des cadeaux classés par budget et par profil (cocooning, sport, lecture, maison), et nos astuces pour viser juste sans vous tromper.",
+"date": "2026-12-18",
+"body": """
+<p>Trouver une idée de cadeau de Noël pour sa sœur paraît simple : vous la connaissez depuis toujours. C'est justement ce qui rend l'exercice difficile, car on a l'impression d'avoir déjà tout offert. Voici des idées classées par budget et par profil, pour une grande sœur, une petite sœur, une sœur ado ou adulte, et quelques astuces pour viser juste cette année.</p>
+<p>Vous manquez d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices sur elle, en 30 secondes et sans compte.</p>
+<h2>Les questions à se poser avant de choisir</h2>
+<p>Avant de chercher l'objet, pensez à sa vie en ce moment. Vient-elle de déménager, de changer de travail, d'avoir un bébé, de se lancer dans un nouveau sport ? Un cadeau qui colle à sa vie actuelle touche bien plus qu'un cadeau générique. Demandez-vous aussi ce qu'elle se plaint de ne jamais avoir le temps de faire : c'est souvent là que se cache le bon cadeau.</p>
+<p>Si vous faites un tirage au sort en famille, regardez aussi sa liste d'envies si elle en a fait une : c'est le moyen le plus sûr de ne pas vous tromper. Voyez comment faire une bonne <a href="/liste-envies-secret-santa/">liste d'envies</a>.</p>
+<h2>Moins de 20 € : les petites attentions</h2>
+<div class="idees">
+""" + idee("Bougie parfumée", "Un classique qui plaît presque toujours, à choisir dans une odeur douce", "bougie parfumee") + idee("Mug ou tasse illustrée", "Avec une illustration qui lui ressemble", "mug original femme") + idee("Coffret de thés ou d'infusions", "Pour les soirées tranquilles", "coffret the") + idee("Carnet de notes élégant", "Pour ses listes, ses idées ou son journal", "carnet notes") + """
+</div>
+<p>Plus d'idées dans notre page <a href="/cadeau-noel-moins-de-20-euros/">cadeau de Noël à moins de 20 €</a>.</p>
+<h2>De 20 à 50 € : le cadeau qui fait plaisir</h2>
+<div class="idees">
+""" + idee("Plaid très doux", "Pour les soirées d'hiver dans le canapé", "plaid doux") + idee("Livre coup de cœur", "Un roman que vous avez adoré, avec un mot glissé dedans", "roman") + idee("Coffret de bain ou de soin", "Si vous connaissez ses goûts et sa peau", "coffret bain femme") + idee("Jeu de société à deux", "Pour vos retrouvailles pendant les fêtes", "jeu de societe 2 joueurs") + """
+</div>
+<h2>Plus de 50 € : le beau cadeau</h2>
+<p>Pour un gros budget, ou un cadeau commun avec vos autres frères et sœurs, misez sur un objet qu'elle utilisera longtemps ou sur une expérience à vivre.</p>
+<div class="idees">
+""" + idee("Enceinte Bluetooth", "Pour sa musique à la maison ou en voyage", "enceinte bluetooth") + idee("Liseuse", "Si elle lit beaucoup et manque de place", "liseuse") + idee("Montre ou bijou simple", "Un objet qu'elle portera souvent", "bijou femme") + idee("Appareil photo instantané", "Pour garder des souvenirs à l'ancienne", "appareil photo instantane") + """
+</div>
+<p>À plusieurs, une cagnotte permet d'offrir plus beau sans que personne ne se ruine. Notre page <a href="/idee-cadeau-100-euros/">idée cadeau à 100 €</a> peut vous inspirer.</p>
+<h2>Par profil : à chaque sœur son cadeau</h2>
+<h3>La sœur cocooning</h3>
+<p>Elle aime les soirées au chaud : chaussons doux, plaid, coffret de chocolat chaud, bougie, pyjama confortable. Composez un petit panier autour de ce thème plutôt qu'un seul objet.</p>
+<h3>La sœur sportive</h3>
+<p>Une gourde isotherme, une serviette microfibre, un tapis de yoga, des écouteurs adaptés au sport ou un rouleau de massage. Restez sur des accessoires : les vêtements de sport dépendent trop de la taille et des goûts.</p>
+<h3>La sœur lectrice</h3>
+<p>Un roman d'une autrice qu'elle aime, une liseuse, une lampe de lecture, un marque-page original ou un abonnement à une bibliothèque de livres audio. Vérifiez d'abord ce qu'elle a déjà lu.</p>
+<h3>La sœur qui s'installe</h3>
+<p>Si elle vient d'emménager : une jolie plante facile, un beau plat, des torchons, une boîte à épices ou un cadre pour ses photos. Les objets du quotidien rappellent votre cadeau chaque jour.</p>
+<h3>La sœur ado</h3>
+<p>Elle a ses propres goûts, souvent très précis. Préférez une lampe d'ambiance pour sa chambre, un accessoire pour son téléphone, un jeu ou une sortie avec vous. Voyez nos idées pour les <a href="/idee-cadeau-ado-12-14-ans/">12 à 14 ans</a> et les <a href="/idee-cadeau-ado-15-17-ans/">15 à 17 ans</a>.</p>
+<h2>Offrir un moment plutôt qu'un objet</h2>
+<p>Entre frères et sœurs devenus adultes, on se voit souvent moins qu'avant. Un moment partagé peut être le plus beau des cadeaux : une journée ensemble, un concert, un restaurant, un atelier cuisine ou poterie à deux, un week-end entre sœurs. Glissez dans une enveloppe une carte qui l'annonce, avec la date ou une proposition de dates. Ce cadeau a un autre avantage : il arrive à temps même si vous vous y prenez au dernier moment.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Les vêtements choisis au hasard</strong> : taille, coupe et style sont trop personnels.</li>
+<li><strong>Le parfum</strong>, sauf si vous connaissez exactement celui qu'elle porte.</li>
+<li><strong>Le cadeau « pour qu'elle change »</strong> : un livre de régime ou un objet de rangement peut vexer.</li>
+<li><strong>Le gadget amusant cinq minutes</strong>, qui finira au fond d'un placard.</li>
+</ul>
+<h2>Les astuces qui font la différence</h2>
+<p>Ajoutez un mot écrit à la main avec un souvenir d'enfance que vous êtes les deux à connaître : c'est souvent ce qu'elle gardera le plus longtemps. Soignez aussi l'emballage, même pour un petit cadeau : voyez nos idées d'<a href="/emballage-cadeau-original/">emballage cadeau original</a>. Et si vous êtes en retard, nos <a href="/idee-cadeau-derniere-minute/">idées de cadeaux de dernière minute</a> sont là pour vous sauver.</p>
+<h2>Organiser les cadeaux entre frères et sœurs</h2>
+<p>Dans les familles nombreuses, offrir un cadeau à chacun coûte vite cher. Beaucoup de fratries passent donc au tirage au sort : chacun offre un seul cadeau, à une seule personne, avec un budget commun. Sur <a href="/">Qui offre à qui</a>, le tirage se fait en 2 minutes, gratuitement et sans compte, et vous pouvez exclure les couples. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à sa sœur qui a tout ?</h3>
+<p>Misez sur une expérience à partager (sortie, atelier, week-end), sur un consommable de qualité (thé, chocolat, bougie) ou sur un objet personnalisé avec une photo ou un souvenir commun.</p>
+<h3>Quel budget pour un cadeau de Noël à sa sœur ?</h3>
+<p>Il n'y a pas de règle : beaucoup de familles s'accordent sur un montant commun pour que personne ne soit gêné. Un petit cadeau bien choisi vaut mieux qu'un cadeau cher sans attention.</p>
+<h3>Quel cadeau original pour sa grande sœur ?</h3>
+<p>Un album photo de vos souvenirs d'enfance, une journée rien que toutes les deux ou une lettre où vous lui dites ce qu'elle vous a apporté. Les cadeaux qui racontent votre histoire sont souvent les plus forts.</p>
+<h3>Quel cadeau pour sa petite sœur ado ?</h3>
+<p>Une lampe d'ambiance, un accessoire de téléphone, un jeu, un livre de sa série préférée ou une sortie avec vous. Demandez discrètement conseil à ses parents ou à ses amis.</p>
+"""},
+{
+"slug": "idee-cadeau-noel-frere",
+"title": "Idée cadeau de Noël pour son frère : par budget et par profil",
+"desc": "Idée cadeau de Noël pour votre frère : des cadeaux classés par budget et par profil (geek, sportif, cuisinier, gamer), sans cliché, et nos astuces pour viser juste.",
+"date": "2026-12-18",
+"body": """
+<p>Chercher une idée de cadeau de Noël pour son frère finit souvent par un pull ou une bouteille, faute de mieux. Pourtant, un frère, petit ou grand, a ses passions, ses manies et ses petits besoins du quotidien. Voici des idées classées par budget et par profil, sans cliché, et nos astuces pour trouver le bon cadeau cette année.</p>
+<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
+<h2>Bien cibler avant d'acheter</h2>
+<p>Plutôt que de chercher « un cadeau pour homme », pensez à ce qui l'occupe en ce moment : un nouveau travail, un déménagement, un sport qu'il vient de commencer, un jeu sur lequel il passe ses soirées, un voyage qu'il prépare. Écoutez aussi ce qu'il dit en passant : « il faudrait que je m'achète... » est une mine d'or quelques semaines avant Noël.</p>
+<p>S'il a fait une <a href="/liste-envies-secret-santa/">liste d'envies</a>, suivez-la : ce n'est pas manquer d'imagination, c'est être sûr de faire plaisir.</p>
+<h2>Moins de 20 € : les petits cadeaux malins</h2>
+<div class="idees">
+""" + idee("Mug isotherme", "Pour son café du matin, au travail ou en voiture", "mug isotherme") + idee("Jeu de cartes pour l'apéro", "Pour les soirées entre amis", "jeu de cartes apero") + idee("Lampe frontale", "Utile en bricolage, en randonnée ou en camping", "lampe frontale") + idee("Coffret de sauces piquantes", "Pour celui qui met du piment partout", "coffret sauce piquante") + """
+</div>
+<p>Plus d'idées dans notre page <a href="/cadeau-noel-moins-de-20-euros/">cadeau de Noël à moins de 20 €</a>.</p>
+<h2>De 20 à 50 € : le cadeau qui fait mouche</h2>
+<div class="idees">
+""" + idee("Jeu de société", "Pour les soirées de fêtes en famille ou entre amis", "jeu de societe adulte") + idee("Écouteurs sans fil", "Un objet qu'il utilisera tous les jours", "ecouteurs sans fil") + idee("Livre sur sa passion", "Sport, histoire, cuisine ou jeux vidéo", "livre passion homme") + idee("Coffret de bières ou de cafés", "Pour découvrir de nouvelles saveurs", "coffret degustation") + """
+</div>
+<h2>Plus de 50 € : le beau cadeau</h2>
+<p>Pour un budget plus large, ou un cadeau commun entre frères et sœurs, choisissez un objet durable ou une expérience.</p>
+<div class="idees">
+""" + idee("Enceinte Bluetooth", "Pour sa musique à la maison ou dehors", "enceinte bluetooth") + idee("Montre connectée", "S'il fait du sport ou aime suivre ses activités", "montre connectee") + idee("Couteau de cuisine de qualité", "S'il aime cuisiner", "couteau cuisine") + idee("Sac à dos de voyage", "S'il part souvent en week-end", "sac a dos voyage") + """
+</div>
+<p>Plusieurs participants ? Une cagnotte permet d'offrir plus beau : voyez notre page <a href="/idee-cadeau-100-euros/">idée cadeau à 100 €</a>.</p>
+<h2>Par profil : à chaque frère son cadeau</h2>
+<h3>Le frère geek ou gamer</h3>
+<p>Un support de manette, un tapis de souris géant, une lampe d'ambiance pour son bureau, un jeu de société inspiré d'un jeu vidéo ou une carte cadeau pour sa console. Vérifiez sa plateforme avant d'acheter un jeu. Plus d'idées dans notre page <a href="/cadeau-secret-santa-geek/">cadeau geek</a>.</p>
+<h3>Le frère sportif</h3>
+<p>Une gourde isotherme, un sac de sport, un rouleau de massage, des chaussettes techniques ou un accessoire lié à son sport. Restez sur les accessoires plutôt que les vêtements, qui dépendent de la taille. Voyez aussi nos <a href="/cadeau-secret-santa-sport/">idées pour un sportif</a>.</p>
+<h3>Le frère qui cuisine</h3>
+<p>Un tablier, un coffret d'épices du monde, un livre de recettes, une planche à découper en bois ou un bon couteau. Voyez nos <a href="/cadeau-secret-santa-cuisine/">idées pour un cuisinier</a>.</p>
+<h3>Le frère bricoleur ou nature</h3>
+<p>Un multitool, une lampe frontale, un petit coffret d'outils, un hamac ou une gourde. Des objets solides, qui servent vraiment.</p>
+<h3>Le frère ado</h3>
+<p>Ses goûts changent vite : un accessoire pour son téléphone, une lampe pour sa chambre, un jeu ou une sortie avec vous sont des valeurs sûres. Voyez nos idées pour les <a href="/idee-cadeau-ado-12-14-ans/">12 à 14 ans</a> et les <a href="/idee-cadeau-ado-15-17-ans/">15 à 17 ans</a>.</p>
+<h2>Offrir un moment entre frères et sœurs</h2>
+<p>Adultes, on se voit parfois moins qu'on le voudrait. Un moment partagé peut valoir plus qu'un objet : un match, un concert, un escape game, un karting, un restaurant ou une journée ensemble. Annoncez-le avec une carte et une date dans une enveloppe sous le sapin. C'est aussi une solution de secours si vous vous y prenez tard.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>Le cliché</strong> chaussettes et cravate, sauf si c'est une blague entre vous.</li>
+<li><strong>Les vêtements au hasard</strong> : taille et style sont trop personnels.</li>
+<li><strong>L'alcool</strong> si vous ne savez pas ce qu'il aime, ou s'il n'en boit pas.</li>
+<li><strong>Le gadget</strong> drôle cinq minutes et inutile ensuite.</li>
+</ul>
+<h2>Les astuces qui font la différence</h2>
+<p>Un mot écrit à la main avec un souvenir d'enfance, une photo de vous deux glissée dans le paquet, un emballage soigné : ce sont les détails qui transforment un cadeau simple en cadeau marquant. Voyez nos idées d'<a href="/emballage-cadeau-original/">emballage cadeau original</a>, et si le temps presse, nos <a href="/idee-cadeau-derniere-minute/">idées de cadeaux de dernière minute</a>.</p>
+<h2>Organiser les cadeaux en famille</h2>
+<p>Quand la fratrie s'agrandit avec les conjoints et les enfants, offrir un cadeau à chacun devient vite compliqué. Le tirage au sort règle la question : chacun offre un seul cadeau, avec un budget commun. Sur <a href="/">Qui offre à qui</a>, il se fait en 2 minutes, gratuitement et sans compte, avec la possibilité d'exclure les couples. Voyez aussi notre guide du <a href="/pere-noel-secret-famille/">Père Noël secret en famille</a> et notre page pour sa sœur, <a href="/idee-cadeau-noel-soeur/">idée cadeau de Noël pour sa sœur</a>.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de Noël offrir à son frère qui a tout ?</h3>
+<p>Une expérience à partager (match, concert, escape game), un consommable de qualité (café, épices, chocolat) ou un objet personnalisé avec un souvenir commun.</p>
+<h3>Quel cadeau pour son grand frère ?</h3>
+<p>Un objet utile pour sa vie d'adulte (cuisine, voyage, bricolage) ou un moment ensemble. Les cadeaux qui rappellent votre enfance commune touchent souvent beaucoup.</p>
+<h3>Quel cadeau pour son petit frère ado ?</h3>
+<p>Un accessoire de téléphone, une lampe pour sa chambre, un jeu vidéo ou de société, ou une sortie avec vous. Demandez discrètement à ses parents ce qui lui manque.</p>
+<h3>Quel budget pour un cadeau à son frère ?</h3>
+<p>Il n'y a pas de règle. Beaucoup de familles fixent un montant commun pour que personne ne soit gêné, surtout avec un tirage au sort.</p>
+"""},
+
 ]

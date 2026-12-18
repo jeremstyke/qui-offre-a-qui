@@ -13,6 +13,8 @@
 - [x] (2026-12-17) idee-cadeau-noel-belle-mere/ | cadeau belle-mère noël | idées sûres quand on la connaît peu (PRIORITAIRE avant Noël, ajouté le 16 déc)
 - [x] (2026-12-17) idee-cadeau-noel-enfant-par-age/ | idée cadeau noël enfant | de 3 à 11 ans, par âge et par budget (PRIORITAIRE avant Noël, ajouté le 16 déc)
 - [x] (2026-12-17) cadeau-noel-moins-de-20-euros/ | cadeau noël moins de 20 euros | idées utiles et jolies, lien vers les pages par budget (PRIORITAIRE avant Noël, ajouté le 16 déc)
+- [x] (2026-12-18) idee-cadeau-noel-soeur/ | idée cadeau noël soeur | par budget et par profil (ajouté le 18 déc, Noël)
+- [x] (2026-12-18) idee-cadeau-noel-frere/ | idée cadeau noël frère | par budget et par profil, sans cliché (ajouté le 18 déc, Noël)
 - [x] theme-secret-santa/ | idée thème secret santa | 20 thèmes (publié le 28 nov, mots-clés peu concurrentiels)
 - [x] message-secret-santa/ | message secret santa | 6 textes à copier (publié le 28 nov)
 - [x] appli-secret-santa/ | appli secret santa | comparatif honnête applis et sites, sans téléchargement (peu concurrentiel, prioritaire)

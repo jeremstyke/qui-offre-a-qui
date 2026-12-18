@@ -71,3 +71,5 @@ idee-cadeau-noel-grand-pere | wrapped christmas presents | 3
 idee-cadeau-noel-belle-mere | christmas gift box ribbon | 0
 idee-cadeau-noel-enfant-par-age | =idee-cadeau-ado-12-14-ans | 0
 cadeau-noel-moins-de-20-euros | =idee-cadeau-20-euros | 0
+idee-cadeau-noel-soeur | =idee-cadeau-femme-30-ans | 0
+idee-cadeau-noel-frere | =idee-cadeau-homme-30-ans | 0
