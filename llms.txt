@@ -35,7 +35,6 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 
 ## Outils
 - [Faire un tirage au sort de cadeaux](https://qui-offre-a-qui.fr/): l'outil, avec la méthode et la FAQ.
-- [Assistant cadeaux IA](https://qui-offre-a-qui.fr/trouver-un-cadeau/): décrivez la personne et le budget, 6 idées de cadeaux sur mesure, gratuit.
 - [Recherche de cadeaux](https://qui-offre-a-qui.fr/recherche-cadeaux/): des centaines d'idées de cadeaux filtrées par personne (femme, homme, ado, enfant, collègue), budget et passion, avec un lien vers les prix.
 
 ## Idées cadeaux par budget

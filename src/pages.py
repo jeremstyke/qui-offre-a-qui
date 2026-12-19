@@ -637,7 +637,7 @@ PAGES = [
 <li><strong>Pas de cadeau gênant</strong> : l'humour est bienvenu, la moquerie non, surtout entre collègues.</li>
 </ul>
 <h2>Quel budget prévoir ?</h2>
-<p>Il n'y a pas de règle officielle. Au bureau, 10 à 15 € est le plus courant, pour que personne ne se sente obligé. Entre amis ou en famille, on monte souvent à 20 ou 30 €. L'important est que le montant convienne à la personne qui a le plus petit budget du groupe. Pour trouver un cadeau au bon prix, parcourez nos <a href="/idee-cadeau-15-euros/">idées de cadeaux à 15 €</a> ou nos <a href="/idee-cadeau-20-euros/">idées à 20 €</a>, et si vous séchez, notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose 6 idées sur mesure.</p>
+<p>Il n'y a pas de règle officielle. Au bureau, 10 à 15 € est le plus courant, pour que personne ne se sente obligé. Entre amis ou en famille, on monte souvent à 20 ou 30 €. L'important est que le montant convienne à la personne qui a le plus petit budget du groupe. Pour trouver un cadeau au bon prix, parcourez nos <a href="/idee-cadeau-15-euros/">idées de cadeaux à 15 €</a> ou nos <a href="/idee-cadeau-20-euros/">idées à 20 €</a>.</p>
 <h2>Des cadeaux qui marchent presque toujours</h2>
 <p>Quand on connaît peu la personne, mieux vaut un cadeau utile ou gourmand qu'un objet trop personnel.</p>
 <div class="idees">
@@ -690,7 +690,6 @@ PAGES = [
 <div class="idees">
 """ + idee("Agenda ou planner 2027", "Pour commencer l'année bien organisé", "agenda 2027") + idee("Jeu de cartes d'ambiance", "À ouvrir et à jouer tout de suite", "jeu de cartes soiree") + idee("Flûtes à champagne originales", "Pour trinquer à minuit", "flutes champagne originales") + idee("Carnet de résolutions", "Le cadeau qui colle au thème", "carnet objectifs annee") + idee("Boîte de chocolats fins", "Gourmand et toujours bien reçu", "coffret chocolats") + """
 </div>
-<p>À court d'idées pour une personne en particulier ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous en propose 6 dans votre budget, en 30 secondes.</p>
 <h2>Questions fréquentes</h2>
 <h3>Peut-on refaire le même groupe qu'à Noël ?</h3>
 <p>Oui. Si vous avez fait le tirage de Noël sur Qui offre à qui, l'e-mail de l'organisateur contient un lien pour refaire le tirage avec les mêmes personnes : changez simplement le type et le nom de l'événement : le tirage évite que chacun retombe sur la même personne.</p>
@@ -706,7 +705,6 @@ PAGES = [
 "date": "2026-12-08",
 "body": """
 <p>Pour une femme de 30 ans, le bon cadeau est celui qui colle à sa vie du moment : un premier appartement à décorer, un métier prenant, des week-ends trop courts, parfois de jeunes enfants. Le plus sûr est de partir de ce qu'elle aime vraiment faire, puis de choisir le budget. Voici nos idées classées par profil et par prix, pour un anniversaire comme pour Noël.</p>
-<p>Vous voulez une réponse en 30 secondes ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose 6 idées sur mesure : décrivez la personne, indiquez le budget, c'est gratuit et sans compte.</p>
 <h2>Avant de choisir : trois questions à vous poser</h2>
 <ul>
 <li><strong>Qu'est-ce qu'elle fait de son temps libre ?</strong> Sport, sorties, lecture, cuisine, jardinage : un cadeau qui sert à une passion est rarement rangé au fond d'un placard.</li>
@@ -767,7 +765,6 @@ PAGES = [
 <h3>Quoi offrir à une femme de 30 ans qui a déjà tout ?</h3>
 <p>Une expérience plutôt qu'un objet : un atelier, un massage, une sortie, un week-end. Ou un consommable de qualité qu'elle n'achète pas pour elle-même : bon café, thé rare, chocolats fins.</p>
 <h3>Quelle idée de dernière minute pour ses 30 ans ?</h3>
-<p>Une carte cadeau dans sa boutique ou son activité préférée, accompagnée d'un mot personnel, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose aussi des idées immédiates.</p>
 """},
 {
 "slug": "secret-santa-avec-exclusions",
@@ -809,7 +806,7 @@ PAGES = [
 <p>Quand une famille compte deux branches qui se voient peu, ou un groupe d'enfants et un groupe d'adultes avec des budgets très différents, deux tirages séparés sont souvent plus simples que des dizaines d'exclusions. Un tirage pour les adultes avec un budget de 20 à 30 €, un autre pour les enfants avec un budget plus petit, et chacun s'y retrouve.</p>
 <p>À l'inverse, pour un seul groupe où quelques paires posent problème, les exclusions sont la bonne solution : un seul tirage, une seule date, et tout le monde reste mélangé.</p>
 <h2>Après le tirage : des idées pour chaque budget</h2>
-<p>Une fois le tirage fait, chacun peut noter ses envies depuis son lien privé : la personne qui lui offre un cadeau les verra. Pour trouver vite, voyez nos idées <a href="/idee-cadeau-20-euros/">à 20 €</a> ou <a href="/idee-cadeau-30-euros/">à 30 €</a>, ou décrivez la personne à notre <a href="/trouver-un-cadeau/">assistant cadeaux</a>, qui propose 6 idées sur mesure.</p>
+<p>Une fois le tirage fait, chacun peut noter ses envies depuis son lien privé : la personne qui lui offre un cadeau les verra. Pour trouver vite, voyez nos idées <a href="/idee-cadeau-20-euros/">à 20 €</a> ou <a href="/idee-cadeau-30-euros/">à 30 €</a>.</p>
 <div class="idees">
 """ + idee("Coffret de thés ou de cafés", "Un cadeau qui plaît à presque tout le monde, quel que soit le lien", "coffret the cafe cadeau") + idee("Jeu de cartes d'ambiance", "Parfait pour finir la soirée de Noël tous ensemble", "jeu de cartes ambiance famille") + idee("Plaid tout doux", "Le cadeau sûr pour un cousin qu'on connaît peu", "plaid doux") + """
 </div>
@@ -870,7 +867,6 @@ PAGES = [
 <li><strong>Refaire le tirage en douce.</strong> Si quelqu'un se retire, mieux vaut relancer un tirage pour tout le monde que bricoler deux échanges à la main.</li>
 </ul>
 <h2>Une fois le tirage fait : trouver le cadeau</h2>
-<p>Le prénom en main, reste à trouver l'idée. Nos sélections par budget vont <a href="/idee-cadeau-10-euros/">de 10 €</a> à <a href="/idee-cadeau-50-euros/">50 €</a>, et notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure quand vous décrivez la personne.</p>
 <div class="idees">
 """ + idee("Coffret de chocolats fins", "Le cadeau qui plaît à presque tout le monde, quel que soit le budget", "coffret chocolat cadeau") + idee("Jeu de société d'ambiance", "Pour finir la soirée tous ensemble", "jeu de societe ambiance") + idee("Mug isotherme", "Utile au bureau comme à la maison", "mug isotherme") + """
 </div>
@@ -889,7 +885,6 @@ PAGES = [
 "date": "2026-12-14",
 "body": """
 <p>Pour un homme de 30 ans, le cadeau qui marche est celui qui sert à ce qu'il fait vraiment : sa passion du week-end, son nouveau logement, son trajet du matin. Partez de ses habitudes plutôt que des rayons « cadeau homme », qui alignent souvent les mêmes gadgets. Voici nos idées classées par budget et par profil, pour un anniversaire comme pour Noël.</p>
-<p>Pas le temps de chercher ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez-le, indiquez le budget, c'est gratuit et sans compte.</p>
 <h2>Avant de choisir : trois questions à vous poser</h2>
 <ul>
 <li><strong>Qu'est-ce qu'il fait le week-end ?</strong> Sport, cuisine, jeux vidéo, bricolage, sorties : un cadeau lié à une vraie activité sera utilisé.</li>
@@ -942,7 +937,6 @@ PAGES = [
 <h3>Quel budget pour les 30 ans d'un ami ?</h3>
 <p>Il n'y a pas de règle. Entre amis, 20 à 50 € par personne est courant ; à plusieurs, une cagnotte permet de viser un cadeau plus important, autour de 100 € ou plus.</p>
 <h3>Quelle idée de dernière minute pour un homme de 30 ans ?</h3>
-<p>Une carte cadeau dans sa boutique ou son activité préférée, avec un mot personnel, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose aussi des idées immédiates.</p>
 """},
 {
 "slug": "cadeau-fait-maison-secret-santa",
@@ -1062,7 +1056,6 @@ PAGES = [
 "date": "2026-12-14",
 "body": """
 <p>À 40 ans, beaucoup de femmes ont un emploi du temps chargé entre le travail, la maison et parfois des enfants, et peu de temps pour elles. Le cadeau qui touche est souvent celui qui lui rend ce temps ou qui l'accompagne dans ce qu'elle aime vraiment : une passion mise de côté, un rituel du soir, une sortie qu'elle repousse. Voici nos idées classées par budget et par profil, pour un anniversaire comme pour Noël.</p>
-<p>Besoin d'aller vite ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez-la, indiquez le budget, c'est gratuit et sans compte.</p>
 <h2>Trois questions avant de choisir</h2>
 <ul>
 <li><strong>Qu'est-ce qu'elle ne s'offre jamais ?</strong> Un bon soin, un livre qu'elle note sans l'acheter, un moment seule. C'est souvent là que se cache le meilleur cadeau.</li>
@@ -1118,7 +1111,6 @@ PAGES = [
 <h3>Quel budget pour les 40 ans d'une amie ?</h3>
 <p>Entre amies, 20 à 50 € par personne est courant. À plusieurs, une cagnotte permet de viser un cadeau marquant, souvent autour de 100 à 200 € pour un anniversaire rond.</p>
 <h3>Quelle idée de dernière minute pour une femme de 40 ans ?</h3>
-<p>Une carte cadeau pour un soin ou une boutique qu'elle aime, avec un mot écrit à la main, ou une expérience réservable en ligne. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose aussi des idées immédiates.</p>
 """},
 {
 "slug": "idee-cadeau-homme-40-ans",
@@ -1127,7 +1119,6 @@ PAGES = [
 "date": "2026-12-14",
 "body": """
 <p>Un homme de 40 ans a souvent déjà ce qu'il lui faut, et il achète vite ce qui lui manque. Le cadeau qui marque est donc rarement un objet de base : c'est la version haut de gamme d'un objet qu'il utilise tous les jours, un moment pour sa passion, ou une expérience qu'il n'aurait jamais réservée seul. Voici nos idées par budget et par profil, pour un anniversaire comme pour Noël.</p>
-<p>Pas d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez-le, indiquez le budget, c'est gratuit et sans compte.</p>
 <h2>La bonne méthode à 40 ans : monter en gamme</h2>
 <p>Regardez ce qu'il utilise chaque jour : son portefeuille, ses couteaux de cuisine, son sac, son casque, sa cafetière. Remplacer un objet fatigué par un très bon modèle est presque toujours apprécié, parce qu'il ne se l'offre pas lui-même. Pour le reste, misez sur ses passions plutôt que sur les rayons « cadeau homme ».</p>
 <h2>Cadeaux à moins de 20 €</h2>
@@ -1178,7 +1169,6 @@ PAGES = [
 <h3>Quel budget pour les 40 ans d'un ami ?</h3>
 <p>Entre amis, 20 à 50 € par personne est courant. Pour un anniversaire rond, une cagnotte permet de viser un cadeau de 100 à 200 € ou une expérience.</p>
 <h3>Quelle idée de dernière minute pour un homme de 40 ans ?</h3>
-<p>Une expérience réservable en ligne, une carte cadeau dans son magasin préféré avec un mot personnel, ou des places de spectacle. Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> donne aussi des idées immédiates.</p>
 """},
 {
 "slug": "idee-cadeau-ado-15-17-ans",
@@ -1187,7 +1177,6 @@ PAGES = [
 "date": "2026-12-15",
 "body": """
 <p>Entre 15 et 17 ans, un ado sait exactement ce qu'il aime, et il le dit rarement aux adultes. Le bon cadeau est donc celui qui colle à sa vie de lycéen : son téléphone, sa musique, ses sorties, sa chambre, ses premiers projets (permis, job d'été, voyage). Voici nos idées par budget et par passion, pour une fille comme pour un garçon, pour Noël comme pour un anniversaire.</p>
-<p>Pas d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez l'ado, indiquez le budget, c'est gratuit et sans compte.</p>
 <h2>La bonne méthode à cet âge : demander sans demander</h2>
 <p>Regardez ce qu'il ou elle utilise tous les jours, ce qui est cassé ou fatigué, et ce dont il parle avec ses amis. Un frère, une sœur ou un parent sait souvent ce qui manque. Et si vous hésitez vraiment, laissez-le choisir : à 16 ans, une carte cadeau bien choisie n'est pas un manque d'effort, c'est souvent ce qui fait le plus plaisir.</p>
 <h2>Cadeaux à moins de 20 €</h2>
@@ -1243,7 +1232,6 @@ PAGES = [
 "date": "2026-12-15",
 "body": """
 <p>Entre 12 et 14 ans, on n'est plus un enfant, mais pas encore un grand. C'est l'âge du collège, du premier téléphone, des copains qui comptent plus que tout, et des goûts qui changent d'une année à l'autre. Le bon cadeau suit cette envie de grandir, sans viser trop haut. Voici nos idées par budget et par passion, pour une fille comme pour un garçon.</p>
-<p>Pas d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure en 30 secondes : décrivez l'ado, indiquez le budget, c'est gratuit et sans compte.</p>
 <h2>À cet âge, ce qui fait plaisir</h2>
 <p>Trois pistes marchent presque toujours : ce qui l'aide à se sentir plus grand (premier vrai objet à soi, déco de chambre), ce qu'il partage avec ses amis (jeux, sorties, musique), et ce qui nourrit sa passion du moment. Demandez aux parents quelle est cette passion cette année : elle a peut-être changé depuis l'an dernier.</p>
 <h2>Cadeaux à moins de 20 €</h2>
@@ -1300,7 +1288,6 @@ PAGES = [
 "date": "2026-12-15",
 "body": """
 <p>Un divorce n'est pas une fête, même quand il est voulu. Votre ami ou votre amie traverse une période où tout bouge : le logement, l'argent, les enfants, les habitudes. Un cadeau à ce moment-là ne sert pas à célébrer, mais à dire « je suis là ». Le bon cadeau est donc discret, utile ou réconfortant, et il colle à ce que vit la personne.</p>
-<p>Besoin d'une idée sur mesure ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes : décrivez la personne, indiquez le budget, c'est gratuit et sans compte.</p>
 <h2>Avant d'offrir : trois questions à se poser</h2>
 <ul>
 <li><strong>Comment le vit-il ou le vit-elle ?</strong> Soulagement, tristesse, colère : le ton du cadeau doit suivre son humeur, pas la vôtre.</li>
@@ -1347,7 +1334,6 @@ PAGES = [
 "date": "2026-12-15",
 "body": """
 <p>Vous avez tiré au sort le geek de la bande ? Bonne nouvelle : il y a plein de petits cadeaux high-tech utiles dans les budgets d'un Secret Santa. L'idée n'est pas de lui offrir un gadget qui finira dans un tiroir, mais un accessoire qu'il utilisera tous les jours, ou un clin d'œil à ses passions.</p>
-<p>Pas inspiré ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées adaptées en 30 secondes : décrivez la personne et le budget, c'est gratuit et sans compte.</p>
 <h2>À moins de 10 €</h2>
 <div class="idees">
 """ + idee("Câble de charge tressé", "Celui qu'on n'a jamais en trop", "cable usb c tresse") + idee("Support de téléphone pour le bureau", "Pratique pour les visios", "support telephone bureau") + idee("Organisateur de câbles", "Pour un bureau enfin rangé", "organisateur cable") + idee("Mini casse-tête en métal", "Pour occuper les mains pendant les réunions", "casse tete metal") + """
@@ -1388,7 +1374,6 @@ PAGES = [
 "date": "2026-12-15",
 "body": """
 <p>Vous avez tiré au sort quelqu'un qui adore cuisiner, ou simplement bien manger ? C'est l'un des profils les plus faciles à gâter dans un Secret Santa : un bon ustensile ou un produit gourmand fait plaisir à presque tout le monde, et il sera utilisé. Le secret, c'est de viser l'objet pratique ou le petit luxe qu'on ne s'achète pas soi-même.</p>
-<p>Besoin d'une piste plus précise ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> vous propose 6 idées en 30 secondes à partir de ce que vous savez de la personne, gratuitement et sans compte.</p>
 <h2>À moins de 10 €</h2>
 <p>Dans ce budget, misez sur les petits outils qu'on remplace rarement alors qu'ils changent la vie en cuisine.</p>
 <div class="idees">
@@ -1435,7 +1420,6 @@ PAGES = [
 "date": "2026-12-15",
 "body": """
 <p>Vous devez trouver un cadeau pour la personne la plus sportive du groupe ? Bonne nouvelle, les sportifs utilisent beaucoup de petit matériel qui s'use ou se perd, et ils apprécient presque toujours un accessoire pratique. Le tout est de savoir quel sport elle pratique, pour offrir quelque chose qui servira vraiment.</p>
-<p>Pas sûr de son sport ou de ses goûts ? Décrivez-la à notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> : il propose 6 idées adaptées en 30 secondes, gratuitement et sans compte.</p>
 <h2>À moins de 10 €</h2>
 <p>Les petits accessoires qu'on oublie toujours d'acheter, et dont on a toujours besoin.</p>
 <div class="idees">
@@ -1484,7 +1468,6 @@ PAGES = [
 "date": "2026-12-16",
 "body": """
 <p>Trouver le cadeau de Noël de sa maman, c'est souvent plus difficile qu'il n'y paraît. Elle répond « rien, je n'ai besoin de rien » chaque année, et pourtant on a envie de lui faire vraiment plaisir. La bonne méthode : partir de ce qu'elle aime faire, pas de ce qu'elle possède. Voici des idées classées par budget puis par profil, pour trouver vite le cadeau qui lui ressemble.</p>
-<p>Besoin d'une piste plus précise ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez d'elle, gratuitement et sans compte.</p>
 <h2>À moins de 20 € : la petite attention qui touche</h2>
 <p>Un petit budget n'empêche pas un beau cadeau, surtout s'il montre que vous avez pensé à elle.</p>
 <div class="idees">
@@ -1541,7 +1524,6 @@ PAGES = [
 "date": "2026-12-16",
 "body": """
 <p>Le cadeau de Noël de papa finit trop souvent en cravate, en chaussettes ou en bouteille achetée la veille. Pourtant, il suffit de partir de ce qu'il aime faire le week-end pour trouver un cadeau qui lui ressemble vraiment. Voici des idées par budget, puis par passion, sans les clichés habituels.</p>
-<p>Vous hésitez encore ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez de lui, gratuitement et sans compte.</p>
 <h2>À moins de 20 € : le petit cadeau malin</h2>
 <div class="idees">
 """ + idee("Couteau de poche", "Un classique qu'il gardera des années", "couteau de poche") + idee("Lampe frontale", "Pour le bricolage, le jardin ou la balade du soir", "lampe frontale") + idee("Coffret d'épices pour barbecue", "Pour le roi du grill", "coffret epices barbecue") + idee("Jeu de cartes ou de société rapide", "Pour les fins de repas en famille", "jeu de societe famille") + """
@@ -1594,7 +1576,6 @@ PAGES = [
 "date": "2026-12-16",
 "body": """
 <p>Pour quelqu'un qui aime lire, le meilleur cadeau n'est pas toujours un livre. Le risque est réel d'offrir un titre déjà lu, ou un roman qui ne correspond pas à ses goûts. Les accessoires de lecture, eux, tombent presque toujours juste : une bonne lampe, un repose-livre, un carnet pour noter ses citations préférées. Et si vous tenez au livre, il existe des façons de limiter le risque, on y revient plus bas.</p>
-<p>Besoin d'une piste plus précise ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez de la personne, gratuitement et sans compte.</p>
 <h2>À moins de 10 € : la petite attention du lecteur</h2>
 <p>Dans un Secret Santa à petit budget, visez l'objet qu'un lecteur utilise à chaque page.</p>
 <div class="idees">
@@ -1701,7 +1682,6 @@ PAGES = [
 "date": "2026-12-17",
 "body": """
 <p>Offrir un cadeau à un couple, c'est un petit casse-tête : il faut trouver quelque chose qui plaise aux deux, sans avantager l'un ou l'autre. Le secret, c'est de penser à ce qu'ils font <strong>ensemble</strong> : un repas, une soirée jeux, une balade, un week-end. Voici des idées par budget, puis par type de couple, pour vos amis, vos parents, votre frère ou votre sœur et sa moitié.</p>
-<p>Vous les connaissez peu ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez d'eux, gratuitement et sans compte.</p>
 <h2>À moins de 20 € : la petite attention à deux</h2>
 <p>Pour un couple d'amis ou de collègues, un petit cadeau à partager suffit largement.</p>
 <div class="idees">
@@ -1757,7 +1737,6 @@ PAGES = [
 "date": "2026-12-17",
 "body": """
 <p>Trouver un cadeau pour grand-mère n'est pas toujours simple : elle répond souvent « je n'ai besoin de rien » et dit que votre présence suffit. C'est en partie vrai. Le meilleur cadeau pour une grand-mère combine souvent trois choses : un <strong>souvenir de famille</strong>, un peu de <strong>confort</strong> au quotidien, et du <strong>temps passé ensemble</strong>. Voici des idées par budget, puis selon ce qu'elle aime.</p>
-<p>Besoin d'une piste rapide ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées en 30 secondes à partir de ce que vous savez d'elle, gratuitement et sans compte.</p>
 <h2>À moins de 20 € : la petite attention qui touche</h2>
 <div class="idees">
 """ + idee("Cadre photo avec une photo récente", "Les petits-enfants, toujours la valeur sûre", "cadre photo") + idee("Bougie parfumée", "Une douce odeur pour la maison en hiver", "bougie parfumee") + idee("Coffret de thés ou de tisanes", "Pour les après-midis au chaud", "coffret the") + idee("Carnet de recettes à remplir", "Pour qu'elle transmette ses recettes de famille", "carnet de recettes a remplir") + """
@@ -1809,7 +1788,6 @@ PAGES = [
 "date": "2026-12-17",
 "body": """
 <p>Pour Noël, grand-père dit souvent qu'il ne veut rien, qu'il a déjà tout. En réalité, il est presque toujours touché par deux choses : un cadeau qui montre que vous connaissez <strong>ses passions</strong>, et un moment passé <strong>avec ses petits-enfants</strong>. Voici des idées classées par budget, puis selon ce qu'il aime faire de ses journées.</p>
-<p>Pas le temps de chercher ? Décrivez-le à notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> : il propose 6 idées dans votre budget en 30 secondes, gratuitement et sans compte.</p>
 <h2>À moins de 20 € : la petite attention</h2>
 <div class="idees">
 """ + idee("Cadre avec une photo des petits-enfants", "Le cadeau qui ne déçoit jamais", "cadre photo") + idee("Livre sur sa région ou son métier", "Il aime raconter, il aimera lire", "livre histoire region") + idee("Jeu de cartes ou de dominos", "Pour les parties en famille pendant les fêtes", "jeu de cartes belote") + idee("Coffret de café ou de chocolats", "Un plaisir simple pour le goûter", "coffret cafe") + """
@@ -1862,7 +1840,6 @@ PAGES = [
 "date": "2026-12-17",
 "body": """
 <p>Le cadeau de Noël pour sa belle-mère fait partie des plus délicats : on veut faire plaisir, montrer qu'on a fait un effort, sans tomber à côté ni en faire trop. La bonne nouvelle, c'est qu'il existe des <strong>valeurs sûres</strong> qui plaisent presque toujours, et une méthode simple pour viser juste même quand on la connaît peu : <strong>demander discrètement à son conjoint</strong>.</p>
-<p>Vous séchez complètement ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices sur elle, en 30 secondes et sans compte.</p>
 <h2>À moins de 20 € : l'attention élégante</h2>
 <div class="idees">
 """ + idee("Bougie parfumée de qualité", "Un classique qui plaît dans presque toutes les maisons", "bougie parfumee") + idee("Coffret de thés", "Pour celle qui aime les pauses au chaud", "coffret the") + idee("Plante d'intérieur facile", "Une jolie plante qui demande peu d'entretien", "plante interieur") + idee("Carnet ou agenda élégant", "Toujours utile, surtout en début d'année", "agenda 2027") + """
@@ -1912,7 +1889,6 @@ PAGES = [
 "date": "2026-12-17",
 "body": """
 <p>Choisir un cadeau de Noël pour un enfant qu'on ne voit pas tous les jours, c'est souvent la même question : <strong>qu'est-ce qui lui plaira à son âge ?</strong> Entre 3 et 11 ans, les envies changent très vite. Voici des idées classées par âge, avec quelques repères de budget, pour un neveu, une filleule, l'enfant d'amis ou un enfant tiré au sort lors d'un échange de cadeaux.</p>
-<p>Vous connaissez ses passions ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées sur mesure dans votre budget, en 30 secondes et sans compte.</p>
 <h2>3 à 4 ans : manipuler, imiter, raconter</h2>
 <p>À cet âge, l'enfant aime faire « comme les grands », empiler, assembler et écouter des histoires. Préférez des jouets solides, simples à prendre en main, avec peu de petites pièces.</p>
 <div class="idees">
@@ -1976,7 +1952,6 @@ PAGES = [
 "date": "2026-12-17",
 "body": """
 <p>Un cadeau de Noël à moins de 20 €, c'est le budget le plus courant pour un Secret Santa entre collègues, un échange en famille ou un petit cadeau à un ami. Bien choisi, il peut faire autant plaisir qu'un cadeau trois fois plus cher. Voici nos idées classées par type de personne, et quelques astuces pour qu'un petit budget fasse grand effet.</p>
-<p>Vous ne connaissez pas bien la personne ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
 <h2>Pour un collègue</h2>
 <p>Au bureau, on vise l'utile et le neutre : un objet qui servira, sans être trop personnel.</p>
 <div class="idees">
@@ -2038,7 +2013,6 @@ PAGES = [
 "date": "2026-12-18",
 "body": """
 <p>Trouver une idée de cadeau de Noël pour sa sœur paraît simple : vous la connaissez depuis toujours. C'est justement ce qui rend l'exercice difficile, car on a l'impression d'avoir déjà tout offert. Voici des idées classées par budget et par profil, pour une grande sœur, une petite sœur, une sœur ado ou adulte, et quelques astuces pour viser juste cette année.</p>
-<p>Vous manquez d'inspiration ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices sur elle, en 30 secondes et sans compte.</p>
 <h2>Les questions à se poser avant de choisir</h2>
 <p>Avant de chercher l'objet, pensez à sa vie en ce moment. Vient-elle de déménager, de changer de travail, d'avoir un bébé, de se lancer dans un nouveau sport ? Un cadeau qui colle à sa vie actuelle touche bien plus qu'un cadeau générique. Demandez-vous aussi ce qu'elle se plaint de ne jamais avoir le temps de faire : c'est souvent là que se cache le bon cadeau.</p>
 <p>Si vous faites un tirage au sort en famille, regardez aussi sa liste d'envies si elle en a fait une : c'est le moyen le plus sûr de ne pas vous tromper. Voyez comment faire une bonne <a href="/liste-envies-secret-santa/">liste d'envies</a>.</p>
@@ -2098,7 +2072,6 @@ PAGES = [
 "date": "2026-12-18",
 "body": """
 <p>Chercher une idée de cadeau de Noël pour son frère finit souvent par un pull ou une bouteille, faute de mieux. Pourtant, un frère, petit ou grand, a ses passions, ses manies et ses petits besoins du quotidien. Voici des idées classées par budget et par profil, sans cliché, et nos astuces pour trouver le bon cadeau cette année.</p>
-<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
 <h2>Bien cibler avant d'acheter</h2>
 <p>Plutôt que de chercher « un cadeau pour homme », pensez à ce qui l'occupe en ce moment : un nouveau travail, un déménagement, un sport qu'il vient de commencer, un jeu sur lequel il passe ses soirées, un voyage qu'il prépare. Écoutez aussi ce qu'il dit en passant : « il faudrait que je m'achète... » est une mine d'or quelques semaines avant Noël.</p>
 <p>S'il a fait une <a href="/liste-envies-secret-santa/">liste d'envies</a>, suivez-la : ce n'est pas manquer d'imagination, c'est être sûr de faire plaisir.</p>
@@ -2159,7 +2132,6 @@ PAGES = [
 "date": "2026-12-18",
 "body": """
 <p>Trouver une idée de cadeau de Noël pour son beau-père n'est pas toujours simple : on le connaît parfois depuis peu, on ne veut ni en faire trop ni paraître distant. Bonne nouvelle, quelques valeurs sûres plaisent presque à coup sûr. Voici des idées classées par budget et par profil, et nos astuces pour viser juste sans le connaître par cœur.</p>
-<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
 <h2>Bien cibler avant d'acheter</h2>
 <p>Le meilleur allié reste votre conjoint : demandez-lui ce qui occupe son père en ce moment (jardin, bricolage, voyages, petits-enfants, sport à la télévision) et ce qu'il a déjà en double. Observez aussi la maison lors d'une visite : un vieil outil abîmé, une collection de vinyles, une pile de romans policiers sont autant d'indices.</p>
 <p>Si vous le connaissez peu, préférez un cadeau qui se partage ou qui se consomme : il fera plaisir sans risquer de tomber à côté.</p>
@@ -2220,7 +2192,6 @@ PAGES = [
 "date": "2026-12-18",
 "body": """
 <p>Trouver une idée de cadeau de Noël pour sa meilleure amie, c'est vouloir lui montrer qu'on la connaît par cœur. Elle a ses rituels, ses passions et ses petites manies, et c'est justement là qu'il faut chercher. Voici des idées classées par budget et par profil, et des idées de moments à partager.</p>
-<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
 <h2>Bien cibler avant d'acheter</h2>
 <p>Repensez à vos dernières conversations : un projet dont elle vous a parlé, un objet qu'elle a regardé en boutique, une envie qu'elle n'ose pas s'offrir. Un cadeau qui rappelle un souvenir commun ou une blague entre vous fait souvent plus d'effet qu'un objet cher.</p>
 <p>Si elle a fait une <a href="/liste-envies-secret-santa/">liste d'envies</a>, n'hésitez pas à la suivre.</p>
@@ -2280,7 +2251,6 @@ PAGES = [
 "date": "2026-12-18",
 "body": """
 <p>Trouver une idée de cadeau de Noël pour sa copine, c'est chercher à lui faire plaisir sans tomber dans le cadeau tout fait. Le bon cadeau montre surtout que vous l'écoutez : une envie dont elle a parlé, un objet qui colle à son quotidien, un moment rien qu'à vous deux. Voici des idées classées par budget et par profil, pour une relation toute récente comme pour un couple installé depuis des années.</p>
-<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
 <h2>Bien cibler avant d'acheter</h2>
 <p>Pendant quelques jours, écoutez et notez. Une remarque sur un objet cassé, une vitrine devant laquelle elle s'est arrêtée, un loisir qu'elle aimerait reprendre : ce sont les meilleures pistes. Regardez aussi ce qu'elle utilise tous les jours et qui commence à s'user, comme un sac, un plaid, des écouteurs ou une gourde.</p>
 <p>Si vous êtes ensemble depuis peu, restez simple et chaleureux : un cadeau trop cher ou trop intime peut mettre mal à l'aise. Après plusieurs années, misez plutôt sur la surprise ou sur un souvenir commun.</p>
@@ -2343,7 +2313,6 @@ PAGES = [
 "date": "2026-12-18",
 "body": """
 <p>Trouver une idée de cadeau de Noël pour son copain n'est pas si facile : beaucoup d'hommes disent qu'ils n'ont besoin de rien, et les cadeaux « pour homme » des rayons se ressemblent tous. Le bon réflexe est de partir de son quotidien et de ses passions. Voici des idées classées par budget et par profil, pour une relation toute récente comme pour un couple installé.</p>
-<p>Besoin d'un coup de pouce ? Notre <a href="/trouver-un-cadeau/">assistant cadeaux</a> propose 6 idées dans votre budget à partir de deux ou trois indices, en 30 secondes et sans compte.</p>
 <h2>Bien cibler avant d'acheter</h2>
 <p>Regardez ce qu'il utilise tous les jours et qui mériterait d'être remplacé : un portefeuille usé, des écouteurs qui grésillent, un sac de sport fatigué. Écoutez aussi ses « il faudrait que je m'achète » : il les oublie souvent, vous pouvez les noter.</p>
 <p>S'il dit qu'il ne veut rien, c'est souvent qu'il ne sait pas quoi demander. Un consommable de qualité ou un moment à deux règle très bien le problème.</p>

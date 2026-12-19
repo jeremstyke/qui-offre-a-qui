@@ -314,7 +314,7 @@ for p in PAGES:
     promo = '<p class="encart" style="padding:14px 18px;margin:18px 0">🎁 <b>Pas encore fait le tirage ?</b> Sur <a href="/" style="color:#fff">Qui offre à qui</a>, il se fait en 2 minutes, sans compte et gratuitement.</p>'
     # 7 déc 2026 (Jeremy) : mettre en avant l'assistant IA, juste avant la première liste d'idées
     _bq = ('?b=' + p["slug"].split('-')[-2]) if 'euros' in p["slug"] else ''
-    _ia = '<a class="ia-pub" href="/trouver-un-cadeau/' + _bq + '"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Des idées sur mesure en 30 secondes</b><small>Décrivez la personne : l\'assistant cadeaux IA vous propose 6 idées dans votre budget. Gratuit.</small></span><span class="ia-go">Essayer</span></a>'
+    _ia = ''  # 19 déc 2026 (Jeremy) : assistant IA retiré
     _k = body.find('<div class="idees">')
     if _k > 0:
         _h = body.find('<h2', _k)
@@ -387,7 +387,8 @@ w('retrouver/index.html', rt)
 import idees_page as IP
 _isch = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "Assistant cadeaux Qui offre à qui", "url": BASE + "/trouver-un-cadeau/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in IP.FAQ]}]
-w('trouver-un-cadeau/index.html', head(IP.TITRE, IP.DESC, "/trouver-un-cadeau/", _isch) + IP.CSS + NAV + IP.CORPS + IP.JS + foot())
+# 19 déc 2026 (Jeremy) : assistant IA retiré, l'adresse renvoie vers les guides d'idées
+w('trouver-un-cadeau/index.html', '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="' + BASE + '/guides/"><meta http-equiv="refresh" content="0;url=/guides/"><script>location.replace("/guides/")</script><title>Idées cadeaux</title></head><body><a href="/guides/">Nos idées cadeaux</a></body></html>')
 
 # Recherche de cadeaux avec filtres (15 déc 2026, Jeremy : « comme Drawnames »)
 import recherche_page as RP
@@ -505,7 +506,7 @@ _kit = f"""<main class="wrap"><article>
 w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/trouver-un-cadeau/", today, "0.9"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
@@ -554,7 +555,6 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 
 ## Outils
 - [Faire un tirage au sort de cadeaux]({BASE}/): l'outil, avec la méthode et la FAQ.
-- [Assistant cadeaux IA]({BASE}/trouver-un-cadeau/): décrivez la personne et le budget, 6 idées de cadeaux sur mesure, gratuit.
 - [Recherche de cadeaux]({BASE}/recherche-cadeaux/): des centaines d'idées de cadeaux filtrées par personne (femme, homme, ado, enfant, collègue), budget et passion, avec un lien vers les prix.
 
 ## Idées cadeaux par budget

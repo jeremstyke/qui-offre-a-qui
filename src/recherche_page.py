@@ -83,7 +83,7 @@ def corps(items, tag):
 <p class="rc-n" id="rc-n" role="status"></p>
 <div class="rc-g" id="rc-g"></div>
 <p style="text-align:center"><button class="btn s" id="rc-plus" type="button" style="width:auto">Voir plus d'idées</button></p>
-<a class="ia-pub" href="/trouver-un-cadeau/"><span class="ia-ic" aria-hidden="true">✨</span><span><b>Rien ne colle ?</b><small>Décrivez la personne : l'assistant cadeaux IA vous propose 6 idées sur mesure dans votre budget.</small></span><span class="ia-go">Essayer</span></a>
+
 <p class="note">Les boutons mènent à une recherche sur Amazon : liens affiliés, le site touche une petite commission, sans surcoût pour vous. Les prix changent : vérifiez-les avant d'acheter.</p>
 </main>
 <script>(function(){var D=''' + data + ''',TAG="''' + tag + '''",E={'''.replace("{TAG}", tag) + ",".join(f'"{c}":"{l.split(" ")[0]}"' for c, l, _ in PASSIONS) + '''},F={pour:"tous",b:0,g:""},N=24,$=function(i){return document.getElementById(i)};
