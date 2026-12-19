@@ -596,6 +596,8 @@ for _f in _g.glob('**/index.html', recursive=True) + ['index.html']:
         _s = open(_f, encoding='utf-8').read()
     except Exception:
         continue
+    if True:  # 19 déc 2026 (Jeremy) : bandeau « Ouvrir dans l'appli » retiré
+        continue
     if 'appli-lien.js' in _s or '</body>' not in _s:
         continue
     open(_f, 'w', encoding='utf-8').write(_s.replace('</body>', '<script src="/assets/appli-lien.js?v=1" defer></script></body>', 1))
