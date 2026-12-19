@@ -36,7 +36,7 @@ async function abonner(p: string, source: string) {
   const m = /^(\d+)\.(\d+)\.([a-f0-9]{16})$/.exec(p || "");
   if (!m || (await sig(+m[1], +m[2])) !== m[3]) return false;
   const { data: x } = await sb.from("qoaq_participants").select("nom,email").eq("tirage_id", +m[1]).eq("idx", +m[2]).maybeSingle();
-  if (!x) return false;
+  if (!x || !x.email) return false;
   const { data: t } = await sb.from("qoaq_tirages").select("occasion").eq("id", +m[1]).maybeSingle();
   await sb.from("qoaq_abonnes").upsert({ email: x.email, prenom: x.nom, source, occasion: t?.occasion || null, actif: true, desabo_at: null }, { onConflict: "email" });
   return true;
@@ -477,7 +477,17 @@ Deno.serve(async (req) => {
   if (b.action === "rappel_ok") {
     const m = /^(\d+)\.(\d+)\.([a-f0-9]{16})$/.exec(String(b.p || ""));
     if (!m || (await sig(+m[1], +m[2])) !== m[3]) return J({ ok: false, raison: "lien" }, 400);
-    const { error } = await sb.from("qoaq_participants").update({ rappel_ok: true }).eq("tirage_id", +m[1]).eq("idx", +m[2]).not("email", "is", null);
+    // 19 déc 2026 (Jeremy) : un participant sans e-mail (tirage fait dans l'appli ou sans adresses) donne la sienne ici ;
+    // on ne répond « ok » que si le rappel peut vraiment partir.
+    const { data: x } = await sb.from("qoaq_participants").select("email").eq("tirage_id", +m[1]).eq("idx", +m[2]).maybeSingle();
+    if (!x) return J({ ok: false, raison: "lien" }, 404);
+    const up: Record<string, unknown> = { rappel_ok: true };
+    if (!x.email) {
+      const em = court(b.email, 200).toLowerCase();
+      if (!EMAIL.test(em)) return J({ ok: false, raison: "email" }, 400);
+      up.email = em;
+    }
+    const { error } = await sb.from("qoaq_participants").update(up).eq("tirage_id", +m[1]).eq("idx", +m[2]);
     return J({ ok: !error });
   }
   if (b.action === "rappels") {
