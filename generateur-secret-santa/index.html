@@ -336,7 +336,7 @@ footer .amz{color:#b9cdc5}
 <script src="/assets/track.js?v=20261218b" defer></script>
 </head>
 <body>
-<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui ?</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idées cadeaux</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
+<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui ?</a><span class="nav-d"><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav><div id="vue-orga">
 <header class="hero"><div class="ruban" aria-hidden="true"></div><div class="wrap">
 <h1>Générateur de Secret Santa en ligne, gratuit</h1>
 <p>Le générateur de Secret Santa tire au sort qui offre un cadeau à qui, puis envoie à chacun son résultat en privé, par e-mail ou par un lien WhatsApp. Sans compte, sans application à installer, et même l'organisateur ne voit rien.</p>
@@ -438,10 +438,11 @@ footer .amz{color:#b9cdc5}
 <p class="sous">Le tableau ne dit pas qui offre à qui.</p>
 </details>
 </section>
-<section class="carte cache" id="r-idees" style="padding-top:6px">
-<span id="r-b" hidden></span><a id="r-guide" href="/idee-cadeau-20-euros/" hidden></a>
-<div class="idees" id="grille" style="display:none"></div>
-<div id="r-rappel" class="cache" style="margin:16px 0 0;padding:14px 16px;background:#eef5f1;border:1px solid #cfe3d8;border-radius:14px"><b>📅 Pas le temps d'acheter maintenant ?</b><p style="margin:4px 0 10px">Recevez un seul e-mail 7 jours avant l'échange, avec ses envies et des idées dans votre budget.</p><label style="display:flex;gap:8px;align-items:flex-start;margin:0 0 10px;font-size:14px;color:#46524e;cursor:pointer"><input type="checkbox" id="r-nl-ck" style="width:20px;height:20px;min-width:20px;flex:none;margin:2px 0 0;padding:0"><span style="flex:1;min-width:0;font-weight:400">Et me prévenir pour Noël 2027, avec nos idées cadeaux (2 e-mails par mois au plus, désinscription en un clic)</span></label><button type="button" class="btn s petit" id="r-rappel-ok" style="width:auto">Me le rappeler par e-mail</button></div>
+<section class="carte cache" id="r-idees">
+<h2>Des idées autour de <span id="r-b"></span> €</h2>
+<div class="idees" id="grille"></div>
+<p class="sous" style="margin:10px 0 0"><a id="r-guide" href="/idee-cadeau-20-euros/">Voir plus d'idées</a></p>
+<div id="r-rappel" class="cache" style="margin:16px 0 0;padding:14px 16px;background:#eef5f1;border:1px solid #cfe3d8;border-radius:14px"><b>📅 Pas le temps d'acheter maintenant ?</b><p style="margin:4px 0 10px">Recevez un seul e-mail 7 jours avant l'échange, avec des idées dans votre budget.</p><label style="display:flex;gap:8px;align-items:flex-start;margin:0 0 10px;font-size:14px;color:#46524e;cursor:pointer"><input type="checkbox" id="r-nl-ck" style="width:20px;height:20px;min-width:20px;flex:none;margin:2px 0 0;padding:0"><span style="flex:1;min-width:0;font-weight:400">Et me prévenir pour Noël 2027, avec nos idées cadeaux (2 e-mails par mois au plus, désinscription en un clic)</span></label><button type="button" class="btn s petit" id="r-rappel-ok" style="width:auto">Me le rappeler par e-mail</button></div>
 <p style="display:none"><a class="btn p" id="r-guide2" href="/idee-cadeau-20-euros/">Voir 15 idées à <span id="r-b2"></span> €</a></p>
 </section>
 <section class="carte cache nlbox" id="nl">
@@ -642,7 +643,7 @@ function afficherRes(o){
   if(o.t&&o.t!=="noel"){document.getElementById("r-titre").style.maxWidth="none"}
   $("r-pour").textContent=o.a;$("r-budget").textContent="Budget : "+o.b+" € environ";if(o.t==="ange"){$("r-intro").textContent="Votre tirage est prêt. Appuyez sur le paquet pour découvrir de qui vous êtes l'ange gardien.";$("r-qui").textContent="Vous êtes l'ange gardien de";$("r-budget").textContent="Faites-lui de petites attentions en secret, sans vous faire démasquer 😇"+(o.b?" (budget : "+o.b+"\u00a0€ environ)":"")}$("r-b").textContent=o.b;var nb=parseInt(o.b,10);$("r-guide").href=$("r-guide2").href=(nb>=5&&nb<=100&&nb%5===0)?"/idee-cadeau-"+nb+"-euros/":"/idee-cadeau-20-euros/";$("r-b2").textContent=o.b;
   var g=$("grille");g.innerHTML="";
-  (IDEES[o.b]||IDEES[Object.keys(IDEES).map(Number).sort(function(a,c){return a-c}).reduce(function(k,x){return x<=(parseInt(o.b,10)||20)?x:k},5)]).forEach(function(x){
+  (IDEES[o.b]||IDEES[Object.keys(IDEES).map(Number).sort(function(a,c){return a-c}).reduce(function(k,x){return x<=(parseInt(o.b,10)||20)?x:k},5)]).slice(0,3).forEach(function(x){
     var a=document.createElement("div");a.className="idee";
     a.innerHTML='<span class="id-t"><b>'+x[0]+'</b><span>'+x[1]+'</span></span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(x[2])+'&tag=quioffreaqui-21">Amazon</a>';
     g.appendChild(a);
@@ -650,7 +651,7 @@ function afficherRes(o){
   (function(){var nb0=parseInt(o.b,10)||20,L=PARTENAIRES.filter(function(x){return x.on&&x.lien&&nb0>=x.min});var pz=$("r-parts");/* 17 déc 2026 (Jeremy) : moins de blocs après la révélation, plus de « Chez nos partenaires » */L=[];if(!L.length||o.t==="ange"){if(pz)pz.remove();return}if(!pz){pz=document.createElement("div");pz.id="r-parts";g.parentNode.insertBefore(pz,g.nextSibling)}
     pz.style.cssText="margin:14px 0 0";pz.innerHTML='<p class="sous" style="margin:0 0 8px">Chez nos partenaires (liens affiliés) :</p><div class="idees">'+L.map(function(x){return '<div class="idee"><b>'+escH(x.nom)+'</b><span>'+escH(x.txt)+'</span><a class="btn s petit" target="_blank" rel="sponsored nofollow noopener" data-part="'+escH(x.nom)+'" href="'+escH(x.lien)+'">Voir</a></div>'}).join("")+'</div>';
     pz.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("part",a.getAttribute("data-part"))}catch(e){}})});})();
-  if(o.t!=="ange"){var ia=document.getElementById("r-ia");if(!ia){ia=document.createElement("div");ia.id="r-ia";g.parentNode.insertBefore(ia,g.nextSibling)}
+  if(false&&o.t!=="ange"){/* 19 déc 2026 : plus de lien assistant sous le résultat */var ia=document.getElementById("r-ia");if(!ia){ia=document.createElement("div");ia.id="r-ia";g.parentNode.insertBefore(ia,g.nextSibling)}
     ia.className="astuce";ia.style.cssText="";
     ia.innerHTML='<span class="ast-ic" aria-hidden="true">✨</span><span class="ast-t"><b>Pas d\'idée pour '+escH(o.a)+' ?</b><small>6 idées sur mesure en 30 secondes</small></span><a class="ast-go" href="/trouver-un-cadeau/?pour='+encodeURIComponent(o.a)+'&b='+encodeURIComponent(o.b||"20")+'">Essayer</a>';}
   // 17 déc 2026 (Jeremy) : parrainage Joko bien visible après la révélation (cashback sur l'achat du cadeau)
@@ -684,7 +685,7 @@ function afficherRes(o){
     try{var M=JSON.parse(localStorage.getItem("qoaq_listes")||"[]").filter(function(x){return x.id!==o.l});M.unshift({id:o.l,t:o.e,ts:Date.now()});localStorage.setItem("qoaq_listes",JSON.stringify(M.slice(0,12)));localStorage.setItem("qoaq_prenom",o.de)}catch(e){}
   }
   function ouvrir(){if(!$("paquet").classList.contains("ouvert")){if(pm){var d0=false;try{d0=localStorage.getItem("qoaq_nl")==="1"}catch(e){}if(!d0&&$("r-rappel").classList.contains("cache"))$("nl").classList.remove("cache")}try{window.qoaqHit&&window.qoaqHit("reveal",o.b)}catch(e){}if(pm){try{post({action:"vu",p:pm[1]}).catch(function(){})}catch(e){}}}$("paquet").classList.add("ouvert");$("nom").classList.remove("cache");$("r-idees").classList.remove("cache");$("r-autre").classList.remove("cache");envies()}
-  function envies(){if(!pm||o.t==="ange"||$("r-envies").dataset.ok)return;$("r-envies").dataset.ok="1";$("r-envies").classList.remove("cache");try{if(o.b)$("r-cherche").href="/trouver-un-cadeau/?b="+o.b}catch(e){}$("r-siennes").addEventListener("click",function(e){var a=e.target.closest("a[data-k]");if(a)try{window.qoaqHit&&window.qoaqHit("amz","envie:"+a.dataset.k)}catch(x){}});
+  function envies(){/* 19 déc 2026 (Jeremy) : liste d'envies retirée */return;if(!pm||o.t==="ange"||$("r-envies").dataset.ok)return;$("r-envies").dataset.ok="1";$("r-envies").classList.remove("cache");try{if(o.b)$("r-cherche").href="/trouver-un-cadeau/?b="+o.b}catch(e){}$("r-siennes").addEventListener("click",function(e){var a=e.target.closest("a[data-k]");if(a)try{window.qoaqHit&&window.qoaqHit("amz","envie:"+a.dataset.k)}catch(x){}});
     function aff(l){var d=$("r-siennes");if(!l||!l.length)return;d.innerHTML='<p class="sous">'+escH(o.a)+' aimerait :</p><ul class="envies">'+l.map(function(x,k){return'<li data-i="'+k+'"><b>'+escH(x)+'</b> <a class="btn s petit" style="width:auto" target="_blank" rel="sponsored nofollow noopener" data-k="'+escH(x)+'" href="https://www.amazon.fr/s?k='+encodeURIComponent(x)+'&tag=quioffreaqui-21">Voir sur Amazon</a></li>'}).join("")+"</ul>";
       try{window.qoaqAwin&&window.qoaqAwin(l).then(function(r){r.forEach(function(x,k){if(!x)return;var li=d.querySelector('li[data-i="'+k+'"]');if(!li)return;li.querySelector("a").outerHTML=window.qoaqAwinCarte(x,escH)})})}catch(e){}}
     function tab(l){if(!l||!l.length)return;var r=l.map(function(x){var c=(x.items&&x.items.length)?x.items.map(function(i){return escH(i)+' <a target="_blank" rel="sponsored nofollow noopener" href="https://www.amazon.fr/s?k='+encodeURIComponent(i)+'&tag=quioffreaqui-21">Amazon</a>'}).join("<br>"):'<span class="sous">Pas encore de liste</span>';return"<tr><th>"+escH(x.nom)+"</th><td>"+c+"</td></tr>"}).join("");$("r-tous").innerHTML='<table class="tenv"><thead><tr><th>Qui</th><th>Veut quoi</th></tr></thead><tbody>'+r+"</tbody></table>"}
@@ -728,7 +729,7 @@ brancherPartage();
 <footer><div class="wrap">
 
 <div class="pied">
-<div><h2>Qui offre à qui</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/trouver-un-cadeau/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
+<div><h2>Qui offre à qui</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/guides/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
 </div>
 <div class="bas">

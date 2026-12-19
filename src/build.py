@@ -189,7 +189,7 @@ def head(title, desc, path, schema=None, robots='index,follow'):
 <body>
 '''
 
-NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui ?</a><span class="nav-d"><a class="nav-l nav-ia" href="/trouver-un-cadeau/"><span class="lg">✨ Idées cadeaux</span><span class="sm">✨ IA</span></a><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
+NAV = '<nav class="top"><div class="wrap"><a class="marque" href="/"><img src="/assets/icon-48.png" alt="" width="28" height="28">Qui offre à qui ?</a><span class="nav-d"><a class="cta" href="/#outil">Faire un tirage</a></span></div></nav>'
 
 def nlform(src, clair=False):
     return f'<form class="nlf" data-src="{src}" novalidate><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="votre@email.fr" aria-label="Votre e-mail" required><button type="submit">Je m\'inscris</button></form><p class="nlm" role="status"></p>'
@@ -204,7 +204,7 @@ def foot():
     return f'''<footer><div class="wrap">
 
 <div class="pied">
-<div><h2>Qui offre à qui</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/trouver-un-cadeau/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
+<div><h2>Qui offre à qui</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/guides/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
 </div>
 <div class="bas">
@@ -276,7 +276,7 @@ faq_html = '<section class="carte faq"><h2>Questions fréquentes</h2>' + ''.join
 _OCC = [("noel", "🎄 Père Noël secret"), ("nouvelan", "🥂 Nouvel An"), ("stnicolas", "🎅 Saint-Nicolas"), ("anniv", "🎂 Anniversaire"), ("collegues", "💼 Entre collègues"), ("amis", "🍕 Entre amis"), ("classe", "🎓 Classe, club, asso"), ("ange", "😇 Ange gardien")]
 _occ_html = ('<div class="types"><div class="types-t">Choisissez l\'occasion :</div><div class="types-l">'
   + ''.join(f'<button type="button" data-occ="{v}">{t}</button>' for v, t in _OCC) + '</div>'
-  + '<div class="types-aussi">Besoin d\'une idée ? <a href="/trouver-un-cadeau/">Trouver un cadeau</a></div></div>'
+  + '<div class="types-aussi">Besoin d\'une idée ? <a href="/guides/">Nos idées cadeaux</a></div></div>'
   + '<style>.hero .chips,.hero .idees-hero,.hero .idees-row{display:none!important}.types{margin-top:20px;max-width:560px}.hero .types-t{display:block!important;margin:0 0 10px;font-weight:700;font-size:15px;color:#fff}'
   + '.types-l{display:grid;grid-template-columns:1fr 1fr;gap:8px}'
   + '.hero .types-l button{margin:0!important;display:flex!important;align-items:center;gap:6px;font:600 15px/1.2 inherit;font-family:inherit;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:11px 12px;cursor:pointer;text-align:left}'
@@ -295,7 +295,7 @@ OUTILS_CARTE = ('<style>.outils{background:#123d34;color:#fff;border-radius:16px
   '.outils .og{display:grid;grid-template-columns:1fr 1fr;gap:8px}.outils a{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 12px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25}'
   '.outils a:hover{background:rgba(255,255,255,.2)}.outils small{display:block;color:#cfe3da;margin-top:10px;font-size:13px}</style>'
   '<div class="outils"><b class="t">Tirage au sort de cadeaux, gratuit et sans compte</b><div class="og">'
-  '<a href="/#outil">🎁 Faire un tirage</a><a href="/trouver-un-cadeau/">✨ Trouver une idée cadeau</a></div>'
+  '<a href="/#outil">🎁 Faire un tirage</a><a href="/guides/">✨ Idées cadeaux</a></div>'
   '<small>Noël, Nouvel An, anniversaire, collègues, amis, classe, ange gardien : chacun reçoit son résultat en secret.</small></div>')
 
 # Guides
