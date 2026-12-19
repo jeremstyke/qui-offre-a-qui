@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["UTWPPGDHB5.fr.quioffreaqui.app"],
+        "components": [
+          { "/": "/", "#": "r=*", "comment": "Résultat d'un tirage" },
+          { "/": "/liste-d-envies/", "#": "l=*", "comment": "Liste d'envies partagée" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": { "apps": ["UTWPPGDHB5.fr.quioffreaqui.app"] }
+}

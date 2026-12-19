@@ -589,3 +589,14 @@ _vf = open('liste-de-voeux-en-famille/index.html', encoding='utf-8').read()
 if 'noindex' not in _vf:
     _vf = _vf.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="robots" content="noindex,follow"><script>if(!/^#l=/.test(location.hash))location.replace("/liste-d-envies/")</script>', 1)
     open('liste-de-voeux-en-famille/index.html', 'w', encoding='utf-8').write(_vf)
+
+# 19 déc 2026 (Jeremy) : bandeau « Ouvrir dans l'appli » sur iPhone pour les liens reçus (résultat, liste d'envies)
+import glob as _g
+for _f in _g.glob('**/index.html', recursive=True) + ['index.html']:
+    try:
+        _s = open(_f, encoding='utf-8').read()
+    except Exception:
+        continue
+    if 'appli-lien.js' in _s or '</body>' not in _s:
+        continue
+    open(_f, 'w', encoding='utf-8').write(_s.replace('</body>', '<script src="/assets/appli-lien.js?v=1" defer></script></body>', 1))
