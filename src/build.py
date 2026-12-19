@@ -208,7 +208,7 @@ def foot():
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
 </div>
 <div class="bas">
-<p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
+<p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/guides/">Idées cadeaux</a> · <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
 <p class="amz">En tant que Partenaire Amazon, Qui offre à qui réalise un bénéfice sur les achats remplissant les conditions requises.</p>
 </div>
 <p class="ap-pied" style="margin:14px 0 0;font-size:14px">📱 <a href="{APP_URL}">L'appli Qui offre à qui ? sur iPhone</a> (gratuite, App Store)</p>
@@ -506,7 +506,7 @@ _kit = f"""<main class="wrap"><article>
 w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/retrouver/", today, "0.5"), ("/generateur-secret-santa/", today, "0.9")]
+urls = [("/", today, "1.0"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
@@ -516,8 +516,8 @@ BOTS = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "Clau
 w('ads.txt', 'google.com, pub-8638687738606649, DIRECT, f08c47fec0942fa0\n')
 w('robots.txt', 'User-agent: *\nAllow: /\nDisallow: /404.html\nDisallow: /media/\n\n' + ''.join(f'User-agent: {b}\nAllow: /\n\n' for b in BOTS) + f'Sitemap: {BASE}/sitemap.xml\n')
 # llms.txt : résumé du site pour les assistants IA (ChatGPT, Claude, Perplexity...)
-budg = []  # 19 déc 2026 : guides retirés
-autres = []
+budg = [p for p in PAGES if 'euros' in p['slug']]
+autres = [p for p in PAGES if 'euros' not in p['slug']]
 llms = f"""# {SITE}
 
 > Qui offre à qui (qui-offre-a-qui.fr) est un outil 100 % gratuit de tirage au sort de cadeaux en ligne, en français, pour tous les échanges de cadeaux de l'année, pas seulement Noël : Père Noël secret et Secret Santa, Nouvel An, Saint-Nicolas, anniversaire, soirée entre amis, entre collègues, fin d'année d'une classe, d'un club ou d'une association, jeu de l'ange gardien (EVJF, colo, séminaire) ou toute autre occasion. Le tirage se fait en 2 minutes, sans compte, sans inscription et sans application à installer. Chaque participant reçoit son résultat en secret par e-mail, ou par un lien privé à envoyer sur WhatsApp ou par SMS.
@@ -554,7 +554,10 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 ## Outils
 - [Faire un tirage au sort de cadeaux]({BASE}/): l'outil, avec la méthode et la FAQ.
 
-""" + f"""
+## Idées cadeaux par budget
+""" + ''.join(f"- [{p['title']}]({BASE}/{p['slug']}/): {p['desc']}\n" for p in budg) + """
+## Guides et conseils
+""" + ''.join(f"- [{p['title']}]({BASE}/{p['slug']}/): {p['desc']}\n" for p in autres) + f"""
 ## Informations
 - [Mentions légales et confidentialité]({BASE}/mentions-legales/)
 - Contact : contact@cvlibre.com
@@ -612,5 +615,6 @@ if 'qoaq-liste-retiree' not in _s:
 
 # 19 déc 2026 (Jeremy) : que le tirage au sort. Plus aucun guide : chaque ancienne adresse renvoie vers le tirage (accueil).
 _STUB = '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="' + BASE + '/"><meta http-equiv="refresh" content="0;url=/"><script>location.replace("/")</script><title>Qui offre à qui ?</title></head><body><a href="/">Faire un tirage au sort</a></body></html>'
-for _slug in [p["slug"] for p in PAGES] + ["guides", "recherche-cadeaux", "trouver-un-cadeau", "recommander-qui-offre-a-qui"]:
+# 19 déc 2026 (9h16, Jeremy) : guides remis en ligne pour Google, discrets (lien en bas de page seulement)
+for _slug in ["recherche-cadeaux", "trouver-un-cadeau", "recommander-qui-offre-a-qui"]:
     open(os.path.join(OUT, _slug, 'index.html'), 'w', encoding='utf-8').write(_STUB)
