@@ -250,3 +250,8 @@ ul.envies{list-style:none;padding:0;margin:8px 0}ul.envies li{display:flex;justi
 .pers input.mail{grid-column:1;grid-row:2;order:0;border-radius:0 0 0 10px;border-top:0;padding:9px 11px;margin:0;font-size:16px}
 .pers .x{grid-column:2;grid-row:1/3;border-radius:0 10px 10px 0;border-left:0;flex:none;height:auto}
 }
+/* 19 déc 2026 (Jeremy) : idées sous le résultat en ligne, une par ligne */
+#grille{display:flex!important;flex-direction:column;gap:0;border:1px solid var(--ligne);border-radius:12px;overflow:hidden;background:#fff}
+#grille .idee{border:0;border-radius:0;border-top:1px solid var(--ligne);padding:12px 14px}
+#grille .idee:first-child{border-top:0}
+#grille .id-t span{margin:2px 0 0}
