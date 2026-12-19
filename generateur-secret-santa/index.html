@@ -446,9 +446,10 @@ footer .amz{color:#b9cdc5}
 <p class="sous">Le tableau ne dit pas qui offre à qui.</p>
 </details>
 </section>
-<section class="carte cache" id="r-idees" style="padding-top:6px">
-<span id="r-b" hidden></span><a id="r-guide" href="/" hidden></a>
-<div class="idees" id="grille" style="display:none"></div>
+<section class="carte cache" id="r-idees">
+<h2>Des idées autour de <span id="r-b"></span> €</h2>
+<div class="idees" id="grille"></div>
+<p class="sous" style="margin:10px 0 0"><a id="r-guide" href="/idee-cadeau-20-euros/">Voir plus d'idées cadeaux</a></p>
 <div id="r-rappel" class="cache" style="margin:16px 0 0;padding:14px 16px;background:#eef5f1;border:1px solid #cfe3d8;border-radius:14px"><b>📅 Pas le temps d'acheter maintenant ?</b><p style="margin:4px 0 10px">Recevez un seul e-mail 7 jours avant l'échange, avec des idées dans votre budget.</p><label style="display:flex;gap:8px;align-items:flex-start;margin:0 0 10px;font-size:14px;color:#46524e;cursor:pointer"><input type="checkbox" id="r-nl-ck" style="width:20px;height:20px;min-width:20px;flex:none;margin:2px 0 0;padding:0"><span style="flex:1;min-width:0;font-weight:400">Et me prévenir pour Noël 2027, avec nos idées cadeaux (2 e-mails par mois au plus, désinscription en un clic)</span></label><button type="button" class="btn s petit" id="r-rappel-ok" style="width:auto">Me le rappeler par e-mail</button></div>
 <p style="display:none"><a class="btn p" id="r-guide2" href="/idee-cadeau-20-euros/">Voir 15 idées à <span id="r-b2"></span> €</a></p>
 </section>
@@ -662,7 +663,7 @@ function afficherRes(o){
     ia.className="astuce";ia.style.cssText="";
     ia.innerHTML='<span class="ast-ic" aria-hidden="true">✨</span><span class="ast-t"><b>Pas d\'idée pour '+escH(o.a)+' ?</b><small>6 idées sur mesure en 30 secondes</small></span><a class="ast-go" href="/trouver-un-cadeau/?pour='+encodeURIComponent(o.a)+'&b='+encodeURIComponent(o.b||"20")+'">Essayer</a>';}
   // 17 déc 2026 (Jeremy) : parrainage Joko bien visible après la révélation (cashback sur l'achat du cadeau)
-  (function(){var jk=document.getElementById("r-joko");if(!jk){jk=document.createElement("div");jk.id="r-joko";var ref=document.getElementById("r-ia");if(ref)ref.parentNode.insertBefore(jk,ref);else g.parentNode.insertBefore(jk,g.nextSibling)}
+  (function(){return;/* 19 déc 2026 (Jeremy) : plus de Joko sous le résultat, les idées cadeaux à la place */var jk=document.getElementById("r-joko");if(!jk){jk=document.createElement("div");jk.id="r-joko";var ref=document.getElementById("r-ia");if(ref)ref.parentNode.insertBefore(jk,ref);else g.parentNode.insertBefore(jk,g.nextSibling)}
     jk.className="";jk.style.cssText="margin:12px 0 4px;padding:18px;border-radius:18px;background:linear-gradient(135deg,#e8f6ee,#d3efdf);border:1px solid #b9e2c9;text-align:center";
     jk.innerHTML='<div style="font-size:34px;line-height:1">💚</div><b style="display:block;font-size:19px;margin:8px 0 4px;color:#123d34">Récupérez de l\'argent sur ce cadeau</b><p style="margin:0 0 12px;font-size:15px;color:#2f4a40">Avec Joko, une partie de vos achats vous est remboursée. <b>5 € offerts</b> avec le code :</p><button type="button" class="jk-code" data-c="ttadtw" style="font:700 18px/1 inherit;font-family:inherit;letter-spacing:1px;background:#fff;border:2px dashed #1f6b4f;color:#1f6b4f;border-radius:12px;padding:10px 18px;cursor:pointer">ttadtw 📋</button><a target="_blank" rel="sponsored nofollow noopener" href="https://hellojoko.app.link/tyX38HoTyP" style="display:block;margin:12px auto 0;max-width:280px;background:#1f6b4f;color:#fff;text-decoration:none;font-weight:700;padding:12px 16px;border-radius:12px">Télécharger Joko</a><small style="display:block;margin-top:8px;color:#5b6b66">Lien parrainé</small>';
     var cc=jk.querySelector(".jk-code");cc.onclick=function(){var t=function(){cc.textContent="Copié ✓";setTimeout(function(){cc.textContent="ttadtw 📋"},1800)};try{navigator.clipboard.writeText("ttadtw").then(t,t)}catch(e){t()}try{window.qoaqHit&&window.qoaqHit("joko","copie")}catch(e){}};
