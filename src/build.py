@@ -85,7 +85,7 @@ footer .amz{color:#b9cdc5}
 .amz{font-size:13px;color:var(--gris)}
 """
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">'
-FAVICON = '<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#123d34">'
+FAVICON = '<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#123d34"><script src="/assets/app-android.js?v=20261219" defer></script>'
 
 from pages import PAGES
 from pages_noel import PAGES_NOEL
@@ -563,7 +563,7 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 - Contact : contact@cvlibre.com
 """
 w('llms.txt', llms)
-w('site.webmanifest', json.dumps({"name": "Qui offre à qui ?", "short_name": "Qui offre à qui", "start_url": "/", "display": "standalone", "background_color": "#123d34", "theme_color": "#123d34", "lang": "fr", "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False))
+w('site.webmanifest', json.dumps({"name": "Qui offre à qui ?", "short_name": "Qui offre à qui", "id": "/?src=pwa", "start_url": "/?src=pwa", "scope": "/", "display": "standalone", "background_color": "#123d34", "theme_color": "#123d34", "lang": "fr", "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}, {"src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False))
 w('CNAME', 'qui-offre-a-qui.fr\n')
 w(f'{INDEXNOW}.txt', INDEXNOW)
 w('.nojekyll', '')
