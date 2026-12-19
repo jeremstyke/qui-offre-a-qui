@@ -204,11 +204,11 @@ def foot():
     return f'''<footer><div class="wrap">
 
 <div class="pied">
-<div><h2>Qui offre à qui</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/guides/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
+<div><h2>Qui offre à qui</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
 </div>
 <div class="bas">
-<p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a> · <a href="/guides/">Idées et conseils</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
+<p>Tirage au sort de cadeaux en ligne, gratuit et sans compte. <a href="/mentions-legales/">Mentions légales et confidentialité</a></p><div class="soc"><span>Suivez-nous</span><a class="yt" href="https://www.youtube.com/channel/UCLPHpSiWZBkdT8f2UvPYF8w" rel="noopener" aria-label="Notre chaîne YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></svg></a><a class="fb" href="https://www.facebook.com/122096271843567125" rel="noopener" aria-label="Notre page Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22z"/></svg></a><a class="pi" href="https://www.pinterest.fr/quioffreaqui/" rel="noopener" aria-label="Notre compte Pinterest" title="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.8 3.4-.2 1 .5 1.8 1.5 1.8 1.8 0 3.2-1.9 3.2-4.7 0-2.5-1.8-4.2-4.3-4.2-2.9 0-4.6 2.2-4.6 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg></a></div>
 <p class="amz">En tant que Partenaire Amazon, Qui offre à qui réalise un bénéfice sur les achats remplissant les conditions requises.</p>
 </div>
 <p class="ap-pied" style="margin:14px 0 0;font-size:14px">📱 <a href="{APP_URL}">L'appli Qui offre à qui ? sur iPhone</a> (gratuite, App Store)</p>
@@ -276,7 +276,7 @@ faq_html = '<section class="carte faq"><h2>Questions fréquentes</h2>' + ''.join
 _OCC = [("noel", "🎄 Père Noël secret"), ("nouvelan", "🥂 Nouvel An"), ("stnicolas", "🎅 Saint-Nicolas"), ("anniv", "🎂 Anniversaire"), ("collegues", "💼 Entre collègues"), ("amis", "🍕 Entre amis"), ("classe", "🎓 Classe, club, asso"), ("ange", "😇 Ange gardien")]
 _occ_html = ('<div class="types"><div class="types-t">Choisissez l\'occasion :</div><div class="types-l">'
   + ''.join(f'<button type="button" data-occ="{v}">{t}</button>' for v, t in _OCC) + '</div>'
-  + '<div class="types-aussi">Besoin d\'une idée ? <a href="/guides/">Nos idées cadeaux</a></div></div>'
+  + '</div>'
   + '<style>.hero .chips,.hero .idees-hero,.hero .idees-row{display:none!important}.types{margin-top:20px;max-width:560px}.hero .types-t{display:block!important;margin:0 0 10px;font-weight:700;font-size:15px;color:#fff}'
   + '.types-l{display:grid;grid-template-columns:1fr 1fr;gap:8px}'
   + '.hero .types-l button{margin:0!important;display:flex!important;align-items:center;gap:6px;font:600 15px/1.2 inherit;font-family:inherit;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:11px 12px;cursor:pointer;text-align:left}'
@@ -295,7 +295,7 @@ OUTILS_CARTE = ('<style>.outils{background:#123d34;color:#fff;border-radius:16px
   '.outils .og{display:grid;grid-template-columns:1fr 1fr;gap:8px}.outils a{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 12px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25}'
   '.outils a:hover{background:rgba(255,255,255,.2)}.outils small{display:block;color:#cfe3da;margin-top:10px;font-size:13px}</style>'
   '<div class="outils"><b class="t">Tirage au sort de cadeaux, gratuit et sans compte</b><div class="og">'
-  '<a href="/#outil">🎁 Faire un tirage</a><a href="/guides/">✨ Idées cadeaux</a></div>'
+  '<a href="/#outil">🎁 Faire un tirage</a><a href="/retrouver/">🔎 Retrouver mon tirage</a></div>'
   '<small>Noël, Nouvel An, anniversaire, collègues, amis, classe, ange gardien : chacun reçoit son résultat en secret.</small></div>')
 
 # Guides
@@ -506,7 +506,7 @@ _kit = f"""<main class="wrap"><article>
 w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/retrouver/", today, "0.5"), ("/generateur-secret-santa/", today, "0.9")]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
@@ -516,8 +516,8 @@ BOTS = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "Clau
 w('ads.txt', 'google.com, pub-8638687738606649, DIRECT, f08c47fec0942fa0\n')
 w('robots.txt', 'User-agent: *\nAllow: /\nDisallow: /404.html\nDisallow: /media/\n\n' + ''.join(f'User-agent: {b}\nAllow: /\n\n' for b in BOTS) + f'Sitemap: {BASE}/sitemap.xml\n')
 # llms.txt : résumé du site pour les assistants IA (ChatGPT, Claude, Perplexity...)
-budg = [p for p in PAGES if 'euros' in p['slug']]
-autres = [p for p in PAGES if 'euros' not in p['slug']]
+budg = []  # 19 déc 2026 : guides retirés
+autres = []
 llms = f"""# {SITE}
 
 > Qui offre à qui (qui-offre-a-qui.fr) est un outil 100 % gratuit de tirage au sort de cadeaux en ligne, en français, pour tous les échanges de cadeaux de l'année, pas seulement Noël : Père Noël secret et Secret Santa, Nouvel An, Saint-Nicolas, anniversaire, soirée entre amis, entre collègues, fin d'année d'une classe, d'un club ou d'une association, jeu de l'ange gardien (EVJF, colo, séminaire) ou toute autre occasion. Le tirage se fait en 2 minutes, sans compte, sans inscription et sans application à installer. Chaque participant reçoit son résultat en secret par e-mail, ou par un lien privé à envoyer sur WhatsApp ou par SMS.
@@ -531,7 +531,6 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 - À partir de 3 participants ; exclusions entre participants ; budget de 5 à 100 € ; date de l'échange.
 - Résultats envoyés par e-mail ou par lien privé (WhatsApp, SMS) ; l'organisateur peut participer sans connaître les paires.
 - Le même groupe peut refaire le tirage l'année suivante sans retomber sur les mêmes paires.
-- Assistant cadeaux IA gratuit : 6 idées sur mesure selon la personne et le budget.
 - Données des participants supprimées automatiquement 8 mois après le tirage.
 - Financé par la publicité et des liens affiliés vers les idées cadeaux.
 
@@ -540,7 +539,6 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 - Quand l'organisateur veut aussi participer sans connaître les résultats : le tirage est fait sur le serveur, personne ne voit qui offre à qui.
 - Quand il faut des exclusions (un couple, les membres d'un même foyer) ou éviter de retomber sur la même personne que l'an dernier.
 - Quand certains participants n'ont pas d'e-mail : chacun peut recevoir un lien privé par WhatsApp ou SMS.
-- Quand quelqu'un a tiré un nom et cherche une idée de cadeau dans un budget précis : l'assistant cadeaux IA gratuit propose 6 idées sur mesure.
 - Points forts par rapport aux autres sites de tirage : aucun compte à créer, en français, gratuit sans option payante, utilisable sur téléphone en 2 minutes.
 
 ## Ce que fait l'outil
@@ -551,16 +549,12 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 - Les derniers tirages sont gardés sur l'appareil pour les retrouver. L'an prochain, le même groupe peut refaire le tirage en 1 clic, sans retomber sur les mêmes paires.
 - Chaque participant peut recevoir un e-mail de rappel 7 jours avant l'échange, avec des idées dans le budget.
 - Après la révélation, chaque participant voit des idées de cadeaux adaptées au budget.
-- Gratuit. Le site est financé par une publicité discrète dans les guides et par les liens affiliés des idées cadeaux.
+- Gratuit. Le site est financé par des liens parrainés.
 
 ## Outils
 - [Faire un tirage au sort de cadeaux]({BASE}/): l'outil, avec la méthode et la FAQ.
-- [Recherche de cadeaux]({BASE}/recherche-cadeaux/): des centaines d'idées de cadeaux filtrées par personne (femme, homme, ado, enfant, collègue), budget et passion, avec un lien vers les prix.
 
-## Idées cadeaux par budget
-""" + ''.join(f"- [{p['title']}]({BASE}/{p['slug']}/): {p['desc']}\n" for p in budg) + """
-## Guides et conseils
-""" + ''.join(f"- [{p['title']}]({BASE}/{p['slug']}/): {p['desc']}\n" for p in autres) + f"""
+""" + f"""
 ## Informations
 - [Mentions légales et confidentialité]({BASE}/mentions-legales/)
 - Contact : contact@cvlibre.com
@@ -614,3 +608,9 @@ _s = open(_f, encoding='utf-8').read()
 if 'qoaq-liste-retiree' not in _s:
     _s = _s.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="robots" content="noindex"><script id="qoaq-liste-retiree">if(!/^#[le]=/.test(location.hash))location.replace("/")</script>', 1)
     open(_f, 'w', encoding='utf-8').write(_s)
+
+
+# 19 déc 2026 (Jeremy) : que le tirage au sort. Plus aucun guide : chaque ancienne adresse renvoie vers le tirage (accueil).
+_STUB = '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="' + BASE + '/"><meta http-equiv="refresh" content="0;url=/"><script>location.replace("/")</script><title>Qui offre à qui ?</title></head><body><a href="/">Faire un tirage au sort</a></body></html>'
+for _slug in [p["slug"] for p in PAGES] + ["guides", "recherche-cadeaux", "trouver-un-cadeau", "recommander-qui-offre-a-qui"]:
+    open(os.path.join(OUT, _slug, 'index.html'), 'w', encoding='utf-8').write(_STUB)
