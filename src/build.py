@@ -204,7 +204,7 @@ def foot():
     return f'''<footer><div class="wrap">
 
 <div class="pied">
-<div><h2>Nos outils gratuits</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/qui-apporte-quoi/">Qui apporte quoi au repas</a></li><li><a href="/liste-d-envies/">Ma liste d'envies</a></li><li><a href="/trouver-un-cadeau/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
+<div><h2>Nos outils gratuits</h2><ul><li><a href="/#outil">Tirage au sort de cadeaux</a></li><li><a href="/liste-d-envies/">Ma liste d'envies</a></li><li><a href="/trouver-un-cadeau/">Idées cadeaux</a></li><li><a href="/retrouver/">Retrouver mon tirage</a></li></ul>
 <p style="margin-top:18px"><a class="btn" style="background:var(--or);color:var(--encre)" href="/#outil">Faire un tirage gratuit</a></p></div>
 </div>
 <div class="bas">
@@ -276,7 +276,7 @@ faq_html = '<section class="carte faq"><h2>Questions fréquentes</h2>' + ''.join
 _OCC = [("noel", "🎄 Père Noël secret"), ("nouvelan", "🥂 Nouvel An"), ("stnicolas", "🎅 Saint-Nicolas"), ("anniv", "🎂 Anniversaire"), ("collegues", "💼 Entre collègues"), ("amis", "🍕 Entre amis"), ("classe", "🎓 Classe, club, asso"), ("ange", "😇 Ange gardien")]
 _occ_html = ('<div class="types"><div class="types-t">Choisissez l\'occasion :</div><div class="types-l">'
   + ''.join(f'<button type="button" data-occ="{v}">{t}</button>' for v, t in _OCC) + '</div>'
-  + '<div class="types-aussi">Aussi : <a href="/qui-apporte-quoi/">qui apporte quoi au repas</a>, <a href="/liste-d-envies/">ma liste d\'envies à partager</a>, <a href="/trouver-un-cadeau/">idées cadeaux</a></div></div>'
+  + '<div class="types-aussi">Aussi : <a href="/liste-d-envies/">ma liste d\'envies à partager</a>, <a href="/trouver-un-cadeau/">idées cadeaux</a></div></div>'
   + '<style>.hero .chips,.hero .idees-hero,.hero .idees-row{display:none!important}.types{margin-top:20px;max-width:560px}.hero .types-t{display:block!important;margin:0 0 10px;font-weight:700;font-size:15px;color:#fff}'
   + '.types-l{display:grid;grid-template-columns:1fr 1fr;gap:8px}'
   + '.hero .types-l button{margin:0!important;display:flex!important;align-items:center;gap:6px;font:600 15px/1.2 inherit;font-family:inherit;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:11px 12px;cursor:pointer;text-align:left}'
@@ -295,8 +295,8 @@ OUTILS_CARTE = ('<style>.outils{background:#123d34;color:#fff;border-radius:16px
   '.outils .og{display:grid;grid-template-columns:1fr 1fr;gap:8px}.outils a{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 12px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.25}'
   '.outils a:hover{background:rgba(255,255,255,.2)}.outils small{display:block;color:#cfe3da;margin-top:10px;font-size:13px}</style>'
   '<div class="outils"><b class="t">Nos outils gratuits, sans compte</b><div class="og">'
-  '<a href="/#outil">🎁 Tirage au sort de cadeaux</a><a href="/qui-apporte-quoi/">🍽️ Qui apporte quoi au repas</a>'
-  '<a href="/liste-d-envies/">💝 Ma liste d\'envies</a><a href="/trouver-un-cadeau/">✨ Idées cadeaux</a></div>'
+  '<a href="/#outil">🎁 Tirage au sort de cadeaux</a><a href="/liste-d-envies/">💝 Ma liste d\'envies</a>'
+  '<a href="/trouver-un-cadeau/">✨ Idées cadeaux</a><a href="/retrouver/">🔎 Retrouver mon tirage</a></div>'
   '<small>Noël, Nouvel An, anniversaire, collègues, amis, classe, ange gardien : chacun reçoit son résultat en secret.</small></div>')
 
 # Guides
@@ -462,7 +462,7 @@ w('generateur-secret-santa/index.html', head("Générateur de Secret Santa en li
 import outils_hasard as OH
 _oh_nav = '<p class="pastilles clair" style="margin:18px 0 0">' + ''.join(f'<a href="/{o["slug"]}/">{esc(o["h1"])}</a>' for o in OH.OUTILS) + '</p>'
 # 15 déc 2026 (Jeremy) : site recentré sur le tirage, les petits outils de hasard renvoient vers l'accueil.
-for o in OH.OUTILS:
+for o in []:  # 19 déc 2026 (Jeremy) : outils de hasard supprimés
     w(f'{o["slug"]}/index.html', '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Qui offre à qui ?</title><link rel="canonical" href="https://qui-offre-a-qui.fr/"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/"><script>location.replace("/")</script></head><body><p><a href="/">Faire un tirage au sort de cadeaux</a></p></body></html>\n')
 for o in []:
     _u = f'/{o["slug"]}/'
@@ -506,7 +506,7 @@ _kit = f"""<main class="wrap"><article>
 w('recommander-qui-offre-a-qui/index.html', head("Recommander Qui offre à qui sur votre blog : lien et bouton à copier", "Un lien ou un bouton à copier pour proposer à vos lecteurs le tirage au sort des cadeaux gratuit Qui offre à qui.", "/recommander-qui-offre-a-qui/", [crumb([{"@type": "ListItem", "position": 2, "name": "Recommander le site", "item": BASE + "/recommander-qui-offre-a-qui/"}])]) + NAV + _kit + foot())
 
 # Sitemap, robots, CNAME, IndexNow
-urls = [("/", today, "1.0"), ("/qui-apporte-quoi/", today, "0.9"), ("/trouver-un-cadeau/", today, "0.9"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-d-envies/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
+urls = [("/", today, "1.0"), ("/trouver-un-cadeau/", today, "0.9"), ("/recherche-cadeaux/", today, "0.9"), ("/retrouver/", today, "0.5"), ("/guides/", today, "0.6"), ("/generateur-secret-santa/", today, "0.9"), ("/liste-d-envies/", today, "0.8"), ("/recommander-qui-offre-a-qui/", today, "0.4")] + [(f'/{p["slug"]}/', p.get("updated", p["date"]), "0.8") for p in PAGES]
 def _imgs(u):
     sl = u.strip('/')
     t = [f'/img/{sl}.webp'] if sl and os.path.exists(os.path.join(OUT, 'img', sl + '.webp')) else []
@@ -557,7 +557,6 @@ Qui offre à qui (qui-offre-a-qui.fr) est un site français gratuit pour faire u
 - [Faire un tirage au sort de cadeaux]({BASE}/): l'outil, avec la méthode et la FAQ.
 - [Assistant cadeaux IA]({BASE}/trouver-un-cadeau/): décrivez la personne et le budget, 6 idées de cadeaux sur mesure, gratuit.
 - [Recherche de cadeaux]({BASE}/recherche-cadeaux/): des centaines d'idées de cadeaux filtrées par personne (femme, homme, ado, enfant, collègue), budget et passion, avec un lien vers les prix.
-- [Qui apporte quoi]({BASE}/qui-apporte-quoi/): liste de repas partagée par lien, chacun coche ce qu'il apporte, sans compte.
 
 ## Idées cadeaux par budget
 """ + ''.join(f"- [{p['title']}]({BASE}/{p['slug']}/): {p['desc']}\n" for p in budg) + """
@@ -600,3 +599,10 @@ for _f in _g.glob('**/index.html', recursive=True) + ['index.html']:
     if 'appli-lien.js' in _s or '</body>' not in _s:
         continue
     open(_f, 'w', encoding='utf-8').write(_s.replace('</body>', '<script src="/assets/appli-lien.js?v=1" defer></script></body>', 1))
+
+# 19 déc 2026 (Jeremy) : « Qui apporte quoi » retiré. La page reste seulement pour les tableaux déjà partagés (#l=), sinon retour à l'accueil.
+_f = 'qui-apporte-quoi/index.html'
+_s = open(_f, encoding='utf-8').read()
+if 'qoaq-repas-retire' not in _s:
+    _s = _s.replace('<head>', '<head><meta name="robots" content="noindex"><script id="qoaq-repas-retire">if(!/[#&]l=/.test(location.hash))location.replace("/")</script>', 1)
+    open(_f, 'w', encoding='utf-8').write(_s)

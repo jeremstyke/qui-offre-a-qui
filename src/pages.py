@@ -585,7 +585,7 @@ PAGES = [
 <p>Vous trouverez 20 idées dans notre liste de <a href="/theme-secret-santa/">thèmes pour un Secret Santa</a>.</p>
 <h2>Étape 6 : organiser la soirée d'échange</h2>
 <p>Le moment de l'ouverture est le meilleur de la soirée. Posez tous les paquets au même endroit, sans nom d'expéditeur, et ouvrez-les un par un pour que tout le monde profite des réactions. Chacun peut essayer de deviner qui lui a offert son cadeau avant la révélation.</p>
-<p>Pour pimenter l'échange, essayez le vol de cadeaux ou le jeu des dés, expliqués dans nos <a href="/jeux-echange-cadeaux-noel/">jeux d'échange de cadeaux</a>. Et pour le repas, un tableau <a href="/qui-apporte-quoi/">qui apporte quoi</a> évite de se retrouver avec trois desserts et pas de pain.</p>
+<p>Pour pimenter l'échange, essayez le vol de cadeaux ou le jeu des dés, expliqués dans nos <a href="/jeux-echange-cadeaux-noel/">jeux d'échange de cadeaux</a>. Et pour le repas, noter qui apporte quoi évite de se retrouver avec trois desserts et pas de pain.</p>
 <h2>Des idées qui plaisent entre amis</h2>
 <div class="idees">
 """ + idee("Jeu de société d'ambiance", "Pour rejouer ensemble aux prochaines soirées", "jeu de societe ambiance") + idee("Coffret de bières ou de thés", "À partager ou à garder pour soi", "coffret degustation") + idee("Bougie parfumée", "Le petit cadeau douillet qui plaît à presque tous", "bougie parfumee") + idee("Mug personnalisé", "Avec une photo ou une blague de la bande", "mug personnalise photo") + idee("Carnet de recettes à remplir", "Pour l'ami qui cuisine pour tout le monde", "carnet de recettes a remplir") + """
@@ -682,7 +682,7 @@ PAGES = [
 <ul>
 <li><strong>Prévenez tôt</strong> : entre Noël et le Nouvel An, les boutiques sont prises d'assaut ; donnez au moins une semaine.</li>
 <li><strong>Prévoyez un panier</strong> où déposer les cadeaux en arrivant, sans nom d'expéditeur.</li>
-<li><strong>Répartissez aussi le repas</strong> : un tableau <a href="/qui-apporte-quoi/">qui apporte quoi</a> avec le modèle « Nouvel An » évite d'avoir trois bouteilles de champagne et pas de glaçons.</li>
+<li><strong>Répartissez aussi le repas</strong> : noter qui apporte quoi évite d'avoir trois bouteilles de champagne et pas de glaçons.</li>
 <li><strong>Un cadeau de secours</strong> : gardez un petit paquet en réserve pour l'invité de dernière minute.</li>
 </ul>
 <h2>Idées de cadeaux pour le Nouvel An</h2>
