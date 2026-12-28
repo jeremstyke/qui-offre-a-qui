@@ -626,7 +626,7 @@ $("tirer").onclick=function(){
       try{window.qoaqConv&&window.qoaqConv(liste.length)}catch(e){}
       var T={id:j.id,g:j.g,ev:ev,ts:Date.now(),n:liste.length,liste:j.liste||null};
       memoriser(T);afficherSuivi(T,j.participants,true);if(PREV&&j.evite){$("res-info").textContent+=" Personne n'est retombé sur la même personne que la dernière fois.";}PREV="";
-      try{var src="";try{src=localStorage.getItem("qoaq_src")||""}catch(e){}if(window.qoaqHit){window.qoaqHit("tirage",ty+"|"+liste.length+"|"+b+"|"+src);window.qoaqHit("mail",String(j.envoyes))}}catch(e){}try{qrPromo()}catch(e){}
+      try{if(j.g)fetch("https://txvrlvcxfnylnrpdrxtt.supabase.co/rest/v1/rpc/qoaq_src_site",{method:"POST",headers:{"content-type":"application/json",apikey:"sb_publishable_7aA-njoU5fU2ialO0ExwQQ_REHjAEIe"},body:JSON.stringify({p_g:j.g}),keepalive:true}).catch(function(){})}catch(e){}try{var src="";try{src=localStorage.getItem("qoaq_src")||""}catch(e){}if(window.qoaqHit){window.qoaqHit("tirage",ty+"|"+liste.length+"|"+b+"|"+src);window.qoaqHit("mail",String(j.envoyes))}}catch(e){}try{qrPromo()}catch(e){}
       // 17 déc 2026 (Jeremy) : la newsletter proposée à l'organisateur après le tirage, s'il n'a pas coché la case (inscription confirmée par e-mail)
       (function(){var old=document.getElementById("res-nl");if(old)old.remove();var dj=false;try{dj=localStorage.getItem("qoaq_nl")==="1"}catch(e){}if($("m-rappel").checked||dj)return;
         var bx=document.createElement("div");bx.id="res-nl";bx.className="astuce";bx.style.cssText="display:block;margin:14px 0 4px";
