@@ -250,6 +250,12 @@ SEO_HOME = """<section class="carte"><h2>Comment faire un tirage au sort de cade
 
 # Accueil (outil)
 tool = open(os.path.join(HERE, 'tool_body.html')).read()
+# 28 déc 2026 (Jeremy) : Joko juste après le tirage (organisateur) et après les idées cadeaux (participant)
+def _joko_outil(h):
+    h = h.replace('<p class="note">Rien reçu ?', JOKO.replace("qoaqHit('joko','guide')", "qoaqHit('joko','orga')") + '<p class="note">Rien reçu ?', 1)
+    h = h.replace('<div id="r-rappel"', JOKO.replace("qoaqHit('joko','guide')", "qoaqHit('joko','tirage')") + '<div id="r-rappel"', 1)
+    return h
+tool = _joko_outil(tool)
 tool = tool.replace('<main class="wrap">', '<main class="wrap" id="outil">', 1).replace('<!--APPLI-->', appli('accueil'), 1)
 _pills = ''.join(f'<a href="/{p["slug"]}/">{p["slug"].split("-")[-2]} €</a>' for p in PAGES if groupe(p) == 'budget')
 _top = [p for c in ["idee-cadeau-secret-santa-homme", "idee-cadeau-secret-santa-femme", "regles-pere-noel-secret", "cadeau-secret-santa-collegue"] for p in PAGES if p["slug"] == c]
@@ -325,7 +331,7 @@ for p in PAGES:
     _ip = body.find(_ia) + len(_ia) if _ia in body else -1
     _apres = [h for h in _hs if h > _ip + 5] if _ip > 0 else _hs[1:]
     if _apres:
-        body = body[:_apres[0]] + PUB + body[_apres[0]:]  # 19 déc 2026 (Jeremy) : plus de code Joko nulle part
+        body = body[:_apres[0]] + PUB + JOKO + body[_apres[0]:]  # 28 déc 2026 (Jeremy) : Joko de nouveau très en avant (après la bannière)
         body = body.replace('</article>', appli('guide', True) + '</article>', 1) if '</article>' in body else body + appli('guide', True)
     _p1 = body.find('</p>')
     if _p1 > 0: body = body[:_p1 + 4] + OUTILS_CARTE + body[_p1 + 4:]
@@ -433,7 +439,7 @@ w('404.html', head("Page introuvable", "Cette page n'existe pas.", "/404.html", 
 
 
 # Générateur de Secret Santa (8 déc 2026) : le même outil que l'accueil, page dédiée à la requête « générateur secret santa »
-gtool = open(os.path.join(HERE, 'tool_body.html')).read().replace('<main class="wrap">', '<main class="wrap" id="outil">', 1).replace('<!--APPLI-->', appli('generateur'), 1)
+gtool = _joko_outil(open(os.path.join(HERE, 'tool_body.html')).read()).replace('<main class="wrap">', '<main class="wrap" id="outil">', 1).replace('<!--APPLI-->', appli('generateur'), 1)
 gtool = gtool.replace('<h1>Tirage au sort de cadeaux en ligne, gratuit et sans compte</h1>', '<h1>Générateur de Secret Santa en ligne, gratuit</h1>', 1)
 gtool = re.sub(r'(<header class="hero">.*?<h1>.*?</h1>\s*)<p>.*?</p>', lambda m: m.group(1) + "<p>Le générateur de Secret Santa tire au sort qui offre un cadeau à qui, puis envoie à chacun son résultat en privé, par e-mail ou par un lien WhatsApp. Sans compte, sans application à installer, et même l'organisateur ne voit rien.</p>", gtool, count=1, flags=re.S)
 GFAQ = [("Qu'est-ce qu'un générateur de Secret Santa ?", "C'est un outil qui fait le tirage au sort à votre place : il associe chaque participant à une autre personne à qui il offrira un cadeau, sans que personne ne tombe sur lui-même, puis il prévient chacun en secret."),
