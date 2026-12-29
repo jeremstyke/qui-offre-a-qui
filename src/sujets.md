@@ -56,7 +56,7 @@
 - [ ] idee-cadeau-fete-des-meres/ | idée cadeau fête des mères | par budget | dès 2027-04-28
 - [ ] cadeau-fin-annee-maitresse/ | cadeau maîtresse fin d'année | cadeau commun de la classe, cagnotte | dès 2027-05-19
 - [ ] idee-cadeau-fete-des-peres/ | idée cadeau fête des pères | par budget | dès 2027-05-19
-- [ ] cadeau-depart-collegue/ | cadeau départ collègue | cadeau commun, cagnotte, mot d'adieu | toute l'année
+- [x] (2026-12-29) cadeau-depart-collegue/ | cadeau départ collègue | cadeau commun, cagnotte, mot d'adieu | toute l'année
 - [ ] idee-cadeau-anniversaire-par-budget/ | idée cadeau anniversaire pas cher | par budget et par âge | toute l'année
 - [ ] cadeau-commun-cagnotte/ | cadeau commun à plusieurs | organiser une cagnotte, idées | toute l'année
 - [ ] cadeau-cremaillere/ | cadeau crémaillère | idées par budget | toute l'année

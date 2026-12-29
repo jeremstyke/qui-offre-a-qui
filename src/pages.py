@@ -2368,4 +2368,73 @@ PAGES = [
 <p>Oui, s'il est soigné : un album photo, des bons à utiliser dans l'année ou ses gourmandises préférées font souvent plus d'effet qu'un objet acheté.</p>
 """},
 
+{
+"slug": "cadeau-depart-collegue",
+"title": "Cadeau de départ pour un collègue : idées, cagnotte et mot d'adieu",
+"desc": "Quel cadeau de départ pour un collègue ? Idées par budget selon le départ (retraite, mutation, nouveau poste), cagnotte commune, carte et mot d'adieu à écrire.",
+"date": "2026-12-29",
+"body": """
+<p>Un collègue s'en va : départ à la retraite, mutation, nouveau poste ailleurs, déménagement. C'est l'occasion de le remercier pour les années passées ensemble, et le cadeau de départ est souvent un cadeau commun, offert par toute l'équipe. Pour qu'il fasse vraiment plaisir, il doit coller à la raison du départ et à la personne, et s'organiser sans stress, souvent en quelques jours.</p>
+<h2>Partir de la raison du départ</h2>
+<p>On n'offre pas la même chose à quelqu'un qui prend sa retraite après trente ans de maison et à un collègue qui change d'entreprise après deux ans. Posez-vous d'abord cette question, le reste en découle.</p>
+<ul>
+<li><strong>Départ à la retraite</strong> : place aux loisirs, aux voyages, au jardin, au temps retrouvé. Le cadeau peut être plus important, car l'équipe a souvent partagé de longues années.</li>
+<li><strong>Nouveau poste ailleurs</strong> : un objet utile pour sa nouvelle vie professionnelle, ou un souvenir de l'équipe qu'il emportera.</li>
+<li><strong>Mutation ou déménagement</strong> : quelque chose pour son nouveau chez-soi, ou pour découvrir sa nouvelle région.</li>
+<li><strong>Congé long ou reconversion</strong> : un cadeau qui accompagne le projet (cours, matériel, livre sur sa future activité).</li>
+</ul>
+<h2>Idées à moins de 20 € par personne</h2>
+<p>Pour un collègue avec qui l'on a peu travaillé, ou quand chacun offre de son côté, un petit cadeau personnel suffit. L'important, c'est qu'il soit utile ou qu'il évoque un souvenir commun.</p>
+<div class="idees">
+""" + idee("Carnet de qualité", "Pour noter ses idées dans son nouveau poste", "carnet notes cuir") + idee("Mug isotherme", "Le café du matin, version nomade", "mug isotherme") + idee("Plante facile d'entretien", "Pour son nouveau bureau ou son salon", "plante interieur facile") + idee("Jeu de société d'ambiance", "Pour garder le souvenir des pauses rigolotes", "jeu de societe ambiance") + """
+</div>
+<h2>Idées de cadeau commun (cagnotte de l'équipe)</h2>
+<p>Quand toute l'équipe participe, le budget permet d'offrir un vrai beau cadeau, choisi pour ce que la personne aime. C'est le cas le plus fréquent pour un départ.</p>
+<div class="idees">
+""" + idee("Coffret week-end ou séjour", "Pour souffler avant la nouvelle étape", "coffret week end") + idee("Coffret restaurant ou dégustation", "Un bon moment à partager", "coffret gastronomie") + idee("Matériel pour sa passion", "Appareil photo, outils de jardin, équipement de randonnée", "materiel randonnee") + idee("Montre ou objet durable", "Un cadeau qui se garde des années", "montre homme femme") + idee("Liseuse électronique", "Pour les longues soirées de lecture", "liseuse") + idee("Coffret bien-être", "Massage, spa ou soins pour se détendre", "coffret spa") + """
+</div>
+<h2>Spécial départ à la retraite</h2>
+<p>La retraite, c'est du temps libre, souvent attendu depuis longtemps. Les cadeaux qui marchent le mieux accompagnent ce que la personne a prévu de faire : voyager, jardiner, bricoler, cuisiner, lire, s'occuper de ses petits-enfants. Écoutez ce qu'elle raconte à la machine à café depuis des mois, c'est la meilleure source d'idées.</p>
+<div class="idees">
+""" + idee("Guide de voyage et accessoires", "Pour la destination dont il parle depuis des années", "guide voyage") + idee("Matériel de jardinage de qualité", "Pour le potager qu'il compte enfin faire", "outils jardinage coffret") + idee("Album photo de l'équipe", "Les meilleurs moments, à feuilleter longtemps", "album photo") + idee("Cours ou atelier", "Cuisine, poterie, œnologie : une nouvelle activité", "coffret atelier cours") + """
+</div>
+<h2>Organiser la cagnotte sans prise de tête</h2>
+<p>La cagnotte commune est la solution la plus simple pour un cadeau de départ. Quelques règles évitent les malaises :</p>
+<ol class="etapes">
+<li><strong>Désignez une personne</strong> qui récolte et qui achète, pour éviter les doublons.</li>
+<li><strong>Proposez une participation libre</strong>, avec éventuellement un montant indicatif : chacun donne selon ses moyens, sans pression ni liste nominative des montants.</li>
+<li><strong>Prévenez discrètement toute l'équipe</strong>, y compris les collègues en télétravail ou d'autres services, sans que la personne concernée l'apprenne.</li>
+<li><strong>Fixez une date limite</strong> quelques jours avant le pot de départ, pour avoir le temps d'acheter.</li>
+<li><strong>Gardez un petit reste</strong> pour la carte, l'emballage ou un bouquet.</li>
+</ol>
+<p>Une cagnotte en ligne ou un virement à la personne qui organise évitent de faire circuler une enveloppe d'espèces dans les bureaux.</p>
+<h2>La carte et le mot d'adieu</h2>
+<p>Pour beaucoup, la carte signée par toute l'équipe compte autant que le cadeau. Faites-la circuler discrètement, ou utilisez une carte en ligne si l'équipe est dispersée. Quelques idées de messages à adapter :</p>
+<ul>
+<li>« Merci pour toutes ces années, ta bonne humeur et ton aide. Le bureau va paraître bien calme sans toi. Bonne route ! »</li>
+<li>« Félicitations pour ce nouveau poste, ils ont de la chance de t'avoir. Reste en contact ! »</li>
+<li>« Bonne retraite ! Profite de chaque jour, de tes projets et de ceux que tu aimes. Tu vas nous manquer. »</li>
+</ul>
+<p>Un souvenir précis ou une anecdote partagée rend le message beaucoup plus personnel qu'une formule toute faite.</p>
+<h2>Quel budget prévoir ?</h2>
+<p>Il n'y a pas de règle fixe. Pour un cadeau individuel, quelques euros à une vingtaine d'euros suffisent. Pour un cadeau commun, beaucoup d'équipes proposent une participation libre de quelques euros par personne : le total dépend surtout du nombre de participants. Pour un départ à la retraite après une longue carrière, le cadeau est souvent plus important, parfois complété par l'entreprise.</p>
+<h2>Les cadeaux à éviter</h2>
+<ul>
+<li><strong>L'humour sur l'âge ou sur l'entreprise</strong> : drôle pour certains, vexant pour d'autres, surtout lors d'un départ à la retraite.</li>
+<li><strong>Le cadeau trop personnel</strong> : parfum, vêtements, bijoux choisis sans bien connaître ses goûts.</li>
+<li><strong>Le gadget de bureau</strong> pour quelqu'un qui quitte justement le bureau pour de bon.</li>
+</ul>
+<h2>Et si l'équipe faisait aussi un échange de cadeaux ?</h2>
+<p>Pour les fêtes de fin d'année au bureau, un Secret Santa évite que chacun doive offrir à tout le monde. Sur <a href="/">Qui offre à qui</a>, le tirage au sort se fait en 2 minutes, gratuitement et sans compte, avec un budget et une date communs. Nos idées de <a href="/cadeau-secret-santa-collegue/">cadeaux entre collègues</a> peuvent aussi vous inspirer pour un petit cadeau de départ.</p>
+<h2>Questions fréquentes</h2>
+<h3>Quel cadeau de départ offrir à un collègue ?</h3>
+<p>Partez de la raison du départ : loisirs et voyages pour une retraite, objet utile ou souvenir de l'équipe pour un nouveau poste, cadeau pour la maison pour un déménagement. Un cadeau commun permet d'offrir plus beau.</p>
+<h3>Combien donner pour un cadeau de départ commun ?</h3>
+<p>Une participation libre de quelques euros par personne est courante. L'essentiel est que chacun donne selon ses moyens, sans pression.</p>
+<h3>Que mettre dans une carte de départ ?</h3>
+<p>Un merci sincère, un souvenir partagé et un vœu pour la suite (nouveau poste, retraite, nouvelle ville). Quelques lignes personnelles valent mieux qu'une longue formule.</p>
+<h3>Faut-il offrir un cadeau à un collègue qui démissionne ?</h3>
+<p>Ce n'est pas obligatoire, mais c'est une belle façon de se quitter en bons termes. Un petit cadeau commun et une carte signée suffisent.</p>
+"""},
+
 ]
