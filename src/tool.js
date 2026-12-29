@@ -151,10 +151,10 @@ $("type").onchange=function(){var x=ajuste(DEF[this.value]);$("ev").value=x[0];$
 try{var tq=(location.search.match(/[?&]t=([a-z]{3,12})/)||[])[1];if(tq&&DEF[tq]){$("type").value=tq;$("type").onchange()}}catch(e){}
 /* 16 déc 2026 (Jeremy) : QR Code Gratuit fermé, la promo après le tirage est retirée */
 function qrPromo(){/* 29 déc 2026 (Jeremy) : après un tirage, sur iPhone, proposer l'appli (suivi des tirages) */
-  if(!/iPhone|iPod/.test(navigator.userAgent||"")||document.getElementById("r-appli-orga"))return;
+  if(!(/iPhone|iPod|iPad/.test(navigator.userAgent||"")||(/Macintosh/.test(navigator.userAgent||"")&&navigator.maxTouchPoints>1))||document.getElementById("r-appli-orga"))return;
   var ri=$("res-info");if(!ri)return;
   var ap=document.createElement("div");ap.id="r-appli-orga";ap.className="astuce";ap.style.cssText="margin:14px 0";
-  ap.innerHTML='<span class="ast-ic" aria-hidden="true">📱</span><span class="ast-t"><b>Suivez ce tirage sur votre iPhone</b><small>L\'appli Qui offre à qui ? est gratuite, sans compte</small></span><a class="ast-go" href="https://apps.apple.com/fr/app/id6846871174">App Store</a>';
+  ap.innerHTML='<span class="ast-ic" aria-hidden="true">📱</span><span class="ast-t"><b>Suivez ce tirage sur votre iPhone ou iPad</b><small>L\'appli Qui offre à qui ? est gratuite, sans compte</small></span><a class="ast-go" href="https://apps.apple.com/fr/app/id6846871174">App Store</a>';
   ri.parentNode.insertBefore(ap,ri.nextSibling);
   try{window.qoaqHit&&window.qoaqHit("appli","vu:apres-tirage")}catch(e){}
   ap.querySelector("a").addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("appli","apres-tirage")}catch(e){}});}
@@ -199,8 +199,8 @@ function afficherRes(o){
     ia.className="astuce";ia.style.cssText="";
     ia.innerHTML='<span class="ast-ic" aria-hidden="true">✨</span><span class="ast-t"><b>Pas d\'idée pour '+escH(o.a)+' ?</b><small>6 idées sur mesure en 30 secondes</small></span><a class="ast-go" href="/trouver-un-cadeau/?pour='+encodeURIComponent(o.a)+'&b='+encodeURIComponent(o.b||"20")+'">Essayer</a>';}
   // 17 déc 2026 (Jeremy) : appli iPhone en ligne ; sur iPhone seulement, une ligne discrète après la révélation
-  (function(){/* 29 déc 2026 (Jeremy) : remis, sur iPhone seulement */if(!/iPhone|iPod/.test(navigator.userAgent||""))return;var ap=document.getElementById("r-appli");if(!ap){ap=document.createElement("div");ap.id="r-appli";var ref=document.getElementById("r-joko")||document.getElementById("r-ia")||g;ref.parentNode.insertBefore(ap,ref.nextSibling)}
-    ap.className="astuce";ap.innerHTML='<span class="ast-ic" aria-hidden="true">📱</span><span class="ast-t"><b>L\'appli Qui offre à qui ?</b><small>Gratuite sur iPhone, pour votre prochain tirage</small></span><a class="ast-go" href="https://apps.apple.com/fr/app/id6846871174">App Store</a>';
+  (function(){/* 29 déc 2026 (Jeremy) : remis, sur iPhone seulement */if(!(/iPhone|iPod|iPad/.test(navigator.userAgent||"")||(/Macintosh/.test(navigator.userAgent||"")&&navigator.maxTouchPoints>1)))return;var ap=document.getElementById("r-appli");if(!ap){ap=document.createElement("div");ap.id="r-appli";var ref=document.getElementById("r-joko")||document.getElementById("r-ia")||g;ref.parentNode.insertBefore(ap,ref.nextSibling)}
+    ap.className="astuce";ap.innerHTML='<span class="ast-ic" aria-hidden="true">📱</span><span class="ast-t"><b>L\'appli Qui offre à qui ?</b><small>Gratuite sur iPhone et iPad, pour votre prochain tirage</small></span><a class="ast-go" href="https://apps.apple.com/fr/app/id6846871174">App Store</a>';
     ap.querySelector("a").addEventListener("click",function(){try{window.qoaqHit&&window.qoaqHit("appli","reveal")}catch(e){}});})();
   (function(){var rp=$("r-rappel"),pr=location.hash.match(/[&#]p=(\d+\.\d+\.[a-f0-9]{16})/);if(!rp||!pr||o.t==="ange"||!o.d)return;var j=Math.round((new Date(o.d+"T12:00")-new Date())/864e5);if(j<3)return;var cle="qoaq_rappel_"+pr[1];var deja=false;try{deja=localStorage.getItem(cle)==="1"}catch(e){}rp.classList.remove("cache");var bt=$("r-rappel-ok");if(deja){bt.disabled=true;bt.textContent="Rappel prévu ✓";return}
     /* 19 déc 2026 (Jeremy) : si le participant n'a pas d'e-mail (tirage sans adresses), on la lui demande ; « Rappel prévu » seulement si le serveur l'a vraiment enregistré */
