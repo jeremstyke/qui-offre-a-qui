@@ -1,6 +1,5 @@
 ECHEC cadeau-ami-qui-divorce aucune photo utilisable pour « cozy blanket tea candle »
 ECHEC cadeau-secret-santa-sport aucune photo utilisable pour « dumbbells yoga mat »
-ECHEC cadeau-depart-collegue aucune photo utilisable pour « gift box office desk »
 ok pere-noel-secret-famille copie de idee-cadeau-60-euros
 ok secret-santa-a-distance copie de tirage-au-sort-secret-santa-sans-email
 ok cadeau-secret-santa-collegue copie de idee-cadeau-85-euros
@@ -26,3 +25,4 @@ ok idee-cadeau-noel-beau-pere copie de idee-cadeau-homme-40-ans
 ok idee-cadeau-noel-meilleure-amie copie de idee-cadeau-femme-30-ans
 ok idee-cadeau-noel-copine copie de idee-cadeau-noel-couple
 ok idee-cadeau-noel-copain copie de idee-cadeau-secret-santa-homme
+ok cadeau-depart-collegue copie de cadeau-secret-santa-collegue
